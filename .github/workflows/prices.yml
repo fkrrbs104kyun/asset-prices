@@ -1,0 +1,26 @@
+name: prices
+on:
+  schedule:
+    # UTC 기준. 한국장(평일 09:00~15:40 KST) 30분마다
+    - cron: "15,45 0-6 * * 1-5"
+    # 미국장 시간대(KST 23:30~06:30) 30분마다 — UTC 14~21시
+    - cron: "15,45 14-21 * * 1-5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: prices
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python fetch_prices.py
+      - run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add prices.json
+          git diff --cached --quiet || git commit -m "prices $(date -u +%FT%TZ)"
+          git push
