@@ -6,6 +6,9 @@ on:
     # 미국장 시간대(KST 23:30~06:30) 30분마다 — UTC 14~21시
     - cron: "15,45 14-21 * * 1-5"
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["fetch_prices.py", "tickers.json", ".github/workflows/prices.yml"]
 permissions:
   contents: write
 concurrency: prices
