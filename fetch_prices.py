@@ -24,14 +24,23 @@ def iso(ts):
 
 def naver_kr(code):
     d = json.loads(get(f"https://m.stock.naver.com/api/stock/{code}/basic"))
-    return {"price": num(d.get("closePrice")), "at": d.get("localTradedAt"), "status": d.get("marketStatus"), "src": "naver"}
+    price = num(d.get("closePrice"))
+    ch = num(d.get("compareToPreviousClosePrice")); rt = num(d.get("fluctuationsRatio"))
+    nm = str((d.get("compareToPreviousPrice") or {}).get("name") or "").upper()
+    down = nm in ("FALLING", "LOWER_LIMIT")
+    if ch is not None and rt is not None:                      # 부호가 빠져 오는 경우를 대비해 방향으로 보정
+        ch = -abs(ch) if down else abs(ch) if nm in ("RISING", "UPPER_LIMIT") else ch
+        rt = -abs(rt) if down else abs(rt) if nm in ("RISING", "UPPER_LIMIT") else rt
+    prev = round(price - ch, 4) if (price is not None and ch is not None) else None
+    return {"price": price, "prevClose": prev, "chg": round(rt, 2) if rt is not None else None,
+            "at": d.get("localTradedAt"), "status": d.get("marketStatus"), "src": "naver"}
 
 def yahoo(sym):
     q = urllib.parse.quote(sym)
     last = None
     for host in ("query1", "query2"):
         try:
-            d = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=2d&interval=5m&includePrePost=true"))
+            d = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=1d&interval=5m&includePrePost=true"))
             res = d["chart"]["result"][0]; m = res["meta"]
             out = {"price": m.get("regularMarketPrice"), "at": iso(m["regularMarketTime"]) if m.get("regularMarketTime") else None,
                    "prevClose": m.get("chartPreviousClose") or m.get("previousClose"), "src": "yahoo"}
@@ -42,6 +51,8 @@ def yahoo(sym):
                     if m.get("regularMarketTime") and t > m["regularMarketTime"]:
                         out["ext"] = {"price": round(c, 4), "at": iso(t)}
                     break
+            cur = (out.get("ext") or {}).get("price") or out["price"]
+            if cur and out.get("prevClose"): out["chg"] = round((cur / out["prevClose"] - 1) * 100, 2)
             return out
         except Exception as e:
             last = e
