@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-02T00:33:45+09:00",
+ "fetchedAt": "2026-12-02T00:34:52+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "MarketWatch": "HTTP Error 400: Bad Request"
  },
  "items": [
   {
@@ -91,86 +91,6 @@
    "tickers": []
   },
   {
-   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-   "summary": "Shares of the chip maker remain well below their IPO price.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
-   "summary": "The Trump administration has taken stakes in U.S. companies like Intel and MP Materials viewed as critical to U.S. technological dominance.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
-   "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T00:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How I’m saving $1,300 on my health insurance next year",
-   "summary": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
-   "source": "MarketWatch",
-   "at": "2026-12-01T23:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-   "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-   "source": "MarketWatch",
-   "at": "2026-12-01T23:49+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-   "source": "MarketWatch",
-   "at": "2026-12-01T23:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
-   "summary": "“My wife stopped working outside the home in 1970.”",
-   "source": "MarketWatch",
-   "at": "2026-12-01T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "[亞증시-종합] 美증시 훈풍에도 혼조…日·臺↑中·홍콩↓ | - 연합인포맥스",
    "summary": "[亞증시-종합] 美증시 훈풍에도 혼조…日·臺↑中·홍콩↓ | 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
@@ -183,14 +103,6 @@
    "summary": "AI 관련 시장 약세 속 유럽 증시, 11월 미국 증시 앞서 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-01T16:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이",
-   "summary": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T22:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -235,10 +147,10 @@
    "tickers": []
   },
   {
-   "title": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ - 뉴스1",
-   "summary": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ 뉴스1",
+   "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이",
+   "summary": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T23:40+09:00",
+   "at": "2026-12-01T15:58+09:00",
    "label": null,
    "tickers": []
   },
@@ -247,6 +159,14 @@
    "summary": "모건스탠리 \"미 증시 다음 상승장 시작...지금 저점 매수할 때\" YTN",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-01T09:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ - 뉴스1",
+   "summary": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ 뉴스1",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-01T23:40+09:00",
    "label": null,
    "tickers": []
   }
