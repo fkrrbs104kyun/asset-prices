@@ -1,172 +1,252 @@
 {
- "fetchedAt": "2026-12-02T00:34:52+09:00",
+ "fetchedAt": "2026-12-02T10:00:08+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
+  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden",
-  "MarketWatch": "HTTP Error 400: Bad Request"
+  "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
+  {
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "source": "CNBC Top News",
+   "at": "2026-12-02T09:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+   "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+   "source": "CNBC Top News",
+   "at": "2026-12-02T08:04+09:00",
+   "label": null,
+   "tickers": []
+  },
   {
    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T00:20+09:00",
+   "at": "2026-12-02T04:51+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-   "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+   "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+   "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
    "source": "CNBC Top News",
-   "at": "2026-12-01T23:32+09:00",
+   "at": "2026-12-02T07:36+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Job openings rose in October to highest level in more than two years",
-   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T00:28+09:00",
+   "at": "2026-12-02T04:57+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-   "summary": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
    "source": "CNBC Top News",
-   "at": "2026-12-01T22:19+09:00",
+   "at": "2026-12-02T02:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-   "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+   "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T00:07+09:00",
+   "at": "2026-12-02T08:14+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-   "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+   "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+   "summary": "Trump Accounts hit $9 billion in assets one year after the Dells' $6.25 billion pledge, but millions of families still haven’t claimed their accounts.",
    "source": "CNBC Top News",
-   "at": "2026-12-01T23:20+09:00",
+   "at": "2026-12-02T03:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-   "summary": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
+   "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+   "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
    "source": "CNBC Top News",
-   "at": "2026-12-01T22:32+09:00",
+   "at": "2026-12-02T09:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
-   "summary": "Advent calendars are booming in categories like food, toys and beauty. Retail experts credit a trend toward self-gifting, social media and little indulgences.",
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
    "source": "CNBC Top News",
-   "at": "2026-12-01T21:01+09:00",
+   "at": "2026-12-02T09:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Prada rebrands as 1913 Group after Versace acquisition",
-   "summary": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
-   "source": "CNBC Top News",
-   "at": "2026-12-01T23:14+09:00",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T09:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-   "summary": "Anthropic shares rebounded from a post-IPO low as heavy options trading included several large call purchases tied to further upside.",
-   "source": "CNBC Top News",
-   "at": "2026-12-01T21:45+09:00",
+   "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T09:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 美증시 훈풍에도 혼조…日·臺↑中·홍콩↓ | - 연합인포맥스",
-   "summary": "[亞증시-종합] 美증시 훈풍에도 혼조…日·臺↑中·홍콩↓ | 연합인포맥스",
+   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T09:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T09:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T08:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+   "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most success",
+   "source": "MarketWatch",
+   "at": "2026-12-02T08:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+   "source": "MarketWatch",
+   "at": "2026-12-02T07:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+   "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T07:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T06:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+   "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T06:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI주 반등에 나스닥 상승, 국제유가 4%대 급등 - 네이버페이 머니스토리",
+   "summary": "AI주 반등에 나스닥 상승, 국제유가 4%대 급등 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T19:23+09:00",
+   "at": "2026-12-02T09:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 관련 시장 약세 속 유럽 증시, 11월 미국 증시 앞서 - Investing.com 한국어",
-   "summary": "AI 관련 시장 약세 속 유럽 증시, 11월 미국 증시 앞서 Investing.com 한국어",
+   "title": "AI주 강세 지속...미국증시 '또 상승', 나스닥 1.3% '껑충' - 초이스경제",
+   "summary": "AI주 강세 지속...미국증시 '또 상승', 나스닥 1.3% '껑충' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T16:30+09:00",
+   "at": "2026-12-02T07:39+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미국증시] 마이클 버리, 애플·코스트코 등 우량주 10곳 공매도 - 자본시장뉴스",
-   "summary": "[미국증시] 마이클 버리, 애플·코스트코 등 우량주 10곳 공매도 자본시장뉴스",
+   "title": "12월 2일(수) 오전 브리핑(미국 증시) - 데일리바이트",
+   "summary": "12월 2일(수) 오전 브리핑(미국 증시) 데일리바이트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T00:00+09:00",
+   "at": "2026-12-02T09:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "반도체주 반등에 나스닥 상승, 11월은 하락 마감 - 네이버페이 머니스토리",
-   "summary": "반도체주 반등에 나스닥 상승, 11월은 하락 마감 네이버페이 머니스토리",
+   "title": "[미국증시] UBS '숏스퀴즈' 경고…AMD·마이크론 급등 - 자본시장뉴스",
+   "summary": "[미국증시] UBS '숏스퀴즈' 경고…AMD·마이크론 급등 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T09:58+09:00",
+   "at": "2026-12-02T08:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시 쏠림에 방어형 ETF 주목…기술주 변동성 대비하는 투자자들 - 제민일보",
-   "summary": "美 증시 쏠림에 방어형 ETF 주목…기술주 변동성 대비하는 투자자들 제민일보",
+   "title": "하나증권 \"앤트로픽 이달 나스닥100 편입시 수급 블랙홀 우려\" - 연합뉴스",
+   "summary": "하나증권 \"앤트로픽 이달 나스닥100 편입시 수급 블랙홀 우려\" 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T23:15+09:00",
+   "at": "2026-12-02T09:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "나스닥 담는 해외주식 1% 초고수들…SOXL은 '놓아줄 때' - 한국경제",
-   "summary": "나스닥 담는 해외주식 1% 초고수들…SOXL은 '놓아줄 때' 한국경제",
+   "title": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] - 한국경제",
+   "summary": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T15:08+09:00",
+   "at": "2026-12-02T06:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[증시-마감] 외국인 사흘째 '사자'…코스피 1%대 상승, 코스닥은 막판 반락 - KB Think",
-   "summary": "[증시-마감] 외국인 사흘째 '사자'…코스피 1%대 상승, 코스닥은 막판 반락 KB Think",
+   "title": "증안펀드 기대감에 돌아온 외국인...국내 증시 12월 '산타 랠리' 있을까 [스타트 경제] - YTN",
+   "summary": "증안펀드 기대감에 돌아온 외국인...국내 증시 12월 '산타 랠리' 있을까 [스타트 경제] YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T16:00+09:00",
+   "at": "2026-12-02T07:29+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이",
-   "summary": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] 머니투데이",
+   "title": "美 3대지수 급등에 국내 증시도 ‘훈풍’…삼전닉스 장중 3~4%대 ‘쑥’ - 매일경제 마켓",
+   "summary": "美 3대지수 급등에 국내 증시도 ‘훈풍’…삼전닉스 장중 3~4%대 ‘쑥’ 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T15:58+09:00",
+   "at": "2026-12-02T09:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "모건스탠리 \"미 증시 다음 상승장 시작...지금 저점 매수할 때\" - YTN",
-   "summary": "모건스탠리 \"미 증시 다음 상승장 시작...지금 저점 매수할 때\" YTN",
+   "title": "[3분증시] 뉴욕증시, 3거래일 연속 상승 - 연합뉴스 한민족센터",
+   "summary": "[3분증시] 뉴욕증시, 3거래일 연속 상승 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T09:24+09:00",
+   "at": "2026-12-02T07:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ - 뉴스1",
-   "summary": "[뉴욕개장] AI주 회복세 속 혼조 출발…나스닥 0.36%↑ 뉴스1",
+   "title": "[GAM] 미국 은행권, 연준 레포기구서 대규모 차입 - 뉴스핌",
+   "summary": "[GAM] 미국 은행권, 연준 레포기구서 대규모 차입 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-01T23:40+09:00",
+   "at": "2026-12-02T08:34+09:00",
    "label": null,
    "tickers": []
   }
