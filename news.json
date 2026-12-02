@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T20:58:35+09:00",
+ "fetchedAt": "2026-12-03T01:48:27+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,50 @@
  },
  "items": [
   {
-   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+   "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T20:34+09:00",
+   "at": "2026-12-03T01:23+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+   "summary": "",
+   "source": "CNBC Top News",
+   "at": "2026-12-03T01:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+   "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+   "source": "CNBC Top News",
+   "at": "2026-12-03T01:48+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "source": "CNBC Top News",
+   "at": "2026-12-03T00:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
+   "summary": "The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.",
+   "source": "CNBC Top News",
+   "at": "2026-12-03T00:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Here's why apartment rents heated up during the slowest month of the year",
+   "summary": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
+   "source": "CNBC Top News",
+   "at": "2026-12-03T01:31+09:00",
    "label": null,
    "tickers": []
   },
@@ -22,103 +62,71 @@
    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
    "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T20:17+09:00",
+   "at": "2026-12-02T23:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+   "title": "Buffett warned the stock market was turning into a 'casino' in his final interviews",
+   "summary": "In his final interviews with CNBC, Warren Buffett, who passed away Tuesday at the age of 96, warned that the stock market was akin to a casino.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T15:43+09:00",
+   "at": "2026-12-02T10:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "MLB begins player lockout after failing to reach new labor deal",
-   "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
+   "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+   "summary": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T14:34+09:00",
+   "at": "2026-12-03T00:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-   "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T04:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-   "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T13:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T08:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
    "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T12:32+09:00",
+   "at": "2026-12-02T23:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T04:57+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-   "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T08:49+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
-   "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+   "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
    "source": "MarketWatch",
-   "at": "2026-12-02T20:45+09:00",
+   "at": "2026-12-03T01:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-   "summary": "Strategists at the British bank HSBC argued that valuations have hit 2022 lows while cloud revenues are set to soar.",
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
    "source": "MarketWatch",
-   "at": "2026-12-02T20:31+09:00",
+   "at": "2026-12-03T01:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
    "source": "MarketWatch",
-   "at": "2026-12-02T20:15+09:00",
+   "at": "2026-12-03T01:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-   "summary": "One research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.",
+   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
    "source": "MarketWatch",
-   "at": "2026-12-02T20:05+09:00",
+   "at": "2026-12-03T01:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+   "source": "MarketWatch",
+   "at": "2026-12-03T00:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -126,55 +134,47 @@
    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
    "source": "MarketWatch",
-   "at": "2026-12-02T19:15+09:00",
+   "at": "2026-12-03T00:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "summary": "The investment world is remembering the late, great Warren Buffett.",
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
    "source": "MarketWatch",
-   "at": "2026-12-02T19:06+09:00",
+   "at": "2026-12-02T23:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
-   "summary": "Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.",
+   "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+   "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
    "source": "MarketWatch",
-   "at": "2026-12-02T18:58+09:00",
+   "at": "2026-12-02T22:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
    "source": "MarketWatch",
-   "at": "2026-12-02T12:15+09:00",
+   "at": "2026-12-02T22:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-   "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most success",
+   "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+   "summary": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
    "source": "MarketWatch",
-   "at": "2026-12-02T10:07+09:00",
+   "at": "2026-12-02T22:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-   "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-   "source": "MarketWatch",
-   "at": "2026-12-02T10:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ - 연합인포맥스",
-   "summary": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ 연합인포맥스",
+   "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ | - 연합인포맥스",
+   "summary": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ | 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T19:13+09:00",
+   "at": "2026-12-02T19:19+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,26 +187,18 @@
    "tickers": []
   },
   {
+   "title": "호주 핀테크 기업 집(Zip), 미국 사업 독립 추진…나스닥 입성 도전 - 제민일보",
+   "summary": "호주 핀테크 기업 집(Zip), 미국 사업 독립 추진…나스닥 입성 도전 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T18:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "금값, 미국 고용 호조에 연준 금리 인상 전망 이어지며 하락 후 안정 - Investing.com 한국어",
    "summary": "금값, 미국 고용 호조에 연준 금리 인상 전망 이어지며 하락 후 안정 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-02T11:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시 개장 전 기술주 흔들…나스닥 선물 1% 밀려 - 제민일보",
-   "summary": "美 증시 개장 전 기술주 흔들…나스닥 선물 1% 밀려 제민일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T18:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 - KB Think",
-   "summary": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T15:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,14 +219,6 @@
    "tickers": []
   },
   {
-   "title": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파 - 포커스온경제",
-   "summary": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파 포커스온경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T15:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "12월 2일(수) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
    "summary": "12월 2일(수) 오전 브리핑(미국 증시) 데일리바이트(DAILY BYTE)",
    "source": "Google뉴스(미국 증시)",
@@ -243,10 +227,26 @@
    "tickers": []
   },
   {
-   "title": "[일본 증시] 닛케이, 5일 연속 상승...6만1000선 돌파 후 상승폭 축소 - 뉴스핌",
-   "summary": "[일본 증시] 닛케이, 5일 연속 상승...6만1000선 돌파 후 상승폭 축소 뉴스핌",
+   "title": "낙폭 절반 만회한 美 증시…기술주·거래량 부진에 ‘불안한 반등’｜Global Money Club - 중앙일보",
+   "summary": "낙폭 절반 만회한 美 증시…기술주·거래량 부진에 ‘불안한 반등’｜Global Money Club 중앙일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T16:14+09:00",
+   "at": "2026-12-02T23:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 - KB Think",
+   "summary": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T15:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미 10년물 국채금리 5% 돌파에 비트코인 약세…나스닥·엔비디아 안정세 - CoinDesk",
+   "summary": "미 10년물 국채금리 5% 돌파에 비트코인 약세…나스닥·엔비디아 안정세 CoinDesk",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T21:45+09:00",
    "label": null,
    "tickers": []
   }
