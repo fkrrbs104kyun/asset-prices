@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T13:48:22+09:00",
+ "fetchedAt": "2026-12-02T20:58:35+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,42 +11,42 @@
  },
  "items": [
   {
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
    "source": "CNBC Top News",
-   "at": "2026-12-02T10:10+09:00",
+   "at": "2026-12-02T20:34+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-   "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
+   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T13:21+09:00",
+   "at": "2026-12-02T20:17+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T12:32+09:00",
+   "at": "2026-12-02T15:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+   "title": "MLB begins player lockout after failing to reach new labor deal",
+   "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T08:04+09:00",
+   "at": "2026-12-02T14:34+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+   "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+   "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T13:12+09:00",
+   "at": "2026-12-02T04:11+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,6 +59,22 @@
    "tickers": []
   },
   {
+   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+   "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+   "source": "CNBC Top News",
+   "at": "2026-12-02T08:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "source": "CNBC Top News",
+   "at": "2026-12-02T12:32+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
    "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
    "source": "CNBC Top News",
@@ -67,26 +83,66 @@
    "tickers": []
   },
   {
-   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-   "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+   "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
    "source": "CNBC Top News",
-   "at": "2026-12-02T08:14+09:00",
+   "at": "2026-12-02T08:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-   "summary": "Trump Accounts hit $9 billion in assets one year after the Dells' $6.25 billion pledge, but millions of families still haven’t claimed their accounts.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T03:35+09:00",
+   "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+   "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T20:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-   "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
-   "source": "CNBC Top News",
-   "at": "2026-12-02T02:45+09:00",
+   "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
+   "summary": "Strategists at the British bank HSBC argued that valuations have hit 2022 lows while cloud revenues are set to soar.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T20:31+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T20:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
+   "summary": "One research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T20:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "source": "MarketWatch",
+   "at": "2026-12-02T19:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+   "summary": "The investment world is remembering the late, great Warren Buffett.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T19:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
+   "summary": "Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.",
+   "source": "MarketWatch",
+   "at": "2026-12-02T18:58+09:00",
    "label": null,
    "tickers": []
   },
@@ -115,58 +171,42 @@
    "tickers": []
   },
   {
-   "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-   "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T09:30+09:00",
+   "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ - 연합인포맥스",
+   "summary": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T19:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T09:30+09:00",
+   "title": "“23시간 거래, 시간 연장 그 이상… ‘늘 열려 있는 시장’으로 간다” - 조선일보",
+   "summary": "“23시간 거래, 시간 연장 그 이상… ‘늘 열려 있는 시장’으로 간다” 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T15:36+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T09:00+09:00",
+   "title": "금값, 미국 고용 호조에 연준 금리 인상 전망 이어지며 하락 후 안정 - Investing.com 한국어",
+   "summary": "금값, 미국 고용 호조에 연준 금리 인상 전망 이어지며 하락 후 안정 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T11:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "source": "MarketWatch",
-   "at": "2026-12-02T08:45+09:00",
+   "title": "美 증시 개장 전 기술주 흔들…나스닥 선물 1% 밀려 - 제민일보",
+   "summary": "美 증시 개장 전 기술주 흔들…나스닥 선물 1% 밀려 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T18:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-   "source": "MarketWatch",
-   "at": "2026-12-02T07:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-   "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T07:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-   "source": "MarketWatch",
-   "at": "2026-12-02T06:58+09:00",
+   "title": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 - KB Think",
+   "summary": "[도쿄증시-마감] 엔비디아발 불확실성에 오후 들어 상승폭 축소 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T15:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +227,14 @@
    "tickers": []
   },
   {
+   "title": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파 - 포커스온경제",
+   "summary": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파 포커스온경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-02T15:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "12월 2일(수) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
    "summary": "12월 2일(수) 오전 브리핑(미국 증시) 데일리바이트(DAILY BYTE)",
    "source": "Google뉴스(미국 증시)",
@@ -195,58 +243,10 @@
    "tickers": []
   },
   {
-   "title": "AI주 강세 지속...미국증시 '또 상승', 나스닥 1.3% '껑충' - 초이스경제",
-   "summary": "AI주 강세 지속...미국증시 '또 상승', 나스닥 1.3% '껑충' 초이스경제",
+   "title": "[일본 증시] 닛케이, 5일 연속 상승...6만1000선 돌파 후 상승폭 축소 - 뉴스핌",
+   "summary": "[일본 증시] 닛케이, 5일 연속 상승...6만1000선 돌파 후 상승폭 축소 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T07:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망 - AI타임스",
-   "summary": "앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망 AI타임스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T12:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "증시 반등 의외의 복병…코스피는 ‘본전 심리’, 나스닥은 ‘금리 딜레마’ - 중앙일보",
-   "summary": "증시 반등 의외의 복병…코스피는 ‘본전 심리’, 나스닥은 ‘금리 딜레마’ 중앙일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T10:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "금값, 미국 고용지표 호조에 연준 금리 인상 전망 강화되며 하락세 지속 - Investing.com 한국어",
-   "summary": "금값, 미국 고용지표 호조에 연준 금리 인상 전망 강화되며 하락세 지속 Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T11:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "서학개미, 美 증시 불안에도 엔비디아 '베팅'…11월 역대급 순매수 - 글로벌이코노믹",
-   "summary": "서학개미, 美 증시 불안에도 엔비디아 '베팅'…11월 역대급 순매수 글로벌이코노믹",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T13:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Zip Co, 호주·미국 사업부 분할 검토…미국 자회사, 나스닥 상장 추진 - TradingView",
-   "summary": "Zip Co, 호주·미국 사업부 분할 검토…미국 자회사, 나스닥 상장 추진 TradingView",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T07:14+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] UBS '숏스퀴즈' 경고…AMD·마이크론 급등 - 자본시장뉴스",
-   "summary": "[미국증시] UBS '숏스퀴즈' 경고…AMD·마이크론 급등 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-02T08:40+09:00",
+   "at": "2026-12-02T16:14+09:00",
    "label": null,
    "tickers": []
   }
