@@ -1,29 +1,73 @@
 name: prices
 on:
   schedule:
-    # UTC 기준. 한국장 09:05~15:45 KST 20분마다 (Claude 갱신은 매시 40분)
-    - cron: "7,17,27,37,47,57 0-6 * * 1-5"
-    # 미국장: KST 00:05~00:45, 02:05~03:45, 05:05~06:45 (Claude 갱신 00:30, 03:00, 06:10)
-    - cron: "7,17,27,37,47,57 15,17,18,20,21 * * 1-5"
-  workflow_dispatch: {}
+    # UTC 기준. 아래 시각은 "수집 루프를 시작하는 시각"이야. 한 번 시작하면 장이 끝날 때까지(최대 5시간 40분) 10분마다 수집해서
+    # GitHub가 예약 실행을 건너뛰어도 끊기지 않아. 시작 시각을 여러 번 둔 건 시작 자체가 밀리거나 빠지는 경우를 대비한 거야.
+    # 한국장(KST 09:00~16:00 = UTC 00:00~07:00)
+    - cron: "5 0 * * 1-5"
+    - cron: "35 1 * * 1-5"
+    - cron: "5 3 * * 1-5"
+    - cron: "30 5 * * 1-5"
+    # 미국장(KST 00:00~07:00 = UTC 15:00~22:00, 한국 기준 화~토 새벽)
+    - cron: "5 15 * * 1-5"
+    - cron: "35 16 * * 1-5"
+    - cron: "5 18 * * 1-5"
+    - cron: "30 20 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "수동 실행 시 반복 수집할 분 (0이면 한 번만)"
+        default: "0"
   push:
     branches: [main]
     paths: ["fetch_prices.py", "tickers.json", ".github/workflows/prices.yml"]
 permissions:
   contents: write
-concurrency: prices
+# 반복 수집(loop)은 하나만, 그 밖의 한 번 실행(once)은 따로 돌게 해서 서로 막지 않게 해
+concurrency:
+  group: prices-${{ github.event_name == 'schedule' && 'loop' || 'once' }}
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python fetch_prices.py
-      - run: |
+      - name: 시세 수집 (10분 간격 반복)
+        env:
+          EVENT: ${{ github.event_name }}
+          MINUTES: ${{ github.event.inputs.minutes }}
+        run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add prices.json
-          git diff --cached --quiet || git commit -m "prices $(date -u +%FT%TZ)"
-          git push
+          START=$(date +%s)
+          H=$((10#$(date -u +%H)))
+          if [ "$EVENT" = "schedule" ]; then
+            if [ "$H" -lt 12 ]; then END=$(date -u -d "today 07:00" +%s); else END=$(date -u -d "today 22:00" +%s); fi
+            MAXEND=$((START + 340*60))
+            [ "$END" -gt "$MAXEND" ] && END=$MAXEND
+          elif [ "${MINUTES:-0}" -gt 0 ] 2>/dev/null; then
+            END=$((START + MINUTES*60))
+          else
+            END=$START
+          fi
+          echo "시작 $(date -u +%FT%TZ), 종료 목표 $(date -u -d @$END +%FT%TZ)"
+          while true; do
+            T0=$(date +%s)
+            python fetch_prices.py || echo "수집 실패(이전 값 유지)"
+            git add prices.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "prices $(date -u +%FT%TZ)"
+              for k in 1 2 3 4; do
+                git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                sleep 5
+              done
+            fi
+            NOW=$(date +%s)
+            [ "$NOW" -ge "$END" ] && break
+            NEXT=$((T0 + 600))
+            [ "$NEXT" -gt "$END" ] && NEXT=$END
+            [ "$NEXT" -gt "$NOW" ] && sleep $((NEXT - NOW))
+          done
