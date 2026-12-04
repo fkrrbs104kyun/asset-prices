@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T01:49:17+09:00",
+ "fetchedAt": "2026-12-04T10:29:30+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,58 @@
  },
  "items": [
   {
-   "title": "Bitcoin drops 8% as quantum security worries grow",
-   "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
    "source": "CNBC Top News",
-   "at": "2026-12-04T01:30+09:00",
+   "at": "2026-12-04T07:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Anthropic will join the Nasdaq-100 on Dec. 21",
+   "summary": "",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T10:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T07:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T08:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+   "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T06:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T06:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Anthropic rises 8%, closing above $111.50 debut price",
+   "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+   "source": "CNBC Top News",
+   "at": "2026-12-04T06:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -22,87 +70,39 @@
    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
    "source": "CNBC Top News",
-   "at": "2026-12-04T01:47+09:00",
+   "at": "2026-12-04T04:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Tech companies give markets a scare about encryption. What investors need to know",
-   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
    "source": "CNBC Top News",
-   "at": "2026-12-03T23:13+09:00",
+   "at": "2026-12-04T08:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-   "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
    "source": "CNBC Top News",
-   "at": "2026-12-04T00:00+09:00",
+   "at": "2026-12-04T09:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-   "source": "CNBC Top News",
-   "at": "2026-12-03T23:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-   "source": "CNBC Top News",
-   "at": "2026-12-04T01:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-   "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
-   "source": "CNBC Top News",
-   "at": "2026-12-04T01:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Buffett's best advice for most individual investors",
-   "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
-   "source": "CNBC Top News",
-   "at": "2026-12-03T22:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-   "summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
-   "source": "CNBC Top News",
-   "at": "2026-12-03T21:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-   "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the best-selling vehicles in the U.S. for a decade but sales have fallen in 2026.",
-   "source": "CNBC Top News",
-   "at": "2026-12-03T23:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-   "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickp",
+   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+   "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
    "source": "MarketWatch",
-   "at": "2026-12-04T01:40+09:00",
+   "at": "2026-12-04T09:17+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-   "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
    "source": "MarketWatch",
-   "at": "2026-12-04T01:29+09:00",
+   "at": "2026-12-04T08:23+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,55 +110,7 @@
    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
    "source": "MarketWatch",
-   "at": "2026-12-04T01:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "source": "MarketWatch",
-   "at": "2026-12-04T01:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-   "source": "MarketWatch",
-   "at": "2026-12-04T00:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-   "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
-   "source": "MarketWatch",
-   "at": "2026-12-04T00:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
-   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-   "source": "MarketWatch",
-   "at": "2026-12-04T00:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-   "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-   "source": "MarketWatch",
-   "at": "2026-12-04T00:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-   "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
-   "source": "MarketWatch",
-   "at": "2026-12-04T00:05+09:00",
+   "at": "2026-12-04T08:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -166,87 +118,135 @@
    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
    "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
    "source": "MarketWatch",
-   "at": "2026-12-03T23:15+09:00",
+   "at": "2026-12-04T08:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대 - 전자신문",
-   "summary": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대 전자신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T11:09+09:00",
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+   "source": "MarketWatch",
+   "at": "2026-12-04T07:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락 By Investing.com - Investing.com 한국어",
-   "summary": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락 By Investing.com Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T21:40+09:00",
+   "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+   "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+   "source": "MarketWatch",
+   "at": "2026-12-04T07:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다 - 이코노미스트",
-   "summary": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다 이코노미스트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T16:38+09:00",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "source": "MarketWatch",
+   "at": "2026-12-04T07:33+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나 - 연합인포맥스",
-   "summary": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T12:00+09:00",
+   "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+   "summary": "AI is coming for encryption, and the fix will be costly.",
+   "source": "MarketWatch",
+   "at": "2026-12-04T07:26+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "“이젠 오전 11시에도 엔비디아 산다”…나스닥 23시간 거래, 서학개미 ‘이것’ 주의 - 데일리25",
-   "summary": "“이젠 오전 11시에도 엔비디아 산다”…나스닥 23시간 거래, 서학개미 ‘이것’ 주의 데일리25",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-04T00:05+09:00",
+   "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+   "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
+   "source": "MarketWatch",
+   "at": "2026-12-04T06:39+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시 23시간 거래 시작…'삼전이냐 엔비디아냐' 실시간 경쟁 - 머니투데이",
-   "summary": "美 증시 23시간 거래 시작…'삼전이냐 엔비디아냐' 실시간 경쟁 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T15:00+09:00",
+   "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+   "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+   "source": "MarketWatch",
+   "at": "2026-12-04T06:33+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[현장] 반도체 실적 좋아도 안심 못한다…韓증시, 미국 AI 투자에 ‘출렁’ - 뉴시안",
-   "summary": "[현장] 반도체 실적 좋아도 안심 못한다…韓증시, 미국 AI 투자에 ‘출렁’ 뉴시안",
+   "title": "“낮에도 미국주식 최대 200호가 확인”…한국투자증권, 나스닥 토탈뷰 확대 - 디지털데일리",
+   "summary": "“낮에도 미국주식 최대 200호가 확인”…한국투자증권, 나스닥 토탈뷰 확대 디지털데일리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T18:20+09:00",
+   "at": "2026-12-04T09:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "나스닥과 미국 거래소, 하루 23시간 거래 도입 시작 - IDNFinancials",
-   "summary": "나스닥과 미국 거래소, 하루 23시간 거래 도입 시작 IDNFinancials",
+   "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저 - 네이버페이 머니스토리",
+   "summary": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T21:20+09:00",
+   "at": "2026-12-04T09:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] AI주 투심 개선 속 혼조…日·臺↑中·홍콩↓ - KB Think",
-   "summary": "[亞증시-종합] AI주 투심 개선 속 혼조…日·臺↑中·홍콩↓ KB Think",
+   "title": "반도체·보안주 강세에 나스닥 상승 - KB Think",
+   "summary": "반도체·보안주 강세에 나스닥 상승 KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T17:11+09:00",
+   "at": "2026-12-04T07:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[뉴욕증시 프리뷰] 젠슨 황 청문회·고용지표 앞두고 선물 하락…보안·양자株 급등 - 뉴스핌",
-   "summary": "[뉴욕증시 프리뷰] 젠슨 황 청문회·고용지표 앞두고 선물 하락…보안·양자株 급등 뉴스핌",
+   "title": "美 NSA, AI 보안 '경고'...미국증시 '혼조', 빅테크 '뚝', 보안주 '점프' - 초이스경제",
+   "summary": "美 NSA, AI 보안 '경고'...미국증시 '혼조', 빅테크 '뚝', 보안주 '점프' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-03T21:28+09:00",
+   "at": "2026-12-04T08:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\" - 연합뉴스",
+   "summary": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\" 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T07:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운] - 한국경제",
+   "summary": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운] 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T06:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "한국투자증권, 미국주식 ‘나스닥 토탈뷰’ 주간거래까지 확대 - 뉴스드림",
+   "summary": "한국투자증권, 미국주식 ‘나스닥 토탈뷰’ 주간거래까지 확대 뉴스드림",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T09:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\" - YTN",
+   "summary": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\" YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T07:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "한국투자증권, 낮에도 美주식 200호가 본다…'나스닥 토탈뷰' 주간거래로 확대 - 서울경제TV",
+   "summary": "한국투자증권, 낮에도 美주식 200호가 본다…'나스닥 토탈뷰' 주간거래로 확대 서울경제TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T09:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국증시] 양자·보안주 급등…골드만, 마이크론 매수 상향 - 자본시장뉴스",
+   "summary": "[미국증시] 양자·보안주 급등…골드만, 마이크론 매수 상향 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-04T08:35+09:00",
    "label": null,
    "tickers": []
   }
