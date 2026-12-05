@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T09:14:59+09:00",
+ "fetchedAt": "2026-12-05T12:44:54+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -91,10 +91,26 @@
    "tickers": []
   },
   {
+   "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+   "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+   "source": "MarketWatch",
+   "at": "2026-12-05T12:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
    "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
    "source": "MarketWatch",
-   "at": "2026-12-05T08:55+09:00",
+   "at": "2026-12-05T11:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "source": "MarketWatch",
+   "at": "2026-12-05T10:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -155,18 +171,34 @@
    "tickers": []
   },
   {
-   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-   "source": "MarketWatch",
-   "at": "2026-12-05T07:15+09:00",
+   "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
+   "summary": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T10:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-   "source": "MarketWatch",
-   "at": "2026-12-05T07:00+09:00",
+   "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률 - 연합뉴스 한민족센터",
+   "summary": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률 연합뉴스 한민족센터",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T11:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
+   "summary": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T10:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래 - Chosunbiz",
+   "summary": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래 Chosunbiz",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T11:27+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,74 +211,42 @@
    "tickers": []
   },
   {
-   "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\" - 연합뉴스 한민족센터",
-   "summary": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\" 연합뉴스 한민족센터",
+   "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 - 서울경제TV",
+   "summary": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 서울경제TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T06:06+09:00",
+   "at": "2026-12-05T11:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "“엔비디아 보고서 제출 연기” 소식에 뉴욕 증시 하락 - 동아일보",
-   "summary": "“엔비디아 보고서 제출 연기” 소식에 뉴욕 증시 하락 동아일보",
+   "title": "美 증시, 하루 23시간 거래 시대 개막…서학개미 접근성 확대 - 산경투데이",
+   "summary": "美 증시, 하루 23시간 거래 시대 개막…서학개미 접근성 확대 산경투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T07:27+09:00",
+   "at": "2026-12-05T11:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나 - 연합뉴스",
-   "summary": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나 연합뉴스",
+   "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래 - MTN 머니투데이방송",
+   "summary": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래 MTN 머니투데이방송",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T07:57+09:00",
+   "at": "2026-12-05T12:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "CleanSpark 주가, 미국 증시 개장 전 4.5% 하락…이유는? - Investing.com 한국어",
-   "summary": "CleanSpark 주가, 미국 증시 개장 전 4.5% 하락…이유는? Investing.com 한국어",
+   "title": "한국투자증권, 미국주식 주간거래에 듀얼 시세…나스닥·ATS 호가 비교 - 시사캐스트",
+   "summary": "한국투자증권, 미국주식 주간거래에 듀얼 시세…나스닥·ATS 호가 비교 시사캐스트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-04T21:14+09:00",
+   "at": "2026-12-05T10:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락 - Chosunbiz",
-   "summary": "뉴욕증시, 엔비디아 약세에 혼조 출발… 나스닥 1%대 하락 Chosunbiz",
+   "title": "美 증시, 하루 23시간 거래로 전환…7일 오전 11시 첫 개장 - 블루밍비트",
+   "summary": "美 증시, 하루 23시간 거래로 전환…7일 오전 11시 첫 개장 블루밍비트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-04T23:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주간 기준 2% 상승 - 뉴스핌",
-   "summary": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주간 기준 2% 상승 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T03:40+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% 하락 - 뉴데일리 경제",
-   "summary": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% 하락 뉴데일리 경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T08:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락 | - 연합인포맥스",
-   "summary": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락 | 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-04T19:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 - https://www.theconnectmoney.com/",
-   "summary": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대 https://www.theconnectmoney.com/",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T08:38+09:00",
+   "at": "2026-12-05T12:19+09:00",
    "label": null,
    "tickers": []
   }
