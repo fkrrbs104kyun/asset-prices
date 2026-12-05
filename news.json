@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T12:44:54+09:00",
+ "fetchedAt": "2026-12-05T19:42:44+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -15,6 +15,14 @@
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC Top News",
    "at": "2026-12-05T06:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump names Michael Waltz as White House press secretary",
+   "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T15:23+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,34 +43,18 @@
    "tickers": []
   },
   {
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
    "source": "CNBC Top News",
    "at": "2026-12-05T06:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T05:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How cryptography guards what matters most: Visualization",
-   "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T02:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T05:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -87,6 +79,14 @@
    "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
    "source": "CNBC Top News",
    "at": "2026-12-04T23:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+   "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T05:44+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,10 +179,34 @@
    "tickers": []
   },
   {
-   "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률 - 연합뉴스 한민족센터",
-   "summary": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률 연합뉴스 한민족센터",
+   "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
+   "summary": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 조선일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T11:07+09:00",
+   "at": "2026-12-05T14:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] - 에너지경제신문",
+   "summary": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] 에너지경제신문",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T12:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 - 자본시장뉴스",
+   "summary": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T17:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 - 뉴시스",
+   "summary": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 뉴시스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T18:36+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,14 +219,6 @@
    "tickers": []
   },
   {
-   "title": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래 - Chosunbiz",
-   "summary": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래 Chosunbiz",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T11:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' - 초이스경제",
    "summary": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' 초이스경제",
    "source": "Google뉴스(미국 증시)",
@@ -211,42 +227,26 @@
    "tickers": []
   },
   {
+   "title": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작 - 이코노미스트",
+   "summary": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작 이코노미스트",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T16:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능 - 매일경제 마켓",
+   "summary": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T11:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 - 서울경제TV",
    "summary": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 서울경제TV",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-05T11:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시, 하루 23시간 거래 시대 개막…서학개미 접근성 확대 - 산경투데이",
-   "summary": "美 증시, 하루 23시간 거래 시대 개막…서학개미 접근성 확대 산경투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T11:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래 - MTN 머니투데이방송",
-   "summary": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래 MTN 머니투데이방송",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T12:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한국투자증권, 미국주식 주간거래에 듀얼 시세…나스닥·ATS 호가 비교 - 시사캐스트",
-   "summary": "한국투자증권, 미국주식 주간거래에 듀얼 시세…나스닥·ATS 호가 비교 시사캐스트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T10:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시, 하루 23시간 거래로 전환…7일 오전 11시 첫 개장 - 블루밍비트",
-   "summary": "美 증시, 하루 23시간 거래로 전환…7일 오전 11시 첫 개장 블루밍비트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T12:19+09:00",
    "label": null,
    "tickers": []
   }
