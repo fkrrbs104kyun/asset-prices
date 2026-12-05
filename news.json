@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T19:42:44+09:00",
+ "fetchedAt": "2026-12-06T00:29:22+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,34 @@
  },
  "items": [
   {
-   "title": "Bitcoin faces a race against time to prepare for quantum threat",
-   "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T06:28+09:00",
+   "at": "2026-12-05T22:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T22:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+   "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T21:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T00:23+09:00",
    "label": null,
    "tickers": []
   },
@@ -22,119 +46,63 @@
    "title": "Trump names Michael Waltz as White House press secretary",
    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T15:23+09:00",
+   "at": "2026-12-06T00:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T07:49+09:00",
+   "at": "2026-12-05T22:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T05:51+09:00",
+   "at": "2026-12-05T22:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
+   "summary": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T15:00+09:00",
+   "at": "2026-12-05T22:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+   "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+   "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T06:11+09:00",
+   "at": "2026-12-05T22:06+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+   "title": "How new student loan limits could upend a growing healthcare profession",
+   "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T04:08+09:00",
+   "at": "2026-12-05T23:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T07:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-   "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
-   "source": "CNBC Top News",
-   "at": "2026-12-04T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T05:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-   "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
    "source": "MarketWatch",
-   "at": "2026-12-05T12:07+09:00",
+   "at": "2026-12-05T22:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-   "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
    "source": "MarketWatch",
-   "at": "2026-12-05T11:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-   "source": "MarketWatch",
-   "at": "2026-12-05T10:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-   "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T08:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "source": "MarketWatch",
-   "at": "2026-12-05T08:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-   "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-   "source": "MarketWatch",
-   "at": "2026-12-05T08:08+09:00",
+   "at": "2026-12-05T22:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -142,31 +110,71 @@
    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
    "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
    "source": "MarketWatch",
-   "at": "2026-12-05T08:07+09:00",
+   "at": "2026-12-05T22:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+   "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
    "source": "MarketWatch",
-   "at": "2026-12-05T08:01+09:00",
+   "at": "2026-12-05T22:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
    "source": "MarketWatch",
-   "at": "2026-12-05T08:00+09:00",
+   "at": "2026-12-05T22:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "title": "How to invest your retirement account like Warren Buffett",
+   "summary": "These three principles don’t have much to do with stock picking or market timing.",
    "source": "MarketWatch",
-   "at": "2026-12-05T07:30+09:00",
+   "at": "2026-12-05T22:14+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why has the stock market’s most famous predictor failed?",
+   "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+   "source": "MarketWatch",
+   "at": "2026-12-05T22:14+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "What it’s like to study abroad — 40 years after graduating from college",
+   "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
+   "source": "MarketWatch",
+   "at": "2026-12-05T22:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+   "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+   "source": "MarketWatch",
+   "at": "2026-12-05T22:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "What Warren Buffett can teach families about estate planning",
+   "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+   "source": "MarketWatch",
+   "at": "2026-12-05T22:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레",
+   "summary": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 한겨레",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T22:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +195,14 @@
    "tickers": []
   },
   {
+   "title": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 - 뉴시스",
+   "summary": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 뉴시스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T18:36+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] - 에너지경제신문",
    "summary": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] 에너지경제신문",
    "source": "Google뉴스(미국 증시)",
@@ -195,18 +211,10 @@
    "tickers": []
   },
   {
-   "title": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 - 자본시장뉴스",
-   "summary": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 자본시장뉴스",
+   "title": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매 - https://www.moneystorm.kr/",
+   "summary": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매 https://www.moneystorm.kr/",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T17:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 - 뉴시스",
-   "summary": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 뉴시스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T18:36+09:00",
+   "at": "2026-12-05T18:03+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,26 +227,10 @@
    "tickers": []
   },
   {
-   "title": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' - 초이스경제",
-   "summary": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' 초이스경제",
+   "title": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 - 자본시장뉴스",
+   "summary": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T06:34+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작 - 이코노미스트",
-   "summary": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작 이코노미스트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T16:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능 - 매일경제 마켓",
-   "summary": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능 매일경제 마켓",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T11:30+09:00",
+   "at": "2026-12-05T17:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -247,6 +239,14 @@
    "summary": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 서울경제TV",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-05T11:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' - 초이스경제",
+   "summary": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' 초이스경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-05T06:34+09:00",
    "label": null,
    "tickers": []
   }
