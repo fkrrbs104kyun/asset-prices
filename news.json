@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T00:29:22+09:00",
+ "fetchedAt": "2026-12-06T09:01:51+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -10,22 +10,6 @@
   "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
-  {
-   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T22:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T22:54+09:00",
-   "label": null,
-   "tickers": []
-  },
   {
    "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
    "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
@@ -43,6 +27,30 @@
    "tickers": []
   },
   {
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T01:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T06:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The Path: A mother's fight to treat Angelman Syndrome",
+   "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
+   "source": "CNBC Top News",
+   "at": "2026-12-05T09:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Trump names Michael Waltz as White House press secretary",
    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
    "source": "CNBC Top News",
@@ -51,18 +59,18 @@
    "tickers": []
   },
   {
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T22:00+09:00",
+   "at": "2026-12-05T07:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
    "source": "CNBC Top News",
-   "at": "2026-12-05T22:40+09:00",
+   "at": "2026-12-05T09:09+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +91,58 @@
    "tickers": []
   },
   {
-   "title": "How new student loan limits could upend a growing healthcare profession",
-   "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T23:30+09:00",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "source": "MarketWatch",
+   "at": "2026-12-06T07:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T05:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T04:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T03:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T01:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T01:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "source": "MarketWatch",
+   "at": "2026-12-06T01:01+09:00",
    "label": null,
    "tickers": []
   },
@@ -115,74 +171,18 @@
    "tickers": []
   },
   {
-   "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-   "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How to invest your retirement account like Warren Buffett",
-   "summary": "These three principles don’t have much to do with stock picking or market timing.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:14+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why has the stock market’s most famous predictor failed?",
-   "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:14+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "What it’s like to study abroad — 40 years after graduating from college",
-   "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-   "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "What Warren Buffett can teach families about estate planning",
-   "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-   "source": "MarketWatch",
-   "at": "2026-12-05T22:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레",
-   "summary": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 한겨레",
+   "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 - MBC 뉴스",
+   "summary": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T22:00+09:00",
+   "at": "2026-12-06T06:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
-   "summary": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 연합뉴스TV",
+   "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 - 연합뉴스",
+   "summary": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T10:50+09:00",
+   "at": "2026-12-06T06:25+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,58 +195,58 @@
    "tickers": []
   },
   {
-   "title": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 - 뉴시스",
-   "summary": "한국 낮에도 문 여는 美 나스닥…7일부터 하루 23시간 거래 뉴시스",
+   "title": "미국 증시 '23시간 거래' 개막, 증권가 수수료 경쟁 대신 '거래 편의성'으로 승부 - 비즈니스포스트",
+   "summary": "미국 증시 '23시간 거래' 개막, 증권가 수수료 경쟁 대신 '거래 편의성'으로 승부 비즈니스포스트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T18:36+09:00",
+   "at": "2026-12-06T06:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] - 에너지경제신문",
-   "summary": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] 에너지경제신문",
+   "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈 - 제민일보",
+   "summary": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈 제민일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T12:21+09:00",
+   "at": "2026-12-06T07:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매 - https://www.moneystorm.kr/",
-   "summary": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매 https://www.moneystorm.kr/",
+   "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레",
+   "summary": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 한겨레",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T18:03+09:00",
+   "at": "2026-12-05T22:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
-   "summary": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 연합뉴스",
+   "title": "나스닥 23시간 거래 개시···낮에 열리는 미국 장, 어떨까? - 글로벌E",
+   "summary": "나스닥 23시간 거래 개시···낮에 열리는 미국 장, 어떨까? 글로벌E",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T10:43+09:00",
+   "at": "2026-12-06T06:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 - 자본시장뉴스",
-   "summary": "[미국증시] 고용 쇼크에도 긴축…젠슨 황 퇴진 베팅 과반 자본시장뉴스",
+   "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 - 매일경제 마켓",
+   "summary": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T17:00+09:00",
+   "at": "2026-12-06T06:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 - 서울경제TV",
-   "summary": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여 서울경제TV",
+   "title": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까 - 뉴시스",
+   "summary": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까 뉴시스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T11:22+09:00",
+   "at": "2026-12-06T07:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' - 초이스경제",
-   "summary": "AI 우려 재부각...미국증시 '뚝', 나스닥 '급락' 초이스경제",
+   "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
+   "summary": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 연합뉴스TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T06:34+09:00",
+   "at": "2026-12-05T10:50+09:00",
    "label": null,
    "tickers": []
   }
