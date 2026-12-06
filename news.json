@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T12:42:16+09:00",
+ "fetchedAt": "2026-12-06T19:41:18+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,10 +19,34 @@
    "tickers": []
   },
   {
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T19:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC Top News",
    "at": "2026-12-06T00:23+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+   "source": "CNBC Top News",
+   "at": "2026-12-06T15:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,34 +83,10 @@
    "tickers": []
   },
   {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T07:49+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-   "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T09:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
    "summary": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
    "source": "CNBC Top News",
    "at": "2026-12-05T22:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-   "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T22:06+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,6 +171,14 @@
    "tickers": []
   },
   {
+   "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? - YTN",
+   "summary": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-06T16:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 - MBC 뉴스",
    "summary": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
@@ -179,74 +187,66 @@
    "tickers": []
   },
   {
-   "title": "美 증시 하루 23시간 거래 시대…한국서 오전 11시부터 거래 - 매일경제 마켓",
-   "summary": "美 증시 하루 23시간 거래 시대…한국서 오전 11시부터 거래 매일경제 마켓",
+   "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
+   "summary": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 한겨레",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T11:00+09:00",
+   "at": "2026-12-06T14:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 - 연합뉴스",
-   "summary": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 연합뉴스",
+   "title": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 - 매일신문",
+   "summary": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 매일신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T06:25+09:00",
+   "at": "2026-12-06T18:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 '23시간 거래' 개막, 증권사 서학개미 겨냥 수수료 경쟁 대신 '거래 편의성'으로 승부 - 비즈니스포스트",
-   "summary": "미국 증시 '23시간 거래' 개막, 증권사 서학개미 겨냥 수수료 경쟁 대신 '거래 편의성'으로 승부 비즈니스포스트",
+   "title": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\" - 한국경제",
+   "summary": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\" 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T06:00+09:00",
+   "at": "2026-12-06T13:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈 - 제민일보",
-   "summary": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈 제민일보",
+   "title": "[기획] 간밤 엔비디아에 울고 웃던 삼전닉스…이젠 대낮에도 - 매일일보",
+   "summary": "[기획] 간밤 엔비디아에 울고 웃던 삼전닉스…이젠 대낮에도 매일일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T07:07+09:00",
+   "at": "2026-12-06T12:52+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 - YTN",
-   "summary": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 YTN",
+   "title": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 - 자유일보",
+   "summary": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 자유일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T12:16+09:00",
+   "at": "2026-12-06T16:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 - 연합인포맥스",
-   "summary": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 연합인포맥스",
+   "title": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 - https://www.moneystorm.kr/",
+   "summary": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 https://www.moneystorm.kr/",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T10:34+09:00",
+   "at": "2026-12-06T10:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "서학개미 낮에도 미국 주식 산다 - 매일일보",
-   "summary": "서학개미 낮에도 미국 주식 산다 매일일보",
+   "title": "서학개미, 낮에도 美주식거래 가능해진다…내일부터 日23시간 열어 - 동아일보",
+   "summary": "서학개미, 낮에도 美주식거래 가능해진다…내일부터 日23시간 열어 동아일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T10:00+09:00",
+   "at": "2026-12-06T14:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
-   "summary": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 조선일보",
+   "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 | - 연합인포맥스",
+   "summary": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 | 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-05T14:54+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "나스닥 하루 23시간 거래 시대 개막…국내 증시 수급 부담 커지나 - 산경투데이",
-   "summary": "나스닥 하루 23시간 거래 시대 개막…국내 증시 수급 부담 커지나 산경투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-06T11:24+09:00",
+   "at": "2026-12-06T10:38+09:00",
    "label": null,
    "tickers": []
   }
