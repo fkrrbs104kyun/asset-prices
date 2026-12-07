@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T19:56:46+09:00",
+ "fetchedAt": "2026-12-08T00:49:35+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,58 +11,66 @@
  },
  "items": [
   {
-   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-   "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T19:30+09:00",
+   "at": "2026-12-07T23:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-   "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+   "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+   "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T19:25+09:00",
+   "at": "2026-12-07T23:51+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-   "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
+   "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+   "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T18:54+09:00",
+   "at": "2026-12-07T22:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+   "title": "New York Times to acquire film review platform Letterboxd",
+   "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T23:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+   "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T20:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+   "summary": "New York City will hold hearings on prediction markets, following a report that individual traders on Kalshi lost money in aggregate while institutions gained.",
+   "source": "CNBC Top News",
+   "at": "2026-12-08T00:32+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+   "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T20:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
    "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T14:49+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-   "source": "CNBC Top News",
-   "at": "2026-12-07T05:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-   "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-   "source": "CNBC Top News",
-   "at": "2026-12-07T16:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-   "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-   "source": "CNBC Top News",
-   "at": "2026-12-07T11:47+09:00",
+   "at": "2026-12-07T23:09+09:00",
    "label": null,
    "tickers": []
   },
@@ -78,31 +86,23 @@
    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
    "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T11:20+09:00",
+   "at": "2026-12-07T22:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-   "source": "CNBC Top News",
-   "at": "2026-12-06T19:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-   "summary": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
+   "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
+   "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
    "source": "MarketWatch",
-   "at": "2026-12-07T19:38+09:00",
+   "at": "2026-12-08T00:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+   "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
    "source": "MarketWatch",
-   "at": "2026-12-07T19:30+09:00",
+   "at": "2026-12-08T00:39+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,63 +110,63 @@
    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
    "summary": "“My husband received $5,000, but I believe the rest of his family received more.”",
    "source": "MarketWatch",
-   "at": "2026-12-07T19:15+09:00",
+   "at": "2026-12-08T00:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-   "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+   "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+   "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
    "source": "MarketWatch",
-   "at": "2026-12-07T19:06+09:00",
+   "at": "2026-12-08T00:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
-   "summary": "Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million—just seven weeks after putting it on the market.",
+   "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+   "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500.",
    "source": "MarketWatch",
-   "at": "2026-12-07T19:02+09:00",
+   "at": "2026-12-08T00:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
-   "summary": "Kanye West is attempting to sell with yet another piece of his sprawling real estate portfolio, while facing a foreclosure lawsuit over allegedly unpaid homeowners association fees.",
+   "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+   "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
    "source": "MarketWatch",
-   "at": "2026-12-07T18:58+09:00",
+   "at": "2026-12-07T23:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+   "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
    "source": "MarketWatch",
-   "at": "2026-12-07T08:30+09:00",
+   "at": "2026-12-07T23:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+   "summary": "Jeff Bezos’s space company just completed its first round of external financing.",
    "source": "MarketWatch",
-   "at": "2026-12-07T08:15+09:00",
+   "at": "2026-12-07T23:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+   "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
    "source": "MarketWatch",
-   "at": "2026-12-07T08:00+09:00",
+   "at": "2026-12-07T23:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+   "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
+   "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
    "source": "MarketWatch",
-   "at": "2026-12-07T03:41+09:00",
+   "at": "2026-12-07T23:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +187,22 @@
    "tickers": []
   },
   {
+   "title": "뉴욕증시 야간거래 개막, 한국 낮에도 미국 주식 산다 - 데일리바이트(DAILY BYTE)",
+   "summary": "뉴욕증시 야간거래 개막, 한국 낮에도 미국 주식 산다 데일리바이트(DAILY BYTE)",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-08T00:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 개장 전: 테슬라 급락, Nvidia·Anthropic 하락 - Investing.com 한국어",
+   "summary": "미국 증시 개장 전: 테슬라 급락, Nvidia·Anthropic 하락 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-07T21:34+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "美 증시 야간거래 개막‥한국서도 낮에 미국 주식 거래 - MBC 뉴스",
    "summary": "美 증시 야간거래 개막‥한국서도 낮에 미국 주식 거래 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
@@ -203,10 +219,18 @@
    "tickers": []
   },
   {
-   "title": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은? - 매일경제 마켓",
-   "summary": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은? 매일경제 마켓",
+   "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 - 연합뉴스",
+   "summary": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T17:17+09:00",
+   "at": "2026-12-07T08:17+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美증시 야간거래 개막…AI 기술주에 투자 집중 - 연합뉴스TV",
+   "summary": "美증시 야간거래 개막…AI 기술주에 투자 집중 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-07T18:33+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +243,10 @@
    "tickers": []
   },
   {
-   "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 - 연합뉴스",
-   "summary": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 연합뉴스",
+   "title": "[미국 특징주] 모간스탠리 \"12월 FOMC, 증시 반등의 마지막 관문…강세로 결론날 것\" - 뉴스핌",
+   "summary": "[미국 특징주] 모간스탠리 \"12월 FOMC, 증시 반등의 마지막 관문…강세로 결론날 것\" 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T08:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美증시 야간거래 개막…AI 기술주에 투자 집중 - 연합뉴스 한민족센터",
-   "summary": "美증시 야간거래 개막…AI 기술주에 투자 집중 연합뉴스 한민족센터",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T18:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
-   "summary": "미국 증시 악재에도 코스피·코스닥 상승 출발 YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T09:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 - 한국경제",
-   "summary": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 한국경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T17:53+09:00",
+   "at": "2026-12-07T21:56+09:00",
    "label": null,
    "tickers": []
   }
