@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T09:04:01+09:00",
+ "fetchedAt": "2026-12-07T12:48:10+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,10 +19,34 @@
    "tickers": []
   },
   {
-   "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-   "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
    "source": "CNBC Top News",
-   "at": "2026-12-07T02:21+09:00",
+   "at": "2026-12-07T11:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T12:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T09:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+   "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+   "source": "CNBC Top News",
+   "at": "2026-12-07T11:20+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,26 +59,10 @@
    "tickers": []
   },
   {
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+   "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
    "source": "CNBC Top News",
-   "at": "2026-12-06T19:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-   "source": "CNBC Top News",
-   "at": "2026-12-06T15:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-   "source": "CNBC Top News",
-   "at": "2026-12-05T22:52+09:00",
+   "at": "2026-12-07T02:21+09:00",
    "label": null,
    "tickers": []
   },
@@ -75,18 +83,18 @@
    "tickers": []
   },
   {
-   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-   "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
    "source": "CNBC Top News",
-   "at": "2026-12-06T15:00+09:00",
+   "at": "2026-12-06T19:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "source": "CNBC Top News",
-   "at": "2026-12-07T00:06+09:00",
+   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+   "source": "MarketWatch",
+   "at": "2026-12-07T11:37+09:00",
    "label": null,
    "tickers": []
   },
@@ -163,42 +171,10 @@
    "tickers": []
   },
   {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-   "source": "MarketWatch",
-   "at": "2026-12-07T01:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
-   "summary": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 더스쿠프",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T04:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\" - 연합뉴스TV",
-   "summary": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\" 연합뉴스TV",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T01:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
    "summary": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 조선일보",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-07T08:47+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "오늘부터 나스닥 '종일 거래'‥국내 증시 영향은? - MBC 뉴스",
-   "summary": "오늘부터 나스닥 '종일 거래'‥국내 증시 영향은? MBC 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T06:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +187,66 @@
    "tickers": []
   },
   {
-   "title": "트럼프 “미국 금리 너무 높은 건 연준 잘못…대폭 인하해야” - KBS 뉴스",
-   "summary": "트럼프 “미국 금리 너무 높은 건 연준 잘못…대폭 인하해야” KBS 뉴스",
+   "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
+   "summary": "미국 증시 악재에도 코스피·코스닥 상승 출발 YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T04:20+09:00",
+   "at": "2026-12-07T09:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "야누스헨더슨이 꼽은 내년 6가지 투자 전략…\"S&P500 편중 벗어나야\" - KB Think",
-   "summary": "야누스헨더슨이 꼽은 내년 6가지 투자 전략…\"S&P500 편중 벗어나야\" KB Think",
+   "title": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도” - KBS 뉴스",
+   "summary": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도” KBS 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T08:25+09:00",
+   "at": "2026-12-07T08:26+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美나스닥, 하루 23시간 거래…서학개미 자금 이동 빨라지나 - 뉴시안",
-   "summary": "美나스닥, 하루 23시간 거래…서학개미 자금 이동 빨라지나 뉴시안",
+   "title": "나스닥 '종일 거래' 시작‥국내 증시 변수되나 - MBC 뉴스",
+   "summary": "나스닥 '종일 거래' 시작‥국내 증시 변수되나 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T06:51+09:00",
+   "at": "2026-12-07T12:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각' - 뉴스핌",
-   "summary": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각' 뉴스핌",
+   "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
+   "summary": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 더스쿠프",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T06:00+09:00",
+   "at": "2026-12-07T04:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는] - 머니투데이",
-   "summary": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는] 머니투데이",
+   "title": "오늘부터 나스닥 하루 23시간 거래…거래방식·수혜주 총정리 - 한국경제",
+   "summary": "오늘부터 나스닥 하루 23시간 거래…거래방식·수혜주 총정리 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T05:35+09:00",
+   "at": "2026-12-07T07:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 증시 23시간 거래 시대…서학개미에 달라지는 것들 - 딜사이트",
+   "summary": "美 증시 23시간 거래 시대…서학개미에 달라지는 것들 딜사이트",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-07T11:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시, 하루 23시간 거래체계로 전환 - 뉴스1",
+   "summary": "미국 증시, 하루 23시간 거래체계로 전환 뉴스1",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-07T11:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 - 문화일보",
+   "summary": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 문화일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-07T11:55+09:00",
    "label": null,
    "tickers": []
   }
