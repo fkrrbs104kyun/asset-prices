@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08T12:44:47+09:00",
+ "fetchedAt": "2026-12-08T19:44:26+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,6 +11,14 @@
  },
  "items": [
   {
+   "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+   "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+   "source": "CNBC Top News",
+   "at": "2026-12-08T19:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
    "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
    "source": "CNBC Top News",
@@ -19,42 +27,10 @@
    "tickers": []
   },
   {
-   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T12:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "U.S. State Department payment system hacked, shut down: NBC",
-   "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T11:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Australia charges man over alleged China foreign interference",
-   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T12:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-   "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T11:14+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-   "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T12:39+09:00",
+   "at": "2026-12-08T19:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,26 +43,82 @@
    "tickers": []
   },
   {
-   "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-   "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+   "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+   "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T09:55+09:00",
+   "at": "2026-12-08T08:36+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-   "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T04:53+09:00",
+   "at": "2026-12-08T15:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-   "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
+   "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+   "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T03:39+09:00",
+   "at": "2026-12-08T00:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+   "summary": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
+   "source": "CNBC Top News",
+   "at": "2026-12-08T06:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+   "summary": "",
+   "source": "CNBC Top News",
+   "at": "2026-12-08T00:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+   "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+   "source": "CNBC Top News",
+   "at": "2026-12-08T09:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+   "source": "MarketWatch",
+   "at": "2026-12-08T19:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+   "summary": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she’s building a farm for her family.",
+   "source": "MarketWatch",
+   "at": "2026-12-08T19:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+   "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+   "source": "MarketWatch",
+   "at": "2026-12-08T19:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+   "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+   "source": "MarketWatch",
+   "at": "2026-12-08T18:06+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,50 +171,18 @@
    "tickers": []
   },
   {
-   "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-   "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T06:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-   "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T06:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-   "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T06:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-   "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T06:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-   "summary": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 BBC",
+   "title": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복 - 연합인포맥스",
+   "summary": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-07T17:37+09:00",
+   "at": "2026-12-08T19:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 주가지수 선물 소폭 하락…AI 불확실성과 연준 금리 인상 우려 지속 - Investing.com 한국어",
-   "summary": "미국 주가지수 선물 소폭 하락…AI 불확실성과 연준 금리 인상 우려 지속 Investing.com 한국어",
+   "title": "나스닥 23시간 거래, 한낮에도 서학개미 몰렸다…거래대금 30%↑ - 머니투데이",
+   "summary": "나스닥 23시간 거래, 한낮에도 서학개미 몰렸다…거래대금 30%↑ 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T09:36+09:00",
+   "at": "2026-12-08T16:53+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,10 +195,34 @@
    "tickers": []
   },
   {
+   "title": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑ - 매일경제 마켓",
+   "summary": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑ 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-08T15:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 주가지수 선물 소폭 하락…AI 불확실성과 연준 금리 인상 우려 지속 - Investing.com 한국어",
+   "summary": "미국 주가지수 선물 소폭 하락…AI 불확실성과 연준 금리 인상 우려 지속 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-08T09:36+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[서울데이터랩]미국 증시, 기술주와 반도체 약세에 일제히 하락 마감 - 서울신문",
    "summary": "[서울데이터랩]미국 증시, 기술주와 반도체 약세에 일제히 하락 마감 서울신문",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-08T06:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "코스피 '미국 증시 하락'에 장중 5170선 약세, 코스닥은 690선 - 비즈니스포스트",
+   "summary": "코스피 '미국 증시 하락'에 장중 5170선 약세, 코스닥은 690선 비즈니스포스트",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-08T10:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +243,10 @@
    "tickers": []
   },
   {
-   "title": "비트코인 6440만 원대 상승, \"미국 연준 금리 결정이 가격 회복 시험대\" 전망도 - 비즈니스포스트",
-   "summary": "비트코인 6440만 원대 상승, \"미국 연준 금리 결정이 가격 회복 시험대\" 전망도 비즈니스포스트",
+   "title": "'무거운 입' vs '시장과 소통'…워시 연준의장 리더십 시험대 - 연합뉴스 한민족센터",
+   "summary": "'무거운 입' vs '시장과 소통'…워시 연준의장 리더십 시험대 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T09:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 경제, 고물가 속 고용시장 혼조…연준 연속 금리 인상 논쟁 - 아시아투데이",
-   "summary": "미국 경제, 고물가 속 고용시장 혼조…연준 연속 금리 인상 논쟁 아시아투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T09:40+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시도 밤낮없다…24시간 서울환시 달라질 수급은 - 연합인포맥스",
-   "summary": "美 증시도 밤낮없다…24시간 서울환시 달라질 수급은 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T10:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나 - 머니투데이",
-   "summary": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T11:44+09:00",
+   "at": "2026-12-08T16:02+09:00",
    "label": null,
    "tickers": []
   }
