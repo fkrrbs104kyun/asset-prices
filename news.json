@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T09:20:02+09:00",
+ "fetchedAt": "2026-12-09T13:04:16+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,42 @@
  },
  "items": [
   {
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T05:42+09:00",
+   "at": "2026-12-09T12:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T11:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T12:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "summary": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T12:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+   "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T09:43+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,58 +59,10 @@
    "tickers": []
   },
   {
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T07:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T01:05+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T04:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-   "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T08:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T08:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T09:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-   "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T01:58+09:00",
+   "at": "2026-12-09T12:14+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,10 +75,50 @@
    "tickers": []
   },
   {
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T07:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+   "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T05:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "source": "MarketWatch",
+   "at": "2026-12-09T11:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "source": "MarketWatch",
+   "at": "2026-12-09T11:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
    "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T08:55+09:00",
+   "at": "2026-12-09T10:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+   "source": "MarketWatch",
+   "at": "2026-12-09T09:31+09:00",
    "label": null,
    "tickers": []
   },
@@ -147,34 +171,26 @@
    "tickers": []
   },
   {
-   "title": "Has inflation peaked? This bond giant says yes.",
-   "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T06:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T06:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T06:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스 한민족센터",
    "summary": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-09T05:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야” - 전남일보|진일보",
+   "summary": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야” 전남일보|진일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T11:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 내일 기준금리 결정…“0.25%p 인상 확률 95.2%” - KBS 뉴스",
+   "summary": "미국 내일 기준금리 결정…“0.25%p 인상 확률 95.2%” KBS 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T08:16+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +203,14 @@
    "tickers": []
   },
   {
+   "title": "연준 금리 인상·Nvidia 공시 주목 속 미국 주가지수 선물 하락 - Investing.com 한국어",
+   "summary": "연준 금리 인상·Nvidia 공시 주목 속 미국 주가지수 선물 하락 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T09:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ - 신아일보",
    "summary": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ 신아일보",
    "source": "Google뉴스(미국 증시)",
@@ -195,26 +219,10 @@
    "tickers": []
   },
   {
-   "title": "미국증시 나스닥100 '상승'..스페이스X·보안주 '활짝', 반도체주 '혼조' - 초이스경제",
-   "summary": "미국증시 나스닥100 '상승'..스페이스X·보안주 '활짝', 반도체주 '혼조' 초이스경제",
+   "title": "[환율 전망] 연준 (Fed)의 시간, FOMC 경계에 혼조 예상 - KB Think",
+   "summary": "[환율 전망] 연준 (Fed)의 시간, FOMC 경계에 혼조 예상 KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T07:37+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호 - 뉴스핌",
-   "summary": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T08:32+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SK하이닉스 ADR, 127.75달러 마감…미국 나스닥서 2.47% 반등 - 제민일보",
-   "summary": "SK하이닉스 ADR, 127.75달러 마감…미국 나스닥서 2.47% 반등 제민일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T07:59+09:00",
+   "at": "2026-12-09T12:42+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,26 +235,18 @@
    "tickers": []
   },
   {
-   "title": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승 - 한국경제",
-   "summary": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승 한국경제",
+   "title": "5% 폭락하고 다음날 6% 급등…美 증시 변동성 키운 '이것' - 한국경제",
+   "summary": "5% 폭락하고 다음날 6% 급등…美 증시 변동성 키운 '이것' 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T06:05+09:00",
+   "at": "2026-12-09T09:34+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\" - KB Think",
-   "summary": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\" KB Think",
+   "title": "12월 9일(수) 오전 브리핑(미국 증시) / 데일리바이트(DAILY BYTE) - 데일리바이트",
+   "summary": "12월 9일(수) 오전 브리핑(미국 증시) / 데일리바이트(DAILY BYTE) 데일리바이트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T08:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 - 시사프리즘",
-   "summary": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 시사프리즘",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T04:30+09:00",
+   "at": "2026-12-09T09:21+09:00",
    "label": null,
    "tickers": []
   }
