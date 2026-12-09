@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T00:44:22+09:00",
+ "fetchedAt": "2026-12-09T09:20:02+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,54 +11,6 @@
  },
  "items": [
   {
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T00:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-   "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T00:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T22:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T00:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-   "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T00:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
-   "source": "CNBC Top News",
-   "at": "2026-12-08T23:40+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
    "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
    "source": "CNBC Top News",
@@ -67,42 +19,146 @@
    "tickers": []
   },
   {
-   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+   "title": "Congress scrambles to avoid government shutdown looming days away",
+   "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T09:07+09:00",
+   "at": "2026-12-09T08:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-   "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T23:00+09:00",
+   "at": "2026-12-09T07:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Congress eyes first farm bill passage since 2018",
-   "summary": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
    "source": "CNBC Top News",
-   "at": "2026-12-08T22:51+09:00",
+   "at": "2026-12-09T01:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
-   "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T04:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T08:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T08:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T09:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T01:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "source": "CNBC Top News",
+   "at": "2026-12-09T00:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T00:37+09:00",
+   "at": "2026-12-09T08:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-   "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+   "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
    "source": "MarketWatch",
-   "at": "2026-12-09T00:18+09:00",
+   "at": "2026-12-09T08:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T07:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T07:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+   "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chi",
+   "source": "MarketWatch",
+   "at": "2026-12-09T07:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+   "source": "MarketWatch",
+   "at": "2026-12-09T07:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+   "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T07:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Has inflation peaked? This bond giant says yes.",
+   "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T06:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "source": "MarketWatch",
+   "at": "2026-12-09T06:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,143 +166,87 @@
    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T00:01+09:00",
+   "at": "2026-12-09T06:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
-   "summary": "Some 300,000 cancellation threats just went out — nearly all to U.S. citizens and green-card holders",
-   "source": "MarketWatch",
-   "at": "2026-12-09T00:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-   "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
-   "source": "MarketWatch",
-   "at": "2026-12-09T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
-   "summary": "Here are your options when you’re already in retirement and money is tight",
-   "source": "MarketWatch",
-   "at": "2026-12-09T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why AT&T’s stock is falling in the wake of new financial projections",
-   "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T23:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-   "summary": "It might be easier than you think to get your money back on impulse buys.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T23:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "source": "MarketWatch",
-   "at": "2026-12-08T23:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
-   "summary": "As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.",
-   "source": "MarketWatch",
-   "at": "2026-12-08T22:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복 - 연합인포맥스",
-   "summary": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복 연합인포맥스",
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스 한민족센터",
+   "summary": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T19:28+09:00",
+   "at": "2026-12-09T05:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 개장 전: Nvidia 반등, Cogent는 FDA 안전성 요건에 급락 - Investing.com 한국어",
-   "summary": "미국 증시 개장 전: Nvidia 반등, Cogent는 FDA 안전성 요건에 급락 Investing.com 한국어",
+   "title": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% - 서울신문",
+   "summary": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% 서울신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T21:13+09:00",
+   "at": "2026-12-09T06:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "S&P500의 500개 기업은 누가 골랐을까요 - 네이버페이 머니스토리",
-   "summary": "S&P500의 500개 기업은 누가 골랐을까요 네이버페이 머니스토리",
+   "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ - 신아일보",
+   "summary": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ 신아일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T12:31+09:00",
+   "at": "2026-12-09T08:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시 프리뷰, AI 관련주 반등에 주가 선물 상승…연준 내년 금리 경로에 '촉각' - 뉴스핌",
-   "summary": "뉴욕증시 프리뷰, AI 관련주 반등에 주가 선물 상승…연준 내년 금리 경로에 '촉각' 뉴스핌",
+   "title": "미국증시 나스닥100 '상승'..스페이스X·보안주 '활짝', 반도체주 '혼조' - 초이스경제",
+   "summary": "미국증시 나스닥100 '상승'..스페이스X·보안주 '활짝', 반도체주 '혼조' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T22:01+09:00",
+   "at": "2026-12-09T07:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "코스피-코스닥, 미국 증시 약세 영향에 동반 하락 '낙폭은 크지 않아' - 베이비타임즈",
-   "summary": "코스피-코스닥, 미국 증시 약세 영향에 동반 하락 '낙폭은 크지 않아' 베이비타임즈",
+   "title": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호 - 뉴스핌",
+   "summary": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T10:35+09:00",
+   "at": "2026-12-09T08:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑ - 매일경제 마켓",
-   "summary": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑ 매일경제 마켓",
+   "title": "SK하이닉스 ADR, 127.75달러 마감…미국 나스닥서 2.47% 반등 - 제민일보",
+   "summary": "SK하이닉스 ADR, 127.75달러 마감…미국 나스닥서 2.47% 반등 제민일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T15:50+09:00",
+   "at": "2026-12-09T07:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미 증시 '23시간 시대' 개막...AI 불안·합병 무산에 기술주 '출렁' - YTN",
-   "summary": "미 증시 '23시간 시대' 개막...AI 불안·합병 무산에 기술주 '출렁' YTN",
+   "title": "비트코인 6390만 원대 약보합, 미국 연준 금리 결정 기다리며 관망세 - 비즈니스포스트",
+   "summary": "비트코인 6390만 원대 약보합, 미국 연준 금리 결정 기다리며 관망세 비즈니스포스트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T05:51+09:00",
+   "at": "2026-12-09T08:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "김진일 금통위원 \"미국 연준처럼 금통위 회의 줄일 필요 없어\" - 코인리더스",
-   "summary": "김진일 금통위원 \"미국 연준처럼 금통위 회의 줄일 필요 없어\" 코인리더스",
+   "title": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승 - 한국경제",
+   "summary": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T23:40+09:00",
+   "at": "2026-12-09T06:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는] - 머니투데이",
-   "summary": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는] 머니투데이",
+   "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\" - KB Think",
+   "summary": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\" KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T16:24+09:00",
+   "at": "2026-12-09T08:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "코스피 '미국 증시 하락'에 장중 5170선 약세, 코스닥은 690선 - 비즈니스포스트",
-   "summary": "코스피 '미국 증시 하락'에 장중 5170선 약세, 코스닥은 690선 비즈니스포스트",
+   "title": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 - 시사프리즘",
+   "summary": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 시사프리즘",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-08T10:45+09:00",
+   "at": "2026-12-09T04:30+09:00",
    "label": null,
    "tickers": []
   }
