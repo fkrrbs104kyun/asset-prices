@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T20:30:02+09:00",
+ "fetchedAt": "2026-12-10T01:23:35+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,90 +11,98 @@
  },
  "items": [
   {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
    "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T12:01+09:00",
+   "at": "2026-12-10T00:29+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "title": "November home sales plunge nearly 15%, even as prices finally fall",
+   "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T20:06+09:00",
+   "at": "2026-12-10T00:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "summary": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+   "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T19:48+09:00",
+   "at": "2026-12-10T01:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-   "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+   "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+   "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T15:00+09:00",
+   "at": "2026-12-10T00:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-   "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T19:27+09:00",
+   "at": "2026-12-09T22:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T08:19+09:00",
+   "at": "2026-12-09T23:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-   "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+   "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+   "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T15:24+09:00",
+   "at": "2026-12-09T23:06+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Congress scrambles to avoid government shutdown looming days away",
-   "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+   "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+   "summary": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T08:16+09:00",
+   "at": "2026-12-10T01:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-   "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+   "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+   "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T20:08+09:00",
+   "at": "2026-12-09T23:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
-   "summary": "Families found hope in a rare disease treatment. But after the FDA rejected the drug over trial concerns, families lost access to it.",
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T20:00+09:00",
+   "at": "2026-12-09T23:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+   "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
+   "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention.",
    "source": "MarketWatch",
-   "at": "2026-12-09T20:24+09:00",
+   "at": "2026-12-10T00:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+   "source": "MarketWatch",
+   "at": "2026-12-10T00:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -102,23 +110,55 @@
    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T20:15+09:00",
+   "at": "2026-12-10T00:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corpor",
+   "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+   "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T20:08+09:00",
+   "at": "2026-12-09T23:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-   "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+   "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "summary": "Madrigal’s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
    "source": "MarketWatch",
-   "at": "2026-12-09T20:00+09:00",
+   "at": "2026-12-09T23:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+   "source": "MarketWatch",
+   "at": "2026-12-09T23:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "summary": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T23:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Has inflation peaked? This bond giant says yes.",
+   "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T23:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+   "summary": "The Dutch government has pushed against Washington for its MATCH Act, which is designed to pressure allies into aligning their export controls with the U.S.",
+   "source": "MarketWatch",
+   "at": "2026-12-09T23:41+09:00",
    "label": null,
    "tickers": []
   },
@@ -126,55 +166,47 @@
    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
    "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
    "source": "MarketWatch",
-   "at": "2026-12-09T19:15+09:00",
+   "at": "2026-12-09T23:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
-   "summary": "Kristen Wiig has bid farewell to her picturesque Pasadena, Calif., retreat for $4.675 million, less than a year after snapping it up.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T19:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T18:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How to stop money anxiety from ruining your holidays",
-   "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T13:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T11:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T11:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 | - 연합인포맥스",
-   "summary": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 | 연합인포맥스",
+   "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야” - 경향신문",
+   "summary": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야” 경향신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T19:22+09:00",
+   "at": "2026-12-09T21:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 연준(Fed), 금리 점도표 개편 가능성…통화정책 소통 방식 변화 주목 - 제민일보",
+   "summary": "미국 연준(Fed), 금리 점도표 개편 가능성…통화정책 소통 방식 변화 주목 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T23:17+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 - 연합인포맥스",
+   "summary": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T19:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 - 한양경제",
+   "summary": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 한양경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T22:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) - 연합뉴스",
+   "summary": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-09T21:16+09:00",
    "label": null,
    "tickers": []
   },
@@ -203,50 +235,18 @@
    "tickers": []
   },
   {
-   "title": "[베트남 증시] \"美와 무역협정 발표 준비 중\"…투심 회복에 VN지수 1.77%↑ - 뉴스핌",
-   "summary": "[베트남 증시] \"美와 무역협정 발표 준비 중\"…투심 회복에 VN지수 1.77%↑ 뉴스핌",
+   "title": "주식: 미국 증시 반등에도 AI 불안감 지속 - 도이체방크 - www.tmgm.com",
+   "summary": "주식: 미국 증시 반등에도 AI 불안감 지속 - 도이체방크 www.tmgm.com",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T18:58+09:00",
+   "at": "2026-12-09T17:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이",
-   "summary": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" 머니투데이",
+   "title": "[마켓인사이드] 연준 FOMC 결정 이후가 더 중요…2027년 통화정책 방향에 주목 - 뉴스투데이",
+   "summary": "[마켓인사이드] 연준 FOMC 결정 이후가 더 중요…2027년 통화정책 방향에 주목 뉴스투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T11:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 내일 기준금리 결정…“0.25%p 인상 확률 95.2%” - KBS 뉴스",
-   "summary": "미국 내일 기준금리 결정…“0.25%p 인상 확률 95.2%” KBS 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T08:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야” - 전남일보|진일보",
-   "summary": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야” 전남일보|진일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T11:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 윌슨 \"새 강세장 시작\"…연준 매파는 정점 - 자본시장뉴스",
-   "summary": "[미국증시] 윌슨 \"새 강세장 시작\"…연준 매파는 정점 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T16:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% - 서울신문",
-   "summary": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% 서울신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T06:13+09:00",
+   "at": "2026-12-09T22:20+09:00",
    "label": null,
    "tickers": []
   }
