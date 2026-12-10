@@ -1,52 +1,60 @@
 {
- "fetchedAt": "2026-12-10T01:23:35+09:00",
+ "fetchedAt": "2026-12-10T09:28:10+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "MarketWatch": "HTTP Error 400: Bad Request"
  },
  "items": [
   {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T00:29+09:00",
+   "at": "2026-12-10T08:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "November home sales plunge nearly 15%, even as prices finally fall",
-   "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
    "source": "CNBC Top News",
-   "at": "2026-12-10T00:58+09:00",
+   "at": "2026-12-10T07:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+   "title": "Senate stumbles on funding proposal, as shutdown looms",
+   "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T01:15+09:00",
+   "at": "2026-12-10T09:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-   "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T00:16+09:00",
+   "at": "2026-12-10T07:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-   "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T22:53+09:00",
+   "at": "2026-12-10T08:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+   "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+   "source": "CNBC Top News",
+   "at": "2026-12-10T08:24+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,194 +67,106 @@
    "tickers": []
   },
   {
-   "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-   "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
+   "title": "Principal outage: What to know as some customers can't access funds",
+   "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T23:06+09:00",
+   "at": "2026-12-10T07:06+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-   "summary": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T01:11+09:00",
+   "at": "2026-12-10T05:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-   "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
    "source": "CNBC Top News",
-   "at": "2026-12-09T23:35+09:00",
+   "at": "2026-12-10T06:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-   "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
-   "source": "CNBC Top News",
-   "at": "2026-12-09T23:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
-   "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention.",
-   "source": "MarketWatch",
-   "at": "2026-12-10T00:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "source": "MarketWatch",
-   "at": "2026-12-10T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "source": "MarketWatch",
-   "at": "2026-12-10T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-   "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "summary": "Madrigal’s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-   "summary": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Has inflation peaked? This bond giant says yes.",
-   "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
-   "summary": "The Dutch government has pushed against Washington for its MATCH Act, which is designed to pressure allies into aligning their export controls with the U.S.",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-   "source": "MarketWatch",
-   "at": "2026-12-09T23:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야” - 경향신문",
-   "summary": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야” 경향신문",
+   "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 - MBC 뉴스",
+   "summary": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T21:47+09:00",
+   "at": "2026-12-10T04:09+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 연준(Fed), 금리 점도표 개편 가능성…통화정책 소통 방식 변화 주목 - 제민일보",
-   "summary": "미국 연준(Fed), 금리 점도표 개편 가능성…통화정책 소통 방식 변화 주목 제민일보",
+   "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25% - 연합뉴스TV",
+   "summary": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25% 연합뉴스TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T23:17+09:00",
+   "at": "2026-12-10T04:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 - 연합인포맥스",
-   "summary": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 연합인포맥스",
+   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
+   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 서울신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T19:19+09:00",
+   "at": "2026-12-10T06:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 - 한양경제",
-   "summary": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은 한양경제",
+   "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 - 연합뉴스",
+   "summary": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T22:56+09:00",
+   "at": "2026-12-10T08:09+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) - 연합뉴스",
-   "summary": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) 연합뉴스",
+   "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망” - KBS 뉴스",
+   "summary": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망” KBS 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T21:16+09:00",
+   "at": "2026-12-10T06:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스 한민족센터",
-   "summary": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 연합뉴스 한민족센터",
+   "title": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" - 지디넷코리아",
+   "summary": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" 지디넷코리아",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T05:27+09:00",
+   "at": "2026-12-10T05:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 - MBC 뉴스",
-   "summary": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감 MBC 뉴스",
+   "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\" - KBC광주방송",
+   "summary": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\" KBC광주방송",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T16:03+09:00",
+   "at": "2026-12-10T08:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[뉴스후] 미국 증시 '거의 24시간' 거래 논의, 아시아 투자자들에게 무엇이 달라지나 - 데일리연합",
-   "summary": "[뉴스후] 미국 증시 '거의 24시간' 거래 논의, 아시아 투자자들에게 무엇이 달라지나 데일리연합",
+   "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락 - YTN",
+   "summary": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락 YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T15:30+09:00",
+   "at": "2026-12-10T05:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "주식: 미국 증시 반등에도 AI 불안감 지속 - 도이체방크 - www.tmgm.com",
-   "summary": "주식: 미국 증시 반등에도 AI 불안감 지속 - 도이체방크 www.tmgm.com",
+   "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 - 중앙일보",
+   "summary": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 중앙일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T17:32+09:00",
+   "at": "2026-12-10T04:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[마켓인사이드] 연준 FOMC 결정 이후가 더 중요…2027년 통화정책 방향에 주목 - 뉴스투데이",
-   "summary": "[마켓인사이드] 연준 FOMC 결정 이후가 더 중요…2027년 통화정책 방향에 주목 뉴스투데이",
+   "title": "[파이낸셜 워치(192)] 미국 연준, 기준금리 0.25%포인트 인상⋯내년 두 차례 추가인상 시사 - 포커스온경제",
+   "summary": "[파이낸셜 워치(192)] 미국 연준, 기준금리 0.25%포인트 인상⋯내년 두 차례 추가인상 시사 포커스온경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-09T22:20+09:00",
+   "at": "2026-12-10T06:24+09:00",
    "label": null,
    "tickers": []
   }
