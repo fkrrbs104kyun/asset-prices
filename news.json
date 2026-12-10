@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-10T09:28:10+09:00",
+ "fetchedAt": "2026-12-10T13:29:55+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
+  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden",
-  "MarketWatch": "HTTP Error 400: Bad Request"
+  "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
   {
@@ -19,10 +19,26 @@
    "tickers": []
   },
   {
+   "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+   "source": "CNBC Top News",
+   "at": "2026-12-10T12:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
    "source": "CNBC Top News",
    "at": "2026-12-10T07:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+   "source": "CNBC Top News",
+   "at": "2026-12-10T12:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,22 +59,6 @@
    "tickers": []
   },
   {
-   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-   "source": "CNBC Top News",
-   "at": "2026-12-10T08:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-   "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-   "source": "CNBC Top News",
-   "at": "2026-12-10T08:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
    "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
    "source": "CNBC Top News",
@@ -67,10 +67,10 @@
    "tickers": []
   },
   {
-   "title": "Principal outage: What to know as some customers can't access funds",
-   "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T07:06+09:00",
+   "at": "2026-12-10T09:25+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +83,90 @@
    "tickers": []
   },
   {
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+   "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T06:38+09:00",
+   "at": "2026-12-10T08:17+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "source": "MarketWatch",
+   "at": "2026-12-10T11:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+   "source": "MarketWatch",
+   "at": "2026-12-10T10:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T10:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T10:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T10:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T08:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T07:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+   "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T07:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T07:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "source": "MarketWatch",
+   "at": "2026-12-10T07:27+09:00",
    "label": null,
    "tickers": []
   },
@@ -99,42 +179,10 @@
    "tickers": []
   },
   {
-   "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25% - 연합뉴스TV",
-   "summary": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25% 연합뉴스TV",
+   "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭 - 경향신문",
+   "summary": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭 경향신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T04:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
-   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 서울신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T06:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 - 연합뉴스",
-   "summary": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T08:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망” - KBS 뉴스",
-   "summary": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망” KBS 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T06:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" - 지디넷코리아",
-   "summary": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" 지디넷코리아",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T05:37+09:00",
+   "at": "2026-12-10T12:42+09:00",
    "label": null,
    "tickers": []
   },
@@ -147,26 +195,58 @@
    "tickers": []
   },
   {
-   "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락 - YTN",
-   "summary": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락 YTN",
+   "title": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈 - 뉴닉",
+   "summary": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈 뉴닉",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T05:00+09:00",
+   "at": "2026-12-10T10:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 - 중앙일보",
-   "summary": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 중앙일보",
+   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
+   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 서울신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T04:53+09:00",
+   "at": "2026-12-10T06:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[파이낸셜 워치(192)] 미국 연준, 기준금리 0.25%포인트 인상⋯내년 두 차례 추가인상 시사 - 포커스온경제",
-   "summary": "[파이낸셜 워치(192)] 미국 연준, 기준금리 0.25%포인트 인상⋯내년 두 차례 추가인상 시사 포커스온경제",
+   "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이",
+   "summary": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T06:24+09:00",
+   "at": "2026-12-10T11:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" - 지디넷코리아",
+   "summary": "미국 연준 의장 \"AI 악용, 금융시스템 교란 우려\" 지디넷코리아",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-10T05:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+   "summary": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-10T10:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 - 연합뉴스",
+   "summary": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-10T08:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
+   "summary": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-10T06:21+09:00",
    "label": null,
    "tickers": []
   }
