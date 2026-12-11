@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T09:27:54+09:00",
+ "fetchedAt": "2026-12-11T13:22:16+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -43,34 +43,34 @@
    "tickers": []
   },
   {
-   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-   "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+   "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+   "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T05:48+09:00",
+   "at": "2026-12-11T09:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Here's the inflation breakdown for November 2026 — in one chart",
-   "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+   "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+   "summary": "It certainly looks like Costco has gotten back to its winning ways.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T04:05+09:00",
+   "at": "2026-12-11T10:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-   "summary": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+   "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+   "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T04:47+09:00",
+   "at": "2026-12-10T13:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+   "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+   "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T06:12+09:00",
+   "at": "2026-12-10T16:55+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +83,10 @@
    "tickers": []
   },
   {
-   "title": "Michigan auto industry under pressure from China, Southern states",
-   "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T06:00+09:00",
+   "at": "2026-12-11T10:35+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,10 +171,58 @@
    "tickers": []
   },
   {
+   "title": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 - SBS 뉴스",
+   "summary": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 SBS 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T12:14+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판 - MBC 뉴스",
+   "summary": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판 MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T09:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? - 네이버페이 머니스토리",
+   "summary": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T10:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 - 뉴스핌",
    "summary": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 뉴스핌",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-11T08:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 - 연합뉴스TV",
+   "summary": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T09:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 3% 안팎 하락에 코스피 4% 이상 급락 '외국인-기관 쌍매도' - 베이비타임즈",
+   "summary": "미국 증시 3% 안팎 하락에 코스피 4% 이상 급락 '외국인-기관 쌍매도' 베이비타임즈",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T11:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 - 이로운넷",
+   "summary": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 이로운넷",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T12:07+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,58 +243,10 @@
    "tickers": []
   },
   {
-   "title": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 - 연합뉴스TV",
-   "summary": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 연합뉴스TV",
+   "title": "미국증시 다우지수 '출렁'...캐터필러 · 빅테크 & 금융주 '급락' - 초이스경제",
+   "summary": "미국증시 다우지수 '출렁'...캐터필러 · 빅테크 & 금융주 '급락' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T09:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "\"AI 돈줄 막히나\" 자금난 공포에 뉴욕증시 급락 - 네이버페이 머니스토리",
-   "summary": "\"AI 돈줄 막히나\" 자금난 공포에 뉴욕증시 급락 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T08:47+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 다우·나스닥 3% 넘게 급락 - 조선일보",
-   "summary": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 다우·나스닥 3% 넘게 급락 조선일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T06:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 연준 4대 3 규제 완화…엔비디아 소송 8건 - 자본시장뉴스",
-   "summary": "[미국증시] 연준 4대 3 규제 완화…엔비디아 소송 8건 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T08:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 - 매일경제 마켓",
-   "summary": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 매일경제 마켓",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T07:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 AI 불안에 국내 증시 급랭 - 한겨레",
-   "summary": "미국 AI 불안에 국내 증시 급랭 한겨레",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T09:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[3분증시] 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락 - 연합뉴스 한민족센터",
-   "summary": "[3분증시] 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락 연합뉴스 한민족센터",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T07:48+09:00",
+   "at": "2026-12-11T08:46+09:00",
    "label": null,
    "tickers": []
   }
