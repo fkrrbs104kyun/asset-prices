@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T13:22:16+09:00",
+ "fetchedAt": "2026-12-11T20:19:13+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,6 +11,22 @@
  },
  "items": [
   {
+   "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+   "source": "CNBC Top News",
+   "at": "2026-12-11T19:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+   "source": "CNBC Top News",
+   "at": "2026-12-11T18:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
    "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
    "source": "CNBC Top News",
@@ -19,26 +35,26 @@
    "tickers": []
   },
   {
-   "title": "Nvidia’s China problem: A map through the indictments",
-   "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T02:31+09:00",
+   "at": "2026-12-11T19:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+   "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+   "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T09:22+09:00",
+   "at": "2026-12-11T20:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T08:09+09:00",
+   "at": "2026-12-11T06:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,42 +67,58 @@
    "tickers": []
   },
   {
-   "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-   "summary": "It certainly looks like Costco has gotten back to its winning ways.",
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T10:16+09:00",
+   "at": "2026-12-11T04:51+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-   "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+   "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T13:38+09:00",
+   "at": "2026-12-11T15:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+   "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T16:55+09:00",
+   "at": "2026-12-11T15:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-   "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-   "source": "CNBC Top News",
-   "at": "2026-12-11T05:58+09:00",
+   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T19:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-   "source": "CNBC Top News",
-   "at": "2026-12-11T10:35+09:00",
+   "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+   "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T19:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "source": "MarketWatch",
+   "at": "2026-12-11T19:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, sai",
+   "source": "MarketWatch",
+   "at": "2026-12-11T18:32+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,74 +171,42 @@
    "tickers": []
   },
   {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "source": "MarketWatch",
-   "at": "2026-12-11T07:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "These investors didn’t blink when their retirement accounts fell 30%",
-   "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-   "source": "MarketWatch",
-   "at": "2026-12-11T07:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "source": "MarketWatch",
-   "at": "2026-12-11T07:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-   "source": "MarketWatch",
-   "at": "2026-12-11T06:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 - SBS 뉴스",
-   "summary": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 SBS 뉴스",
+   "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓ | - 연합인포맥스",
+   "summary": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓ | 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T12:14+09:00",
+   "at": "2026-12-11T19:29+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판 - MBC 뉴스",
-   "summary": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판 MBC 뉴스",
+   "title": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 - 뉴스웍스",
+   "summary": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 뉴스웍스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T09:51+09:00",
+   "at": "2026-12-11T16:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? - 네이버페이 머니스토리",
-   "summary": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? 네이버페이 머니스토리",
+   "title": "美 나스닥100 ETF 한 달 새 9% 하락··· 반도체는 17% 내려 - 그린포스트코리아",
+   "summary": "美 나스닥100 ETF 한 달 새 9% 하락··· 반도체는 17% 내려 그린포스트코리아",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T10:29+09:00",
+   "at": "2026-12-11T17:19+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 - 뉴스핌",
-   "summary": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 뉴스핌",
+   "title": "연준, 2027년 상반기 내 긴축 완료 후 관망 전환 예상 - Deloitte",
+   "summary": "연준, 2027년 상반기 내 긴축 완료 후 관망 전환 예상 Deloitte",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T08:08+09:00",
+   "at": "2026-12-11T14:09+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 - 연합뉴스TV",
-   "summary": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 연합뉴스TV",
+   "title": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석 - Investing.com 한국어",
+   "summary": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T09:10+09:00",
+   "at": "2026-12-11T19:42+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +219,34 @@
    "tickers": []
   },
   {
-   "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 - 이로운넷",
-   "summary": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 이로운넷",
+   "title": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 - news.sbs.co.kr",
+   "summary": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 news.sbs.co.kr",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T12:07+09:00",
+   "at": "2026-12-11T12:14+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[US STOCK BRIEF]미국 증시 3%대 급락…AI 투자 우려에 인플레이션까지 덮쳤다 - 초이스스탁US",
-   "summary": "[US STOCK BRIEF]미국 증시 3%대 급락…AI 투자 우려에 인플레이션까지 덮쳤다 초이스스탁US",
+   "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 - 뉴스핌",
+   "summary": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T08:00+09:00",
+   "at": "2026-12-11T08:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
-   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+   "title": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\" - 뉴시스",
+   "summary": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\" 뉴시스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T07:09+09:00",
+   "at": "2026-12-11T15:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 다우지수 '출렁'...캐터필러 · 빅테크 & 금융주 '급락' - 초이스경제",
-   "summary": "미국증시 다우지수 '출렁'...캐터필러 · 빅테크 & 금융주 '급락' 초이스경제",
+   "title": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? - 네이버페이 머니스토리",
+   "summary": "연준 매파 충격에 미 4대 지수 급락, 하락장 대응 전략은? 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T08:46+09:00",
+   "at": "2026-12-11T10:29+09:00",
    "label": null,
    "tickers": []
   }
