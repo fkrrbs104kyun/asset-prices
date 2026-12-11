@@ -1,172 +1,252 @@
 {
- "fetchedAt": "2026-12-11T01:22:18+09:00",
+ "fetchedAt": "2026-12-11T09:27:54+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
+  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden",
-  "MarketWatch": "HTTP Error 400: Bad Request"
+  "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
   {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+   "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T23:38+09:00",
+   "at": "2026-12-11T07:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
-   "source": "CNBC Top News",
-   "at": "2026-12-11T00:14+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "title": "Nvidia’s China problem: A map through the indictments",
    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
    "source": "CNBC Top News",
-   "at": "2026-12-11T00:37+09:00",
+   "at": "2026-12-11T02:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-   "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T22:26+09:00",
+   "at": "2026-12-11T09:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T00:41+09:00",
+   "at": "2026-12-11T08:09+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-   "summary": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
+   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
    "source": "CNBC Top News",
-   "at": "2026-12-11T01:11+09:00",
+   "at": "2026-12-11T05:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+   "title": "Here's the inflation breakdown for November 2026 — in one chart",
+   "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T23:59+09:00",
+   "at": "2026-12-11T04:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "summary": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
    "source": "CNBC Top News",
-   "at": "2026-12-11T00:52+09:00",
+   "at": "2026-12-11T04:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T01:11+09:00",
+   "at": "2026-12-11T06:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-   "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+   "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+   "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
    "source": "CNBC Top News",
-   "at": "2026-12-10T22:08+09:00",
+   "at": "2026-12-11T05:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 금리 또 인상‥증시는 선방, 이자 부담은 가계로 - MBC 뉴스",
-   "summary": "미국 금리 또 인상‥증시는 선방, 이자 부담은 가계로 MBC 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T20:33+09:00",
+   "title": "Michigan auto industry under pressure from China, Southern states",
+   "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "source": "CNBC Top News",
+   "at": "2026-12-11T06:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Lion Copper, 토요일 미국 증시 마감 후 Russell Microcap 지수 편입 - Investing.com 한국어",
-   "summary": "Lion Copper, 토요일 미국 증시 마감 후 Russell Microcap 지수 편입 Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T22:05+09:00",
+   "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+   "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T09:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사 - VOA 한국어 홈페이지",
-   "summary": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사 VOA 한국어 홈페이지",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T22:00+09:00",
+   "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T08:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" - YTN",
-   "summary": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T14:26+09:00",
+   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "summary": "The Moneyist shares his five rules for downsizing.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
-   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 서울신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T06:10+09:00",
+   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+   "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
-   "summary": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T10:00+09:00",
+   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:26+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "경제부총리 이형일 \"미국 연준 내년 기준금리 추가 인상 시사, 증안펀드 가동 차질없이 진행\" - 비즈니스포스트",
-   "summary": "경제부총리 이형일 \"미국 연준 내년 기준금리 추가 인상 시사, 증안펀드 가동 차질없이 진행\" 비즈니스포스트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T17:42+09:00",
+   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
-   "summary": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” 중앙일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T06:41+09:00",
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망 - 한겨레",
-   "summary": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망 한겨레",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-10T19:43+09:00",
+   "title": "These investors didn’t blink when their retirement accounts fell 30%",
+   "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환 - 한국경제",
-   "summary": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환 한국경제",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "source": "MarketWatch",
+   "at": "2026-12-11T07:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+   "source": "MarketWatch",
+   "at": "2026-12-11T06:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 - 뉴스핌",
+   "summary": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T00:10+09:00",
+   "at": "2026-12-11T08:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[US STOCK BRIEF]미국 증시 3%대 급락…AI 투자 우려에 인플레이션까지 덮쳤다 - 초이스스탁US",
+   "summary": "[US STOCK BRIEF]미국 증시 3%대 급락…AI 투자 우려에 인플레이션까지 덮쳤다 초이스스탁US",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T08:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
+   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T07:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 - 연합뉴스TV",
+   "summary": "코스피, 미국 증시 급락에 3.95% 하락 출발…5,139에서 거래 시작 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T09:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "\"AI 돈줄 막히나\" 자금난 공포에 뉴욕증시 급락 - 네이버페이 머니스토리",
+   "summary": "\"AI 돈줄 막히나\" 자금난 공포에 뉴욕증시 급락 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T08:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 다우·나스닥 3% 넘게 급락 - 조선일보",
+   "summary": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 다우·나스닥 3% 넘게 급락 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T06:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국증시] 연준 4대 3 규제 완화…엔비디아 소송 8건 - 자본시장뉴스",
+   "summary": "[미국증시] 연준 4대 3 규제 완화…엔비디아 소송 8건 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T08:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 - 매일경제 마켓",
+   "summary": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T07:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 AI 불안에 국내 증시 급랭 - 한겨레",
+   "summary": "미국 AI 불안에 국내 증시 급랭 한겨레",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T09:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[3분증시] 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락 - 연합뉴스 한민족센터",
+   "summary": "[3분증시] 뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락 연합뉴스 한민족센터",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-11T07:48+09:00",
    "label": null,
    "tickers": []
   }
