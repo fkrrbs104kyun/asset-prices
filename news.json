@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-12T13:17:43+09:00",
+ "fetchedAt": "2026-12-12T19:49:03+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
+  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden",
-  "MarketWatch": "HTTP Error 400: Bad Request"
+  "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
   {
@@ -35,42 +35,18 @@
    "tickers": []
   },
   {
+   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
    "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
    "source": "CNBC Top News",
    "at": "2026-12-12T06:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "summary": "The agency first cleared Foundayo for weight management in April.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T06:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T09:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T05:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T04:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,6 +67,142 @@
    "tickers": []
   },
   {
+   "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+   "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T03:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "A pro-business mayor is shaking up France’s presidential race",
+   "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "summary": "The agency first cleared Foundayo for weight management in April.",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T06:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+   "source": "MarketWatch",
+   "at": "2026-12-12T11:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "source": "MarketWatch",
+   "at": "2026-12-12T11:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "source": "MarketWatch",
+   "at": "2026-12-12T10:31+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+   "source": "MarketWatch",
+   "at": "2026-12-12T10:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+   "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+   "source": "MarketWatch",
+   "at": "2026-12-12T07:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+   "source": "MarketWatch",
+   "at": "2026-12-12T07:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+   "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American ",
+   "source": "MarketWatch",
+   "at": "2026-12-12T07:23+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+   "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+   "source": "MarketWatch",
+   "at": "2026-12-12T07:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+   "source": "MarketWatch",
+   "at": "2026-12-12T07:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+   "source": "MarketWatch",
+   "at": "2026-12-12T06:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' - 한경매거진",
+   "summary": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' 한경매거진",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T13:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 - 뉴닉",
+   "summary": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 뉴닉",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T12:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
+   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T13:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 - 조선일보",
+   "summary": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T11:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
    "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
@@ -99,10 +211,26 @@
    "tickers": []
   },
   {
-   "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 - 조선일보",
-   "summary": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 조선일보",
+   "title": "앤트로픽(ANT), 러셀1000 편입…14일 미국 증시 개장부터 반영 - 제민일보",
+   "summary": "앤트로픽(ANT), 러셀1000 편입…14일 미국 증시 개장부터 반영 제민일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T11:13+09:00",
+   "at": "2026-12-12T15:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈 - 전남일보|진일보",
+   "summary": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈 전남일보|진일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T09:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 - 뉴시스",
+   "summary": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 뉴시스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T17:54+09:00",
    "label": null,
    "tickers": []
   },
@@ -115,58 +243,10 @@
    "tickers": []
   },
   {
-   "title": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club - 중앙일보",
-   "summary": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club 중앙일보",
+   "title": "앤트로픽, 나스닥100 편입…코어위브는 퇴출 - www.ebn.co.kr",
+   "summary": "앤트로픽, 나스닥100 편입…코어위브는 퇴출 www.ebn.co.kr",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T07:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
-   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T05:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내 - 전자신문",
-   "summary": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내 전자신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T12:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\" - 연합뉴스 한민족센터",
-   "summary": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\" 연합뉴스 한민족센터",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T08:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락 - 연합뉴스",
-   "summary": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T08:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "앤트로픽, 오는 21일 나스닥100 공식 입성…'25% 집중 투자' 국내 ETF 수혜 주목 - 뉴스21 통신",
-   "summary": "앤트로픽, 오는 21일 나스닥100 공식 입성…'25% 집중 투자' 국내 ETF 수혜 주목 뉴스21 통신",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T06:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘AI 데이터센터’발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증시해설서] - 더스쿠프",
-   "summary": "‘AI 데이터센터’발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증시해설서] 더스쿠프",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T11:41+09:00",
+   "at": "2026-12-12T17:48+09:00",
    "label": null,
    "tickers": []
   }
