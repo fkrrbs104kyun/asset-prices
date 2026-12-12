@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-12T09:20:42+09:00",
+ "fetchedAt": "2026-12-12T13:17:43+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "MarketWatch": "HTTP Error 400: Bad Request"
  },
  "items": [
   {
@@ -15,6 +15,14 @@
    "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
    "source": "CNBC Top News",
    "at": "2026-12-12T07:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "summary": "The government funding bill will extend funding at current levels through March 2027.",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T11:05+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,18 +51,10 @@
    "tickers": []
   },
   {
-   "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-   "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T07:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T07:25+09:00",
+   "at": "2026-12-12T09:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,82 +91,34 @@
    "tickers": []
   },
   {
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T09:13+09:00",
+   "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
+   "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T10:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:33+09:00",
+   "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 - 조선일보",
+   "summary": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T11:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:27+09:00",
+   "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝' - 초이스경제",
+   "summary": "美 반도체주 훈풍...미국증시 나스닥 '활짝' 초이스경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T06:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-   "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American ",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-   "source": "MarketWatch",
-   "at": "2026-12-12T06:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-   "source": "MarketWatch",
-   "at": "2026-12-12T06:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T05:59+09:00",
+   "title": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club - 중앙일보",
+   "summary": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club 중앙일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T07:06+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,10 +131,10 @@
    "tickers": []
   },
   {
-   "title": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club - 중앙일보",
-   "summary": "기름값 빠지자 칩값이 뛰었다…유가가 살린 미국증시 [12/12 G모닝]｜Global Money Club 중앙일보",
+   "title": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내 - 전자신문",
+   "summary": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내 전자신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T07:06+09:00",
+   "at": "2026-12-12T12:06+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +163,10 @@
    "tickers": []
   },
   {
-   "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑] - 한국경제",
-   "summary": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑] 한국경제",
+   "title": "‘AI 데이터센터’발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증시해설서] - 더스쿠프",
+   "summary": "‘AI 데이터센터’발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증시해설서] 더스쿠프",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T07:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓ | - 연합인포맥스",
-   "summary": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓ | 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T19:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 - 뉴스웍스",
-   "summary": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 뉴스웍스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-11T16:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 - https://www.theconnectmoney.com/",
-   "summary": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 https://www.theconnectmoney.com/",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T08:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "반도체주에 돌아온 매수세…나스닥 1.09% 반등 - 블루밍비트",
-   "summary": "반도체주에 돌아온 매수세…나스닥 1.09% 반등 블루밍비트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T09:10+09:00",
+   "at": "2026-12-12T11:41+09:00",
    "label": null,
    "tickers": []
   }
