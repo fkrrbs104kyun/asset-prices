@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-12T19:49:03+09:00",
+ "fetchedAt": "2026-12-13T00:43:30+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "MarketWatch": "HTTP Error 400: Bad Request"
  },
  "items": [
   {
@@ -27,34 +27,42 @@
    "tickers": []
   },
   {
-   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+   "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T06:41+09:00",
+   "at": "2026-12-12T22:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T20:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-   "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+   "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+   "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T06:42+09:00",
+   "at": "2026-12-12T23:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
    "source": "CNBC Top News",
-   "at": "2026-12-11T21:59+09:00",
+   "at": "2026-12-12T22:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+   "source": "CNBC Top News",
+   "at": "2026-12-12T21:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,114 +75,42 @@
    "tickers": []
   },
   {
-   "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+   "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T03:05+09:00",
+   "at": "2026-12-12T23:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "A pro-business mayor is shaking up France’s presidential race",
-   "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
    "source": "CNBC Top News",
-   "at": "2026-12-12T15:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "summary": "The agency first cleared Foundayo for weight management in April.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T06:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T11:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T11:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "summary": "“My wife loves it and calls it her happy place.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T10:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T10:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-   "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American ",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "source": "MarketWatch",
-   "at": "2026-12-12T07:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-   "source": "MarketWatch",
    "at": "2026-12-12T06:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' - 한경매거진",
-   "summary": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' 한경매거진",
+   "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 - Investing.com 한국어",
+   "summary": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T13:22+09:00",
+   "at": "2026-12-12T20:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
+   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T21:49+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
+   "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-12T19:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,14 +123,6 @@
    "tickers": []
   },
   {
-   "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] - 머니투데이",
-   "summary": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T13:37+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 - 조선일보",
    "summary": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 조선일보",
    "source": "Google뉴스(미국 증시)",
@@ -203,10 +131,10 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
-   "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 네이버페이 머니스토리",
+   "title": "미국 연준, 기준금리 0.25%P 인상…내년 추가 인상 시사 - 뉴스비전e",
+   "summary": "미국 연준, 기준금리 0.25%P 인상…내년 추가 인상 시사 뉴스비전e",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T10:37+09:00",
+   "at": "2026-12-13T00:18+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +147,26 @@
    "tickers": []
   },
   {
-   "title": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈 - 전남일보|진일보",
-   "summary": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈 전남일보|진일보",
+   "title": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' - 한경매거진",
+   "summary": "[속보]미국 증시, 야간거래 첫주 거래대금 '53조' 한경매거진",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T09:52+09:00",
+   "at": "2026-12-12T13:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 - 뉴시스",
-   "summary": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 뉴시스",
+   "title": "연준 RMP, 연말 앞두고 5개월만에 재개…한달 100억달러(상보) - 연합인포맥스",
+   "summary": "연준 RMP, 연말 앞두고 5개월만에 재개…한달 100억달러(상보) 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T17:54+09:00",
+   "at": "2026-12-12T07:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝' - 초이스경제",
-   "summary": "美 반도체주 훈풍...미국증시 나스닥 '활짝' 초이스경제",
+   "title": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 - 시사프리즘",
+   "summary": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 시사프리즘",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T06:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "앤트로픽, 나스닥100 편입…코어위브는 퇴출 - www.ebn.co.kr",
-   "summary": "앤트로픽, 나스닥100 편입…코어위브는 퇴출 www.ebn.co.kr",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T17:48+09:00",
+   "at": "2026-12-12T08:31+09:00",
    "label": null,
    "tickers": []
   }
