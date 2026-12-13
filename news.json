@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-13T09:25:45+09:00",
+ "fetchedAt": "2026-12-13T13:31:52+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
   "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "MarketWatch": "HTTP Error 400: Bad Request"
  },
  "items": [
   {
@@ -91,82 +91,26 @@
    "tickers": []
   },
   {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-13T08:00+09:00",
+   "title": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 - 시사프리즘",
+   "summary": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 시사프리즘",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-13T11:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "source": "MarketWatch",
-   "at": "2026-12-13T07:45+09:00",
+   "title": "연준은 왜 얼어붙은 증시 반기나 - 포춘코리아",
+   "summary": "연준은 왜 얼어붙은 증시 반기나 포춘코리아",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-13T11:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "summary": "“I finally decided on two separate brokerage accounts.”",
-   "source": "MarketWatch",
-   "at": "2026-12-13T07:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-   "source": "MarketWatch",
-   "at": "2026-12-13T04:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-   "source": "MarketWatch",
-   "at": "2026-12-13T04:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "These investors didn’t blink when their retirement accounts fell 30%",
-   "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-   "source": "MarketWatch",
-   "at": "2026-12-13T03:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-   "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-   "source": "MarketWatch",
-   "at": "2026-12-13T03:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-   "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-   "source": "MarketWatch",
-   "at": "2026-12-13T02:57+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "summary": "“My wife loves it and calls it her happy place.”",
-   "source": "MarketWatch",
-   "at": "2026-12-13T02:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-   "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-   "source": "MarketWatch",
-   "at": "2026-12-13T02:27+09:00",
+   "title": "12월 14일 오라클 실적발표 : 다음주 국내증시 및 미국증시 전망 - 네이버 프리미엄콘텐츠",
+   "summary": "12월 14일 오라클 실적발표 : 다음주 국내증시 및 미국증시 전망 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-13T10:03+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,26 +123,18 @@
    "tickers": []
   },
   {
-   "title": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 - 시사프리즘",
-   "summary": "미국 증시 ‘2018년 데자뷔’ 논쟁…AI가 떠받친 경제성장과 통화긴축의 새로운 위험 시사프리즘",
+   "title": "“코리아 디스카운트 해소하면 뭐하나”…AI에 발목 잡힌 코스피 [머니+] - 에너지경제신문",
+   "summary": "“코리아 디스카운트 해소하면 뭐하나”…AI에 발목 잡힌 코스피 [머니+] 에너지경제신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T03:49+09:00",
+   "at": "2026-12-13T12:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외 - 지디넷코리아",
-   "summary": "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외 지디넷코리아",
+   "title": "[뉴욕증시 주간전망] 금리 인상·AI 투자 불안…산타 랠리 기대 꺾이나 - 산경투데이",
+   "summary": "[뉴욕증시 주간전망] 금리 인상·AI 투자 불안…산타 랠리 기대 꺾이나 산경투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T07:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간증시] - 에너지경제신문",
-   "summary": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간증시] 에너지경제신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T09:00+09:00",
+   "at": "2026-12-13T11:24+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +147,26 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
-   "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 네이버페이 머니스토리",
+   "title": "유가 급락, 벼랑 끝 증시에 '동앗줄' … CNBC는 \"강세장 끝물\" 경고 - 뉴데일리 경제",
+   "summary": "유가 급락, 벼랑 끝 증시에 '동앗줄' … CNBC는 \"강세장 끝물\" 경고 뉴데일리 경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T19:28+09:00",
+   "at": "2026-12-13T10:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 연준, 기준금리 0.25%P 인상…내년 추가 인상 시사 - 뉴스비전e",
-   "summary": "미국 연준, 기준금리 0.25%P 인상…내년 추가 인상 시사 뉴스비전e",
+   "title": "연금·ISA로 앤트로픽 투자 길 열린다…나스닥100 ETF 종목 교체 - 뉴스1",
+   "summary": "연금·ISA로 앤트로픽 투자 길 열린다…나스닥100 ETF 종목 교체 뉴스1",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T00:18+09:00",
+   "at": "2026-12-13T13:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 - 뉴닉",
-   "summary": "미국 주식 거래시간 확대: 나스닥 주식, 이제 낮에도 사고팔아요 🇺🇸📈 뉴닉",
+   "title": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 - www.thedailyeconomy.kr",
+   "summary": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 www.thedailyeconomy.kr",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-12T12:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美물가·마이크론 실적 확인…코스피 낙폭 과대 매력 부각[주간증시전망] - 뉴시스",
-   "summary": "美물가·마이크론 실적 확인…코스피 낙폭 과대 매력 부각[주간증시전망] 뉴시스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T07:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 야간장 첫 주 개인 쏠림…기관 투자자는 관망세 - 자본시장뉴스",
-   "summary": "미국 야간장 첫 주 개인 쏠림…기관 투자자는 관망세 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-13T07:30+09:00",
+   "at": "2026-12-13T11:59+09:00",
    "label": null,
    "tickers": []
   }
