@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T09:18:36+09:00",
+ "fetchedAt": "2026-12-14T13:32:03+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,42 @@
  },
  "items": [
   {
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+   "source": "CNBC Top News",
+   "at": "2026-12-14T13:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+   "source": "CNBC Top News",
+   "at": "2026-12-14T12:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
    "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
    "source": "CNBC Top News",
    "at": "2026-12-14T08:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+   "source": "CNBC Top News",
+   "at": "2026-12-14T12:17+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+   "source": "CNBC Top News",
+   "at": "2026-12-14T12:39+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,14 +59,6 @@
    "tickers": []
   },
   {
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T08:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
    "source": "CNBC Top News",
@@ -43,34 +67,10 @@
    "tickers": []
   },
   {
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
    "source": "CNBC Top News",
-   "at": "2026-12-14T00:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-   "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-   "source": "CNBC Top News",
-   "at": "2026-12-13T05:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-   "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-   "source": "CNBC Top News",
-   "at": "2026-12-13T23:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T06:13+09:00",
+   "at": "2026-12-14T08:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,6 +171,22 @@
    "tickers": []
   },
   {
+   "title": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화 - 연합뉴스",
+   "summary": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T12:49+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "반도체 저가 매수에 나스닥 상승 - KB Think",
+   "summary": "반도체 저가 매수에 나스닥 상승 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T07:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "미국 경제 2027년 성장률 2.2% 전망…소비·AI 투자·연준 통화정책에 촉각 - 제민일보",
    "summary": "미국 경제 2027년 성장률 2.2% 전망…소비·AI 투자·연준 통화정책에 촉각 제민일보",
    "source": "Google뉴스(미국 증시)",
@@ -179,10 +195,34 @@
    "tickers": []
   },
   {
-   "title": "야데니의 1월 인상 뒤 동결 전망, 연준 점도표와 무엇이 다른가 - 네이버 프리미엄콘텐츠",
-   "summary": "야데니의 1월 인상 뒤 동결 전망, 연준 점도표와 무엇이 다른가 네이버 프리미엄콘텐츠",
+   "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 - 딜사이트",
+   "summary": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 딜사이트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T08:55+09:00",
+   "at": "2026-12-14T12:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI 데이터센터 '돈줄' 우려에 뉴욕증시 혼조 마감 - 네이버페이 머니스토리",
+   "summary": "AI 데이터센터 '돈줄' 우려에 뉴욕증시 혼조 마감 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T09:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "12월 14일(월) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
+   "summary": "12월 14일(월) 오전 브리핑(미국 증시) 데일리바이트(DAILY BYTE)",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T09:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[2027년 글로벌 증시 전망] S&P 7,800~10,000…이익 성장·가격 매력 | - 연합인포맥스",
+   "summary": "[2027년 글로벌 증시 전망] S&P 7,800~10,000…이익 성장·가격 매력 | 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T12:05+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,58 +235,18 @@
    "tickers": []
   },
   {
-   "title": "[뉴욕은 지금] 강달러의 두 엔진이 충돌한다 - KB Think",
-   "summary": "[뉴욕은 지금] 강달러의 두 엔진이 충돌한다 KB Think",
+   "title": "기술주 반등에 환호한 亞증시…日 2% 상승 [Asia오전] - 머니투데이",
+   "summary": "기술주 반등에 환호한 亞증시…日 2% 상승 [Asia오전] 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T07:00+09:00",
+   "at": "2026-12-14T11:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
-   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
+   "title": "뉴욕 증시 기술주 중심 반등...오늘 우리 증시는? - YTN",
+   "summary": "뉴욕 증시 기술주 중심 반등...오늘 우리 증시는? YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T05:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[증시 포인트] 반도체 중심 반등 시도 기대...유가 안정도 긍정적 - 오피니언뉴스",
-   "summary": "[증시 포인트] 반도체 중심 반등 시도 기대...유가 안정도 긍정적 오피니언뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T08:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[GAM] 월가 \"美 증시 바닥 확인하려면 투매 한 번 더 나와야\" - 뉴스핌",
-   "summary": "[GAM] 월가 \"美 증시 바닥 확인하려면 투매 한 번 더 나와야\" 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T08:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기 - 자본시장뉴스",
-   "summary": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T07:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[오늘 증시 전망] 코스피 5,000선 시험대…미국 반도체주 반등에 14일 증시 방향 주목 - 업코리아",
-   "summary": "[오늘 증시 전망] 코스피 5,000선 시험대…미국 반도체주 반등에 14일 증시 방향 주목 업코리아",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T08:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[개장] 뉴욕증시, '산타랠리' 의구심 속 소매판매·마이크론 실적 주목 - 알파경제",
-   "summary": "[개장] 뉴욕증시, '산타랠리' 의구심 속 소매판매·마이크론 실적 주목 알파경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T07:43+09:00",
+   "at": "2026-12-14T09:08+09:00",
    "label": null,
    "tickers": []
   }
