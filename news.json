@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T09:32:59+09:00",
+ "fetchedAt": "2026-12-15T13:18:02+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -35,10 +35,18 @@
    "tickers": []
   },
   {
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T08:41+09:00",
+   "at": "2026-12-15T12:17+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T12:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,26 +59,18 @@
    "tickers": []
   },
   {
+   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T08:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
    "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
    "source": "CNBC Top News",
    "at": "2026-12-15T07:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T06:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T05:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,18 +91,10 @@
    "tickers": []
   },
   {
-   "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-   "source": "MarketWatch",
-   "at": "2026-12-15T09:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
    "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
    "source": "MarketWatch",
-   "at": "2026-12-15T08:45+09:00",
+   "at": "2026-12-15T11:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,7 +102,7 @@
    "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
    "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
    "source": "MarketWatch",
-   "at": "2026-12-15T08:30+09:00",
+   "at": "2026-12-15T10:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -118,7 +110,15 @@
    "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
    "summary": "The final tally of his estate reads much like his investment decisions.",
    "source": "MarketWatch",
-   "at": "2026-12-15T08:12+09:00",
+   "at": "2026-12-15T10:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+   "source": "MarketWatch",
+   "at": "2026-12-15T09:07+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,6 +179,14 @@
    "tickers": []
   },
   {
+   "title": "밤낮없이 열린 나스닥 일주일…서학개미 거래대금 되레 21% 줄어 - 연합인포맥스",
+   "summary": "밤낮없이 열린 나스닥 일주일…서학개미 거래대금 되레 21% 줄어 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T10:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 - 조선일보",
    "summary": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 조선일보",
    "source": "Google뉴스(미국 증시)",
@@ -195,6 +203,22 @@
    "tickers": []
   },
   {
+   "title": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' - 뉴스핌",
+   "summary": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' 뉴스핌",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-14T23:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
+   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T09:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "달러 21개월 만에 최고…연준 긴축에 강세 지속 - 연합뉴스 한민족센터",
    "summary": "달러 21개월 만에 최고…연준 긴축에 강세 지속 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
@@ -203,18 +227,10 @@
    "tickers": []
   },
   {
-   "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
-   "summary": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? 매일경제 마켓",
+   "title": "오라클 실적 발표가 투심 살릴까...오늘 증시는? - YTN",
+   "summary": "오라클 실적 발표가 투심 살릴까...오늘 증시는? YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T17:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\" - KB Think",
-   "summary": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\" KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T07:45+09:00",
+   "at": "2026-12-15T09:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,26 +243,10 @@
    "tickers": []
   },
   {
-   "title": "기술주·은행주 '동반 약세'...미국증시 '급락' - 초이스경제",
-   "summary": "기술주·은행주 '동반 약세'...미국증시 '급락' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T07:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "[미국증시] 오라클 클라우드 80% 성장…잉여현금흐름 적자 - 자본시장뉴스",
    "summary": "[미국증시] 오라클 클라우드 80% 성장…잉여현금흐름 적자 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-15T08:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
-   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T06:52+09:00",
    "label": null,
    "tickers": []
   }
