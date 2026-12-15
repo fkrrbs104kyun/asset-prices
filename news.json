@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T01:23:26+09:00",
+ "fetchedAt": "2026-12-15T09:32:59+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,90 +11,154 @@
  },
  "items": [
   {
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
    "source": "CNBC Top News",
-   "at": "2026-12-14T23:21+09:00",
+   "at": "2026-12-15T08:51+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T04:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T08:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T08:41+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Judge dismisses criminal leak case against James Comey",
+   "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T07:42+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T07:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
    "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T00:30+09:00",
+   "at": "2026-12-15T06:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
    "source": "CNBC Top News",
-   "at": "2026-12-14T22:08+09:00",
+   "at": "2026-12-15T05:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "summary": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
+   "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
+   "summary": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T01:09+09:00",
+   "at": "2026-12-15T06:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
    "source": "CNBC Top News",
-   "at": "2026-12-14T23:32+09:00",
+   "at": "2026-12-15T06:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T23:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T13:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-   "source": "CNBC Top News",
-   "at": "2026-12-12T21:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T19:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
-   "source": "CNBC Top News",
-   "at": "2026-12-14T17:57+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
-   "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
+   "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
    "source": "MarketWatch",
-   "at": "2026-12-15T01:11+09:00",
+   "at": "2026-12-15T09:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "source": "MarketWatch",
+   "at": "2026-12-15T08:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "source": "MarketWatch",
+   "at": "2026-12-15T08:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "summary": "The final tally of his estate reads much like his investment decisions.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T08:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+   "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+   "source": "MarketWatch",
+   "at": "2026-12-15T07:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why this stock-market correction still hasn’t hit bottom",
+   "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+   "source": "MarketWatch",
+   "at": "2026-12-15T06:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T06:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+   "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T06:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+   "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+   "source": "MarketWatch",
+   "at": "2026-12-15T06:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -102,71 +166,39 @@
    "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
    "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
    "source": "MarketWatch",
-   "at": "2026-12-15T00:39+09:00",
+   "at": "2026-12-15T06:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
-   "source": "MarketWatch",
-   "at": "2026-12-15T00:00+09:00",
+   "title": "은행·기술주 약세에 뉴욕증시 하락, 금값도 1%대 내려 - 네이버페이 머니스토리",
+   "summary": "은행·기술주 약세에 뉴욕증시 하락, 금값도 1%대 내려 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T09:29+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-   "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.",
-   "source": "MarketWatch",
-   "at": "2026-12-15T00:00+09:00",
+   "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 - 조선일보",
+   "summary": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T07:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
-   "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T23:55+09:00",
+   "title": "12월 15일(화) 오전 브리핑(미국 증시) - 데일리바이트",
+   "summary": "12월 15일(화) 오전 브리핑(미국 증시) 데일리바이트",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T09:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-   "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T23:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
-   "summary": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T22:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-   "summary": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T21:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T20:57+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-   "summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
-   "source": "MarketWatch",
-   "at": "2026-12-14T20:22+09:00",
+   "title": "달러 21개월 만에 최고…연준 긴축에 강세 지속 - 연합뉴스 한민족센터",
+   "summary": "달러 21개월 만에 최고…연준 긴축에 강세 지속 연합뉴스 한민족센터",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T08:29+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,74 +211,42 @@
    "tickers": []
   },
   {
-   "title": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' - 뉴스핌",
-   "summary": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' 뉴스핌",
+   "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\" - KB Think",
+   "summary": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\" KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T23:19+09:00",
+   "at": "2026-12-15T07:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
-   "summary": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 전남일보|진일보",
+   "title": "비트코인 6185만 원대 하락, 미국 증시 약세와 금리 인상 우려에 투심 위축 - 비즈니스포스트",
+   "summary": "비트코인 6185만 원대 하락, 미국 증시 약세와 금리 인상 우려에 투심 위축 비즈니스포스트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T16:03+09:00",
+   "at": "2026-12-15T08:57+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 일제히 상승…日 닛케이 2% 가까이 ↑ - 연합인포맥스",
-   "summary": "[亞증시-종합] 일제히 상승…日 닛케이 2% 가까이 ↑ 연합인포맥스",
+   "title": "기술주·은행주 '동반 약세'...미국증시 '급락' - 초이스경제",
+   "summary": "기술주·은행주 '동반 약세'...미국증시 '급락' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T19:18+09:00",
+   "at": "2026-12-15T07:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화 - 연합뉴스",
-   "summary": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화 연합뉴스",
+   "title": "[미국증시] 오라클 클라우드 80% 성장…잉여현금흐름 적자 - 자본시장뉴스",
+   "summary": "[미국증시] 오라클 클라우드 80% 성장…잉여현금흐름 적자 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T12:49+09:00",
+   "at": "2026-12-15T08:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "\"진정한 반등 위해 더 큰 투매 필요\"…15일 앤트로픽 보호예수 해제 [박신영의 개장전 요것만] - 한국경제",
-   "summary": "\"진정한 반등 위해 더 큰 투매 필요\"…15일 앤트로픽 보호예수 해제 [박신영의 개장전 요것만] 한국경제",
+   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
+   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T00:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기 - 자본시장뉴스",
-   "summary": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T22:34+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시 반등 기대 커졌다…한미반도체·이수페타시스 수혜 주목 - 핀포인트뉴스",
-   "summary": "미국 증시 반등 기대 커졌다…한미반도체·이수페타시스 수혜 주목 핀포인트뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T17:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "월가 투자은행들 내년 미국 증시 20% 상승 예측, \"엔비디아·마이크론 쏠림은 위험 요인\" - 비즈니스포스트",
-   "summary": "월가 투자은행들 내년 미국 증시 20% 상승 예측, \"엔비디아·마이크론 쏠림은 위험 요인\" 비즈니스포스트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T16:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미 연준, AI 발전 따른 ‘물가 왜곡’ 우려…“각국 정교한 조정 필요” - 한겨레",
-   "summary": "미 연준, AI 발전 따른 ‘물가 왜곡’ 우려…“각국 정교한 조정 필요” 한겨레",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-14T16:11+09:00",
+   "at": "2026-12-15T06:52+09:00",
    "label": null,
    "tickers": []
   }
