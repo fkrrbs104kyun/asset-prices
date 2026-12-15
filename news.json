@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T20:22:35+09:00",
+ "fetchedAt": "2026-12-16T01:19:30+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,42 +11,66 @@
  },
  "items": [
   {
-   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T18:10+09:00",
+   "at": "2026-12-16T00:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "summary": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T20:00+09:00",
+   "at": "2026-12-15T21:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "summary": "",
+   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T20:20+09:00",
+   "at": "2026-12-15T22:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+   "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T17:33+09:00",
+   "at": "2026-12-16T01:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-   "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T19:00+09:00",
+   "at": "2026-12-15T23:11+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T23:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T22:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T22:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,66 +83,34 @@
    "tickers": []
   },
   {
-   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-   "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
    "source": "CNBC Top News",
-   "at": "2026-12-15T19:15+09:00",
+   "at": "2026-12-15T23:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T08:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T17:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-   "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T06:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
-   "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.",
-   "source": "MarketWatch",
-   "at": "2026-12-15T20:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
    "summary": "The final tally of his estate reads much like his investment decisions.",
    "source": "MarketWatch",
-   "at": "2026-12-15T19:30+09:00",
+   "at": "2026-12-16T01:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-   "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
+   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
    "source": "MarketWatch",
-   "at": "2026-12-15T19:16+09:00",
+   "at": "2026-12-16T00:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
+   "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+   "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
    "source": "MarketWatch",
-   "at": "2026-12-15T19:15+09:00",
+   "at": "2026-12-16T00:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -126,31 +118,15 @@
    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
    "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
    "source": "MarketWatch",
-   "at": "2026-12-15T18:34+09:00",
+   "at": "2026-12-16T00:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-   "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+   "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+   "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
    "source": "MarketWatch",
-   "at": "2026-12-15T17:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-   "source": "MarketWatch",
-   "at": "2026-12-15T11:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-15T10:15+09:00",
+   "at": "2026-12-16T00:22+09:00",
    "label": null,
    "tickers": []
   },
@@ -158,15 +134,39 @@
    "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
    "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
    "source": "MarketWatch",
-   "at": "2026-12-15T07:12+09:00",
+   "at": "2026-12-16T00:14+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Why this stock-market correction still hasn’t hit bottom",
-   "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+   "title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+   "summary": "Sales of “Magic: The Gathering” keep growing, helped by nostalgia and rarities. But some game-shop owners worry that the good times may not last.",
    "source": "MarketWatch",
-   "at": "2026-12-15T06:59+09:00",
+   "at": "2026-12-16T00:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+   "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T23:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+   "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intell",
+   "source": "MarketWatch",
+   "at": "2026-12-15T23:48+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+   "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+   "source": "MarketWatch",
+   "at": "2026-12-15T23:38+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,18 +179,18 @@
    "tickers": []
   },
   {
-   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
-   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T19:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "AI 의심·금리 인상 우려...장중 한때 5천선 붕괴 - YTN",
    "summary": "AI 의심·금리 인상 우려...장중 한때 5천선 붕괴 YTN",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-15T18:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
+   "summary": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T22:05+09:00",
    "label": null,
    "tickers": []
   },
@@ -203,14 +203,6 @@
    "tickers": []
   },
   {
-   "title": "마이크론 실적에 주목해야 할 한 주 - KB Think",
-   "summary": "마이크론 실적에 주목해야 할 한 주 KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T17:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "美 증시 하락에…환율, 22.1원↑ 1344.4원 - 대한경제",
    "summary": "美 증시 하락에…환율, 22.1원↑ 1344.4원 대한경제",
    "source": "Google뉴스(미국 증시)",
@@ -219,18 +211,18 @@
    "tickers": []
   },
   {
-   "title": "월가, ‘AI 불안’에도 낙관론 유지⋯“내년 美증시 20% 상승” - 이투데이",
-   "summary": "월가, ‘AI 불안’에도 낙관론 유지⋯“내년 美증시 20% 상승” 이투데이",
+   "title": "밤낮없이 열린 나스닥 일주일…서학개미 거래대금 되레 21% 줄어 - KB Think",
+   "summary": "밤낮없이 열린 나스닥 일주일…서학개미 거래대금 되레 21% 줄어 KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T13:36+09:00",
+   "at": "2026-12-15T10:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 - 조선일보",
-   "summary": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 조선일보",
+   "title": "인플레이션의 덫…미국 경제 옥죄는 연준의 고금리 - 인터내셔널포커스",
+   "summary": "인플레이션의 덫…미국 경제 옥죄는 연준의 고금리 인터내셔널포커스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T07:37+09:00",
+   "at": "2026-12-15T22:06+09:00",
    "label": null,
    "tickers": []
   },
@@ -243,10 +235,18 @@
    "tickers": []
   },
   {
-   "title": "비트코인 6185만 원대 하락, 미국 증시 약세와 금리 인상 우려에 투심 위축 - 비즈니스포스트",
-   "summary": "비트코인 6185만 원대 하락, 미국 증시 약세와 금리 인상 우려에 투심 위축 비즈니스포스트",
+   "title": "[US STOCK BRIEF] 미국 증시 브리프 월가, 장중 상승분 모두 반납…기술주·금융주 동반 하락 - 초이스스탁US",
+   "summary": "[US STOCK BRIEF] 미국 증시 브리프 월가, 장중 상승분 모두 반납…기술주·금융주 동반 하락 초이스스탁US",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-15T08:57+09:00",
+   "at": "2026-12-15T07:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "12월 15일(화) 오전 브리핑(미국 증시) - 데일리바이트",
+   "summary": "12월 15일(화) 오전 브리핑(미국 증시) 데일리바이트",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-15T09:24+09:00",
    "label": null,
    "tickers": []
   }
