@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T12:26:11+09:00",
+ "fetchedAt": "2026-12-16T19:35:13+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,58 @@
  },
  "items": [
   {
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
    "source": "CNBC Top News",
-   "at": "2026-12-16T11:54+09:00",
+   "at": "2026-12-16T19:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
    "source": "CNBC Top News",
-   "at": "2026-12-16T10:30+09:00",
+   "at": "2026-12-16T16:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+   "source": "CNBC Top News",
+   "at": "2026-12-16T19:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "summary": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+   "source": "CNBC Top News",
+   "at": "2026-12-15T21:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "source": "CNBC Top News",
+   "at": "2026-12-16T16:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+   "source": "CNBC Top News",
+   "at": "2026-12-16T08:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+   "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+   "source": "CNBC Top News",
+   "at": "2026-12-16T16:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,6 +75,14 @@
    "tickers": []
   },
   {
+   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+   "source": "CNBC Top News",
+   "at": "2026-12-16T05:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
    "summary": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
    "source": "CNBC Top News",
@@ -43,50 +91,34 @@
    "tickers": []
   },
   {
-   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T07:25+09:00",
+   "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "source": "MarketWatch",
+   "at": "2026-12-16T19:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T05:34+09:00",
+   "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+   "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+   "source": "MarketWatch",
+   "at": "2026-12-16T19:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T07:12+09:00",
+   "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+   "summary": "With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
+   "source": "MarketWatch",
+   "at": "2026-12-16T19:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-   "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T22:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T06:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
-   "source": "CNBC Top News",
-   "at": "2026-12-15T17:33+09:00",
+   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own me",
+   "source": "MarketWatch",
+   "at": "2026-12-16T18:23+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,66 +171,26 @@
    "tickers": []
   },
   {
-   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
-   "source": "MarketWatch",
-   "at": "2026-12-16T07:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-   "source": "MarketWatch",
-   "at": "2026-12-16T06:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
-   "source": "MarketWatch",
-   "at": "2026-12-16T06:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
-   "source": "MarketWatch",
-   "at": "2026-12-16T06:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 - 네이버페이 머니스토리",
-   "summary": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 네이버페이 머니스토리",
+   "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 - IDNFinancials",
+   "summary": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 IDNFinancials",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T11:11+09:00",
+   "at": "2026-12-16T17:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "BofA \"나스닥, 고점 대비 30% 하락해도 이상하지 않아\" - KB Think",
-   "summary": "BofA \"나스닥, 고점 대비 30% 하락해도 이상하지 않아\" KB Think",
+   "title": "[도쿄증시-마감] 미·중 반도체 협력 소식에 낙폭 축소 - 연합인포맥스",
+   "summary": "[도쿄증시-마감] 미·중 반도체 협력 소식에 낙폭 축소 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T09:17+09:00",
+   "at": "2026-12-16T17:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI·근원PPI 불안 속...미국증시 '하락', 다우·S&P500 '뚝' - 초이스경제",
-   "summary": "AI·근원PPI 불안 속...미국증시 '하락', 다우·S&P500 '뚝' 초이스경제",
+   "title": "증시 반등에 국고채 금리 혼조세…3년물 연 3.475%(종합) - 연합뉴스",
+   "summary": "증시 반등에 국고채 금리 혼조세…3년물 연 3.475%(종합) 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T07:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 배런스 엔비디아 추천 철회…PER 8배 밑돌아 - 자본시장뉴스",
-   "summary": "[미국증시] 배런스 엔비디아 추천 철회…PER 8배 밑돌아 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T08:35+09:00",
+   "at": "2026-12-16T16:57+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,6 +203,30 @@
    "tickers": []
   },
   {
+   "title": "코스피, 장중 5천선 회복...저가 매수세에 반등 - YTN",
+   "summary": "코스피, 장중 5천선 회복...저가 매수세에 반등 YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-16T14:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 - 네이버페이 머니스토리",
+   "summary": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-16T11:11+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "“내년에도 반도체가 증시 주도”…토스증권, 2027년 전망 보고서 ‘QnA 2027’ 발간 - 매일경제 마켓",
+   "summary": "“내년에도 반도체가 증시 주도”…토스증권, 2027년 전망 보고서 ‘QnA 2027’ 발간 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-16T13:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "미국 증시 8개월 만에 최저치…경기 둔화 우려에 국제유가도 동반 하락 - 뉴스워커",
    "summary": "미국 증시 8개월 만에 최저치…경기 둔화 우려에 국제유가도 동반 하락 뉴스워커",
    "source": "Google뉴스(미국 증시)",
@@ -219,26 +235,10 @@
    "tickers": []
   },
   {
-   "title": "코스피, 2%대 하락 출발해 4800대로 밀려…코스닥도 1%대 하락 - 매일경제 마켓",
-   "summary": "코스피, 2%대 하락 출발해 4800대로 밀려…코스닥도 1%대 하락 매일경제 마켓",
+   "title": "AI 규제 우려에…코스피, 5000선 턱걸이 마감 - 전자신문",
+   "summary": "AI 규제 우려에…코스피, 5000선 턱걸이 마감 전자신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T09:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 국채금리 하락…증시 매도세에 안전자산 수요 확대 - 뉴스1",
-   "summary": "미국 국채금리 하락…증시 매도세에 안전자산 수요 확대 뉴스1",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T06:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "나스닥100 '데드크로스' 발생…기술주에 또다른 우려 신호 - 연합뉴스",
-   "summary": "나스닥100 '데드크로스' 발생…기술주에 또다른 우려 신호 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T08:14+09:00",
+   "at": "2026-12-16T15:46+09:00",
    "label": null,
    "tickers": []
   },
