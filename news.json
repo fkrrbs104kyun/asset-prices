@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T00:26:35+09:00",
+ "fetchedAt": "2026-12-17T08:51:14+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,58 @@
  },
  "items": [
   {
-   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
    "source": "CNBC Top News",
-   "at": "2026-12-16T21:44+09:00",
+   "at": "2026-12-17T07:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T00:18+09:00",
+   "at": "2026-12-17T08:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T08:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T07:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T00:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+   "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T06:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T07:11+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,106 +75,82 @@
    "tickers": []
   },
   {
-   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
+   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T00:21+09:00",
+   "at": "2026-12-17T04:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T00:00+09:00",
+   "at": "2026-12-17T06:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-   "summary": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T00:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T19:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T21:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-   "source": "CNBC Top News",
-   "at": "2026-12-16T16:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
-   "summary": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:59+09:00",
+   "at": "2026-12-17T08:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-   "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:43+09:00",
+   "at": "2026-12-17T07:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:38+09:00",
+   "at": "2026-12-17T07:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-   "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+   "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:32+09:00",
+   "at": "2026-12-17T06:54+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "summary": "The S&P 500 is down around 5% so far this month",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:18+09:00",
+   "at": "2026-12-17T06:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:16+09:00",
+   "at": "2026-12-17T06:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+   "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+   "source": "MarketWatch",
+   "at": "2026-12-17T06:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "source": "MarketWatch",
+   "at": "2026-12-17T06:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -142,111 +158,95 @@
    "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
    "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "source": "MarketWatch",
-   "at": "2026-12-16T23:00+09:00",
+   "at": "2026-12-17T05:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
-   "summary": "Sales at most U.S. retailers rose sharply in November as the holiday shopping season kicked into full gear — and as Americans got an unexpected gift from a plunge in gasoline prices.",
+   "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+   "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
    "source": "MarketWatch",
-   "at": "2026-12-16T22:46+09:00",
+   "at": "2026-12-17T05:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-   "summary": "Cyberattacks are on the rise and investors are worried, even as companies try to play down the events.",
-   "source": "MarketWatch",
-   "at": "2026-12-16T22:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-   "source": "MarketWatch",
-   "at": "2026-12-16T22:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 기술주 저가매수 속 혼조 출발 - 연합뉴스",
-   "summary": "뉴욕증시, 기술주 저가매수 속 혼조 출발 연합뉴스",
+   "title": "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고 - 연합인포맥스",
+   "summary": "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T00:03+09:00",
+   "at": "2026-12-17T08:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는? - 톱스타뉴스",
-   "summary": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는? 톱스타뉴스",
+   "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스 한민족센터",
+   "summary": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T22:04+09:00",
+   "at": "2026-12-17T08:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목 - 뉴스핌",
-   "summary": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목 뉴스핌",
+   "title": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' - 초이스경제",
+   "summary": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T22:11+09:00",
+   "at": "2026-12-17T05:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 - IDNFinancials",
-   "summary": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 IDNFinancials",
+   "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승 - MBC 뉴스",
+   "summary": "뉴욕증시, AI 반도체주 강세에 일제히 상승 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T17:20+09:00",
+   "at": "2026-12-17T07:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 미·중 정상회담 속 낙폭 축소…대만 홀로 2%대 상승 - 연합인포맥스",
-   "summary": "[亞증시-종합] 미·중 정상회담 속 낙폭 축소…대만 홀로 2%대 상승 연합인포맥스",
+   "title": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 - 연합뉴스",
+   "summary": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T19:18+09:00",
+   "at": "2026-12-17T07:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' - 베이비타임즈",
-   "summary": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' 베이비타임즈",
+   "title": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 전망 - 뉴스핌",
+   "summary": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 전망 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T08:47+09:00",
+   "at": "2026-12-17T07:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "얇아진 연말 수급에 숏 베팅까지…흔들리는 미 증시, 산타랠리 향방은 - 뉴시스",
-   "summary": "얇아진 연말 수급에 숏 베팅까지…흔들리는 미 증시, 산타랠리 향방은 뉴시스",
+   "title": "AI 투자 열기 식자 전 세계 증시, 올해 상승분 반납 위기 - 더구루",
+   "summary": "AI 투자 열기 식자 전 세계 증시, 올해 상승분 반납 위기 더구루",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T00:00+09:00",
+   "at": "2026-12-17T08:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 나스닥 1%대 상승 출발…SK하이닉스 20조 자사주 매입 종료에 수급 촉각 - 녹색경제신문",
-   "summary": "美 나스닥 1%대 상승 출발…SK하이닉스 20조 자사주 매입 종료에 수급 촉각 녹색경제신문",
+   "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 - 조선일보",
+   "summary": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 조선일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T23:57+09:00",
+   "at": "2026-12-17T07:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 - 네이버페이 머니스토리",
-   "summary": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 네이버페이 머니스토리",
+   "title": "뉴욕증시, 반도체주 급반등에 일제히 상승…나스닥 1.48%↑ - 산경투데이",
+   "summary": "뉴욕증시, 반도체주 급반등에 일제히 상승…나스닥 1.48%↑ 산경투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T11:11+09:00",
+   "at": "2026-12-17T07:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "\"기술주 전반이 역풍에 직면\"…전문가도 우려한 현상 발생 [지금이뉴스] - YTN",
-   "summary": "\"기술주 전반이 역풍에 직면\"…전문가도 우려한 현상 발생 [지금이뉴스] YTN",
+   "title": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니 - 매일경제 마켓",
+   "summary": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-16T12:20+09:00",
+   "at": "2026-12-17T06:30+09:00",
    "label": null,
    "tickers": []
   }
