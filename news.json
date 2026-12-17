@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T12:24:25+09:00",
+ "fetchedAt": "2026-12-17T19:27:33+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,26 @@
  },
  "items": [
   {
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+   "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T07:44+09:00",
+   "at": "2026-12-17T19:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T16:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T17:56+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,34 +43,26 @@
    "tickers": []
   },
   {
+   "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T19:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T05:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
    "source": "CNBC Top News",
    "at": "2026-12-17T09:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
-   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T12:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T08:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T11:09+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,14 +75,6 @@
    "tickers": []
   },
   {
-   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T10:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
    "source": "CNBC Top News",
@@ -83,10 +83,26 @@
    "tickers": []
   },
   {
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
    "source": "CNBC Top News",
-   "at": "2026-12-16T21:55+09:00",
+   "at": "2026-12-17T08:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+   "summary": "“My wife thinks I would be foolish to give him the money.”",
+   "source": "MarketWatch",
+   "at": "2026-12-17T19:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "source": "MarketWatch",
+   "at": "2026-12-17T18:51+09:00",
    "label": null,
    "tickers": []
   },
@@ -155,18 +171,18 @@
    "tickers": []
   },
   {
-   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-   "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-   "source": "MarketWatch",
-   "at": "2026-12-17T06:13+09:00",
+   "title": "달러인덱스 DXY 강세 비트코인 미국 증시 반등 언제 시작될까? - 네이버 프리미엄콘텐츠",
+   "summary": "달러인덱스 DXY 강세 비트코인 미국 증시 반등 언제 시작될까? 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-17T16:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-17T06:00+09:00",
+   "title": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ - 연합인포맥스",
+   "summary": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-17T19:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,6 +195,22 @@
    "tickers": []
   },
   {
+   "title": "키움증권USA, 나스닥서 자체 ETF 상장 기념 클로징 벨 - 머니투데이",
+   "summary": "키움증권USA, 나스닥서 자체 ETF 상장 기념 클로징 벨 머니투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-17T14:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "키움증권USA, 자체 ETF 브랜드 ‘KICK’ 나스닥 상장 기념 클로징 벨 행사 - BBS불교방송",
+   "summary": "키움증권USA, 자체 ETF 브랜드 ‘KICK’ 나스닥 상장 기념 클로징 벨 행사 BBS불교방송",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-17T15:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - TWIG",
    "summary": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 TWIG",
    "source": "Google뉴스(미국 증시)",
@@ -187,26 +219,18 @@
    "tickers": []
   },
   {
-   "title": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 - 네이버페이 머니스토리",
-   "summary": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 네이버페이 머니스토리",
+   "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) - 매일경제 마켓",
+   "summary": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T10:07+09:00",
+   "at": "2026-12-17T16:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 - 투데이신문",
-   "summary": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 투데이신문",
+   "title": "키움證USA, 美 나스닥서 ETF 상장 기념 ‘클로징 벨’ - 서울경제",
+   "summary": "키움證USA, 美 나스닥서 ETF 상장 기념 ‘클로징 벨’ 서울경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T09:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 - Investing.com 한국어",
-   "summary": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T09:15+09:00",
+   "at": "2026-12-17T16:19+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +243,10 @@
    "tickers": []
   },
   {
-   "title": "삼성전자 미국에 960억달러 투자와 뉴욕증시 급등 등 이시각 주요뉴스 - 연합인포맥스",
-   "summary": "삼성전자 미국에 960억달러 투자와 뉴욕증시 급등 등 이시각 주요뉴스 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T08:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "키움증권USA, 나스닥서 ‘KICK ETF’ 2종 상장 기념 타종 - 글로벌이코노믹",
-   "summary": "키움증권USA, 나스닥서 ‘KICK ETF’ 2종 상장 기념 타종 글로벌이코노믹",
+   "title": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 - 투데이신문",
+   "summary": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 투데이신문",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-17T09:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "키움증권USA, 美 나스닥서 ETF 상장 기념 클로징 벨 행사 - 조세일보",
-   "summary": "키움증권USA, 美 나스닥서 ETF 상장 기념 클로징 벨 행사 조세일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T10:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "키움증권USA, 나스닥서 ‘KICK ETF’ 상장 기념 클로징 벨 - 뉴시안",
-   "summary": "키움증권USA, 나스닥서 ‘KICK ETF’ 상장 기념 클로징 벨 뉴시안",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T10:05+09:00",
    "label": null,
    "tickers": []
   }
