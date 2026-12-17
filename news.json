@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T00:25:54+09:00",
+ "fetchedAt": "2026-12-18T08:49:41+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,58 +11,50 @@
  },
  "items": [
   {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "summary": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T23:32+09:00",
+   "at": "2026-12-18T06:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T22:27+09:00",
+   "at": "2026-12-18T08:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T22:53+09:00",
+   "at": "2026-12-18T08:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-   "summary": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
+   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+   "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T23:46+09:00",
+   "at": "2026-12-18T08:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
    "source": "CNBC Top News",
-   "at": "2026-12-17T23:39+09:00",
+   "at": "2026-12-18T06:33+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T23:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T00:21+09:00",
+   "at": "2026-12-18T08:33+09:00",
    "label": null,
    "tickers": []
   },
@@ -70,79 +62,31 @@
    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
    "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T00:08+09:00",
+   "at": "2026-12-18T05:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T21:00+09:00",
+   "at": "2026-12-18T07:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-   "summary": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T23:25+09:00",
+   "at": "2026-12-18T05:54+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-   "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "source": "MarketWatch",
-   "at": "2026-12-18T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
-   "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
-   "source": "MarketWatch",
-   "at": "2026-12-17T23:55+09:00",
+   "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+   "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T06:14+09:00",
    "label": null,
    "tickers": []
   },
@@ -150,103 +94,159 @@
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "summary": "“I cannot get my head around spending.”",
    "source": "MarketWatch",
-   "at": "2026-12-17T23:45+09:00",
+   "at": "2026-12-18T08:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-   "summary": "The European Central Bank delivered its third interest-rate increase this year to fight high inflation, warning that the energy shock from the Iran war “has proved more persistent” in recent months.",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "summary": "“He’s promised to pay me back in full by the end of March.”",
    "source": "MarketWatch",
-   "at": "2026-12-17T23:45+09:00",
+   "at": "2026-12-18T08:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+   "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+   "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
    "source": "MarketWatch",
-   "at": "2026-12-17T23:43+09:00",
+   "at": "2026-12-18T08:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "키움증권USA, 나스닥에 우주 데이터센터·CPU ETF 상장 - 코리아리포트",
-   "summary": "키움증권USA, 나스닥에 우주 데이터센터·CPU ETF 상장 코리아리포트",
+   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T08:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+   "summary": "Census data flash a warning sign for an aging America",
+   "source": "MarketWatch",
+   "at": "2026-12-18T07:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T07:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T06:44+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "summary": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladde",
+   "source": "MarketWatch",
+   "at": "2026-12-18T06:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "source": "MarketWatch",
+   "at": "2026-12-18T06:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+   "summary": "Options dealers are primed to help push stocks higher.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T05:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" - KB Think",
+   "summary": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T07:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' - 초이스경제",
+   "summary": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' 초이스경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T05:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 폭등! 그러나 마이크론 급락 중 - 네이버 프리미엄콘텐츠",
+   "summary": "미국 증시 폭등! 그러나 마이크론 급락 중 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T07:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 - 제민일보",
+   "summary": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T01:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운] - 한국경제",
+   "summary": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운] 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T08:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 - 톱스타뉴스",
+   "summary": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 톱스타뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T06:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ - 뉴스핌",
+   "summary": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ 뉴스핌",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T06:44+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ - 신아일보",
+   "summary": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ 신아일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T08:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선 - 인포스탁데일리",
+   "summary": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선 인포스탁데일리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T07:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "키움증권USA, 나스닥서 'KICK' ETF 2종 상장 기념 클로징 벨 - 코리아리포트",
+   "summary": "키움증권USA, 나스닥서 'KICK' ETF 2종 상장 기념 클로징 벨 코리아리포트",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-17T22:36+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "나스닥, 추세 전환 성공. (12/16 미국장) - 네이버 프리미엄콘텐츠",
-   "summary": "나스닥, 추세 전환 성공. (12/16 미국장) 네이버 프리미엄콘텐츠",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T13:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "IREN 주가, 미국 증시 개장 전 7.2% 급등한 이유는? - Investing.com 한국어",
-   "summary": "IREN 주가, 미국 증시 개장 전 7.2% 급등한 이유는? Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T22:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도 - 톱스타뉴스",
-   "summary": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도 톱스타뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T23:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ - 연합인포맥스",
-   "summary": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T19:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑ - 뉴스핌",
-   "summary": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑ 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T22:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "키움증권USA, 나스닥서 KICK ETF 상장 기념 행사 - 로이슈",
-   "summary": "키움증권USA, 나스닥서 KICK ETF 상장 기념 행사 로이슈",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T23:36+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스TV",
-   "summary": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 연합뉴스TV",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T08:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - TWIG",
-   "summary": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 TWIG",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T06:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "키움증권USA, 자체 ETF 브랜드 ‘KICK’ 나스닥 상장 기념 클로징 벨 행사 - BBS불교방송",
-   "summary": "키움증권USA, 자체 ETF 브랜드 ‘KICK’ 나스닥 상장 기념 클로징 벨 행사 BBS불교방송",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T15:03+09:00",
    "label": null,
    "tickers": []
   }
