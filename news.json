@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T08:51:14+09:00",
+ "fetchedAt": "2026-12-17T12:24:25+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,6 +19,30 @@
    "tickers": []
   },
   {
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T10:34+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T09:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T12:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
    "source": "CNBC Top News",
@@ -27,42 +51,34 @@
    "tickers": []
   },
   {
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T11:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T09:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T10:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
    "source": "CNBC Top News",
-   "at": "2026-12-17T08:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T07:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T00:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-   "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T07:11+09:00",
+   "at": "2026-12-17T10:39+09:00",
    "label": null,
    "tickers": []
   },
@@ -75,18 +91,26 @@
    "tickers": []
   },
   {
-   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-   "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T04:40+09:00",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "source": "MarketWatch",
+   "at": "2026-12-17T10:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T06:18+09:00",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "source": "MarketWatch",
+   "at": "2026-12-17T10:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "source": "MarketWatch",
+   "at": "2026-12-17T10:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -131,14 +155,6 @@
    "tickers": []
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "source": "MarketWatch",
-   "at": "2026-12-17T06:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
    "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
    "source": "MarketWatch",
@@ -155,98 +171,82 @@
    "tickers": []
   },
   {
-   "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "source": "MarketWatch",
-   "at": "2026-12-17T05:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
-   "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
-   "source": "MarketWatch",
-   "at": "2026-12-17T05:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고 - 연합인포맥스",
-   "summary": "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고 연합인포맥스",
+   "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스TV",
+   "summary": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 연합뉴스TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T08:18+09:00",
+   "at": "2026-12-17T08:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스 한민족센터",
-   "summary": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 연합뉴스 한민족센터",
+   "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - TWIG",
+   "summary": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 TWIG",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T08:04+09:00",
+   "at": "2026-12-17T06:09+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' - 초이스경제",
-   "summary": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' 초이스경제",
+   "title": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 - 네이버페이 머니스토리",
+   "summary": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T05:32+09:00",
+   "at": "2026-12-17T10:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승 - MBC 뉴스",
-   "summary": "뉴욕증시, AI 반도체주 강세에 일제히 상승 MBC 뉴스",
+   "title": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 - 투데이신문",
+   "summary": "“美 ETF 시장 기반 다진다”...키움증권USA, 나스닥 클로징 벨 울려 투데이신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T07:42+09:00",
+   "at": "2026-12-17T09:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 - 연합뉴스",
-   "summary": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 연합뉴스",
+   "title": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 - Investing.com 한국어",
+   "summary": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T07:50+09:00",
+   "at": "2026-12-17T09:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 전망 - 뉴스핌",
-   "summary": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 전망 뉴스핌",
+   "title": "키움증권, 미국 나스닥에 KICK ETF 2종 상장 - 라이센스뉴스",
+   "summary": "키움증권, 미국 나스닥에 KICK ETF 2종 상장 라이센스뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T07:21+09:00",
+   "at": "2026-12-17T10:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 투자 열기 식자 전 세계 증시, 올해 상승분 반납 위기 - 더구루",
-   "summary": "AI 투자 열기 식자 전 세계 증시, 올해 상승분 반납 위기 더구루",
+   "title": "삼성전자 미국에 960억달러 투자와 뉴욕증시 급등 등 이시각 주요뉴스 - 연합인포맥스",
+   "summary": "삼성전자 미국에 960억달러 투자와 뉴욕증시 급등 등 이시각 주요뉴스 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T08:38+09:00",
+   "at": "2026-12-17T08:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 - 조선일보",
-   "summary": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라 조선일보",
+   "title": "키움증권USA, 나스닥서 ‘KICK ETF’ 2종 상장 기념 타종 - 글로벌이코노믹",
+   "summary": "키움증권USA, 나스닥서 ‘KICK ETF’ 2종 상장 기념 타종 글로벌이코노믹",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T07:31+09:00",
+   "at": "2026-12-17T09:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 반도체주 급반등에 일제히 상승…나스닥 1.48%↑ - 산경투데이",
-   "summary": "뉴욕증시, 반도체주 급반등에 일제히 상승…나스닥 1.48%↑ 산경투데이",
+   "title": "키움증권USA, 美 나스닥서 ETF 상장 기념 클로징 벨 행사 - 조세일보",
+   "summary": "키움증권USA, 美 나스닥서 ETF 상장 기념 클로징 벨 행사 조세일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T07:15+09:00",
+   "at": "2026-12-17T10:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니 - 매일경제 마켓",
-   "summary": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니 매일경제 마켓",
+   "title": "키움증권USA, 나스닥서 ‘KICK ETF’ 상장 기념 클로징 벨 - 뉴시안",
+   "summary": "키움증권USA, 나스닥서 ‘KICK ETF’ 상장 기념 클로징 벨 뉴시안",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T06:30+09:00",
+   "at": "2026-12-17T10:05+09:00",
    "label": null,
    "tickers": []
   }
