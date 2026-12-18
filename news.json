@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T12:27:11+09:00",
+ "fetchedAt": "2026-12-18T19:27:51+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,66 +19,26 @@
    "tickers": []
   },
   {
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T08:21+09:00",
+   "at": "2026-12-18T19:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+   "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T12:26+09:00",
+   "at": "2026-12-18T19:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-   "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T08:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T04:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-   "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T10:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T06:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T17:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-   "source": "CNBC Top News",
-   "at": "2026-12-17T12:40+09:00",
+   "at": "2026-12-18T07:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,10 +51,66 @@
    "tickers": []
   },
   {
+   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+   "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T08:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T06:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+   "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T06:14+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T05:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T16:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+   "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T19:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
    "summary": "Revenue drops again, with particular weakness in Greater China.",
    "source": "MarketWatch",
-   "at": "2026-12-18T11:46+09:00",
+   "at": "2026-12-18T19:14+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T18:07+09:00",
    "label": null,
    "tickers": []
   },
@@ -155,18 +171,58 @@
    "tickers": []
   },
   {
-   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T06:44+09:00",
+   "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
+   "summary": "미국 증시 강세에도 하락 출발…5,100대서 등락 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T13:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "summary": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladde",
-   "source": "MarketWatch",
-   "at": "2026-12-18T06:28+09:00",
+   "title": "미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나 - 강릉뉴스",
+   "summary": "미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나 강릉뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T17:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은? - 매일경제 마켓",
+   "summary": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은? 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 - KB Think",
+   "summary": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T17:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미 증시 강세에도 코스피 ‘강보합’ 등락 - KBS 뉴스",
+   "summary": "미 증시 강세에도 코스피 ‘강보합’ 등락 KBS 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T11:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "일본은행 1.50%, 미일 금리차는 왜 12월 초 수준으로 돌아갔을까요? - 네이버 프리미엄콘텐츠",
+   "summary": "일본은행 1.50%, 미일 금리차는 왜 12월 초 수준으로 돌아갔을까요? 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T18:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도 - 전자신문",
+   "summary": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도 전자신문",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-18T16:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,72 +235,16 @@
    "tickers": []
   },
   {
-   "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ - 네이버페이 머니스토리",
-   "summary": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리",
+   "title": "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도 - 디지털데일리",
+   "summary": "“美 증시 폭등에도 코스피 뒷걸음”…외국인 11일째 순매도 디지털데일리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T09:26+09:00",
+   "at": "2026-12-18T16:47+09:00",
    "label": null,
    "tickers": []
   },
   {
    "title": "[경제브리핑] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 - THE NEWS",
    "summary": "[경제브리핑] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 THE NEWS",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T09:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국증시 나스닥100, '4.39%' 껑충...반도체 · AI · 광통신주 '점프' - 초이스경제",
-   "summary": "미국증시 나스닥100, '4.39%' 껑충...반도체 · AI · 광통신주 '점프' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T08:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" - 연합인포맥스",
-   "summary": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T09:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시 급등에도…코스피, 5100선 약보합 출발 - 전자신문",
-   "summary": "美 증시 급등에도…코스피, 5100선 약보합 출발 전자신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T09:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "반도체 매수세 유입 미 증시 강세 - KB Think",
-   "summary": "반도체 매수세 유입 미 증시 강세 KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T07:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 - 한국일보",
-   "summary": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 한국일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T07:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' - 베이비타임즈",
-   "summary": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' 베이비타임즈",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T08:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "간밤 미 증시 강세에도 코스피·코스닥 보합권 개장 - YTN",
-   "summary": "간밤 미 증시 강세에도 코스피·코스닥 보합권 개장 YTN",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-18T09:52+09:00",
    "label": null,
