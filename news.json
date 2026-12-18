@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T08:49:41+09:00",
+ "fetchedAt": "2026-12-18T12:27:11+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -27,10 +27,10 @@
    "tickers": []
   },
   {
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T08:38+09:00",
+   "at": "2026-12-18T12:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,10 +43,42 @@
    "tickers": []
   },
   {
+   "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T04:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+   "source": "CNBC Top News",
+   "at": "2026-12-18T10:48+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "NYC Council passes delivery bill that targets Amazon’s package network",
    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
    "source": "CNBC Top News",
    "at": "2026-12-18T06:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T17:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
+   "source": "CNBC Top News",
+   "at": "2026-12-17T12:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,34 +91,10 @@
    "tickers": []
   },
   {
-   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T05:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-   "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T07:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T05:54+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-   "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T06:14+09:00",
+   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T11:46+09:00",
    "label": null,
    "tickers": []
   },
@@ -94,7 +102,23 @@
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "summary": "“I cannot get my head around spending.”",
    "source": "MarketWatch",
-   "at": "2026-12-18T08:30+09:00",
+   "at": "2026-12-18T10:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T10:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "source": "MarketWatch",
+   "at": "2026-12-18T09:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -131,14 +155,6 @@
    "tickers": []
   },
   {
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "summary": "Revenue drops again, with particular weakness in Greater China.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T07:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
    "source": "MarketWatch",
@@ -155,98 +171,82 @@
    "tickers": []
   },
   {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "source": "MarketWatch",
-   "at": "2026-12-18T06:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-   "summary": "Options dealers are primed to help push stocks higher.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T05:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" - KB Think",
-   "summary": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" KB Think",
+   "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
+   "summary": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T07:39+09:00",
+   "at": "2026-12-18T08:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' - 초이스경제",
-   "summary": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' 초이스경제",
+   "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ - 네이버페이 머니스토리",
+   "summary": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T05:37+09:00",
+   "at": "2026-12-18T09:26+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 폭등! 그러나 마이크론 급락 중 - 네이버 프리미엄콘텐츠",
-   "summary": "미국 증시 폭등! 그러나 마이크론 급락 중 네이버 프리미엄콘텐츠",
+   "title": "[경제브리핑] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 - THE NEWS",
+   "summary": "[경제브리핑] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 THE NEWS",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T07:47+09:00",
+   "at": "2026-12-18T09:52+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 - 제민일보",
-   "summary": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 제민일보",
+   "title": "미국증시 나스닥100, '4.39%' 껑충...반도체 · AI · 광통신주 '점프' - 초이스경제",
+   "summary": "미국증시 나스닥100, '4.39%' 껑충...반도체 · AI · 광통신주 '점프' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T01:20+09:00",
+   "at": "2026-12-18T08:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운] - 한국경제",
-   "summary": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운] 한국경제",
+   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" - 연합인포맥스",
+   "summary": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T08:21+09:00",
+   "at": "2026-12-18T09:39+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 - 톱스타뉴스",
-   "summary": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 톱스타뉴스",
+   "title": "美 증시 급등에도…코스피, 5100선 약보합 출발 - 전자신문",
+   "summary": "美 증시 급등에도…코스피, 5100선 약보합 출발 전자신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T06:50+09:00",
+   "at": "2026-12-18T09:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ - 뉴스핌",
-   "summary": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ 뉴스핌",
+   "title": "반도체 매수세 유입 미 증시 강세 - KB Think",
+   "summary": "반도체 매수세 유입 미 증시 강세 KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T06:44+09:00",
+   "at": "2026-12-18T07:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ - 신아일보",
-   "summary": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ 신아일보",
+   "title": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 - 한국일보",
+   "summary": "엔비디아 11.7% 급등...반도체주 상승에 뉴욕증시 상승 마감 한국일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T08:12+09:00",
+   "at": "2026-12-18T07:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선 - 인포스탁데일리",
-   "summary": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선 인포스탁데일리",
+   "title": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' - 베이비타임즈",
+   "summary": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' 베이비타임즈",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T07:58+09:00",
+   "at": "2026-12-18T08:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "키움증권USA, 나스닥서 'KICK' ETF 2종 상장 기념 클로징 벨 - 코리아리포트",
-   "summary": "키움증권USA, 나스닥서 'KICK' ETF 2종 상장 기념 클로징 벨 코리아리포트",
+   "title": "간밤 미 증시 강세에도 코스피·코스닥 보합권 개장 - YTN",
+   "summary": "간밤 미 증시 강세에도 코스피·코스닥 보합권 개장 YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-17T22:36+09:00",
+   "at": "2026-12-18T09:52+09:00",
    "label": null,
    "tickers": []
   }
