@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T00:24:26+09:00",
+ "fetchedAt": "2026-12-19T08:50:09+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,10 @@
  },
  "items": [
   {
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T23:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T00:02+09:00",
+   "at": "2026-12-19T07:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,42 +27,58 @@
    "tickers": []
   },
   {
-   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-   "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T19:34+09:00",
+   "at": "2026-12-19T08:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T06:15+09:00",
+   "at": "2026-12-19T07:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T23:48+09:00",
+   "at": "2026-12-19T06:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
    "source": "CNBC Top News",
-   "at": "2026-12-18T23:32+09:00",
+   "at": "2026-12-19T02:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T00:08+09:00",
+   "at": "2026-12-19T04:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T04:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T06:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,58 +91,10 @@
    "tickers": []
   },
   {
-   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-   "source": "CNBC Top News",
-   "at": "2026-12-18T07:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-19T00:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-   "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-   "source": "MarketWatch",
-   "at": "2026-12-19T00:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "source": "MarketWatch",
-   "at": "2026-12-19T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-   "summary": "“I’ve enjoyed not having to take required minimum distributions while still working.”",
-   "source": "MarketWatch",
-   "at": "2026-12-19T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Micron’s days of blowout earnings forecasts may be in the past",
-   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-   "source": "MarketWatch",
-   "at": "2026-12-18T23:32+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "summary": "“He’s promised to pay me back in full by the end of March.”",
    "source": "MarketWatch",
-   "at": "2026-12-18T23:15+09:00",
+   "at": "2026-12-19T08:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -142,31 +102,87 @@
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
    "source": "MarketWatch",
-   "at": "2026-12-18T23:04+09:00",
+   "at": "2026-12-19T08:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
    "source": "MarketWatch",
-   "at": "2026-12-18T23:03+09:00",
+   "at": "2026-12-19T08:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-   "summary": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
    "source": "MarketWatch",
-   "at": "2026-12-18T22:57+09:00",
+   "at": "2026-12-19T07:01+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-   "summary": "Census data flash a warning sign for an aging America",
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
    "source": "MarketWatch",
-   "at": "2026-12-18T22:33+09:00",
+   "at": "2026-12-19T06:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+   "source": "MarketWatch",
+   "at": "2026-12-19T06:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "source": "MarketWatch",
+   "at": "2026-12-19T05:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Warren Buffett’s will is full of information — but is it too much information?",
+   "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+   "source": "MarketWatch",
+   "at": "2026-12-19T03:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+   "source": "MarketWatch",
+   "at": "2026-12-19T03:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+   "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+   "source": "MarketWatch",
+   "at": "2026-12-19T03:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 연합뉴스",
+   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T08:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 국채금리가 내렸는데 나스닥도 하락한 이유는 뭘까? - 네이버 프리미엄콘텐츠",
+   "summary": "미국 국채금리가 내렸는데 나스닥도 하락한 이유는 뭘까? 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T07:03+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,74 +195,58 @@
    "tickers": []
   },
   {
-   "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
-   "summary": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 한겨레",
+   "title": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' - 초이스경제",
+   "summary": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T19:54+09:00",
+   "at": "2026-12-19T07:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[증시분석] 미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나 - 강릉뉴스",
-   "summary": "[증시분석] 미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나 강릉뉴스",
+   "title": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\" - KB Think",
+   "summary": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\" KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T17:19+09:00",
+   "at": "2026-12-19T07:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 - 연합인포맥스",
-   "summary": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 연합인포맥스",
+   "title": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온도차 - 톱스타뉴스",
+   "summary": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온도차 톱스타뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T19:30+09:00",
+   "at": "2026-12-19T07:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 장초반 혼조…다우 0.25% 상승·나스닥 0.05% 하락 - 톱스타뉴스",
-   "summary": "미국증시 장초반 혼조…다우 0.25% 상승·나스닥 0.05% 하락 톱스타뉴스",
+   "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑ - 뉴스핌",
+   "summary": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑ 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T23:41+09:00",
+   "at": "2026-12-19T06:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은? - 매일경제 마켓",
-   "summary": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은? 매일경제 마켓",
+   "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등 - 조세일보",
+   "summary": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등 조세일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T15:00+09:00",
+   "at": "2026-12-19T07:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미 증시 호조에도 코스피 혼조...5,100대에서 등락 - YTN",
-   "summary": "미 증시 호조에도 코스피 혼조...5,100대에서 등락 YTN",
+   "title": "뉴욕증시, AI 불안 완화에 사흘째 상승 마감 - Chosunbiz",
+   "summary": "뉴욕증시, AI 불안 완화에 사흘째 상승 마감 Chosunbiz",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T14:36+09:00",
+   "at": "2026-12-19T08:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미 증시 강세에도 코스피 ‘강보합’ 등락 - KBS 뉴스",
-   "summary": "미 증시 강세에도 코스피 ‘강보합’ 등락 KBS 뉴스",
+   "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑] - 한국경제",
+   "summary": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑] 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T11:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "일본은행 1.50%, 미일 금리차는 왜 12월 초 수준으로 돌아갔을까요? - 네이버 프리미엄콘텐츠",
-   "summary": "일본은행 1.50%, 미일 금리차는 왜 12월 초 수준으로 돌아갔을까요? 네이버 프리미엄콘텐츠",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T18:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도 - 전자신문",
-   "summary": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도 전자신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T16:00+09:00",
+   "at": "2026-12-19T08:05+09:00",
    "label": null,
    "tickers": []
   }
