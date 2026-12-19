@@ -1,20 +1,20 @@
 {
- "fetchedAt": "2026-12-20T00:14:35+09:00",
+ "fetchedAt": "2026-12-20T08:45:39+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch",
-  "Google뉴스(미국 증시)"
+  "MarketWatch"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden"
+  "세이브티커": "HTTP Error 403: Forbidden",
+  "Google뉴스(미국 증시)": "HTTP Error 503: Service Unavailable"
  },
  "items": [
   {
-   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
    "source": "CNBC Top News",
-   "at": "2026-12-19T07:13+09:00",
+   "at": "2026-12-19T06:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,18 +43,18 @@
    "tickers": []
   },
   {
-   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T15:00+09:00",
+   "at": "2026-12-19T07:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T23:59+09:00",
+   "at": "2026-12-19T15:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,18 +67,10 @@
    "tickers": []
   },
   {
-   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "summary": "",
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T00:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T06:26+09:00",
+   "at": "2026-12-19T23:59+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,16 +83,80 @@
    "tickers": []
   },
   {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "summary": "",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T00:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "source": "MarketWatch",
-   "at": "2026-12-20T00:00+09:00",
+   "at": "2026-12-20T08:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "summary": "“He’s promised to pay me back in full by the end of March.”",
+   "source": "MarketWatch",
+   "at": "2026-12-20T07:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "source": "MarketWatch",
+   "at": "2026-12-20T07:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "source": "MarketWatch",
+   "at": "2026-12-20T06:30+09:00",
    "label": null,
    "tickers": []
   },
   {
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "summary": "“I cannot get my head around spending.”",
+   "source": "MarketWatch",
+   "at": "2026-12-20T05:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "source": "MarketWatch",
+   "at": "2026-12-20T05:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "source": "MarketWatch",
+   "at": "2026-12-20T04:31+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+   "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+   "source": "MarketWatch",
+   "at": "2026-12-20T00:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
    "source": "MarketWatch",
    "at": "2026-12-20T00:00+09:00",
    "label": null,
@@ -111,142 +167,6 @@
    "summary": "How to prepare your kids for those pervasive consumer installment loans.",
    "source": "MarketWatch",
    "at": "2026-12-20T00:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "source": "MarketWatch",
-   "at": "2026-12-19T23:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-   "source": "MarketWatch",
-   "at": "2026-12-19T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-   "source": "MarketWatch",
-   "at": "2026-12-19T22:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-   "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-   "source": "MarketWatch",
-   "at": "2026-12-19T22:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "source": "MarketWatch",
-   "at": "2026-12-19T22:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
-   "summary": "These overlooked companies may emerge as winners from Washington’s political shakeup",
-   "source": "MarketWatch",
-   "at": "2026-12-19T21:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "summary": "“He’s promised to pay me back in full by the end of March.”",
-   "source": "MarketWatch",
-   "at": "2026-12-19T08:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 - 브레이크뉴스",
-   "summary": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 브레이크뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T21:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 낙관론에 나스닥 주간 5.5% 상승… 앤스로픽 시총 2조달러 돌파 - 조선일보",
-   "summary": "AI 낙관론에 나스닥 주간 5.5% 상승… 앤스로픽 시총 2조달러 돌파 조선일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T10:32+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ - 네이버페이 머니스토리",
-   "summary": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T11:47+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목 - 제민일보",
-   "summary": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목 제민일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T13:05+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 연합뉴스",
-   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T08:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 - 에너지경제신문",
-   "summary": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 에너지경제신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T15:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 하트넷 매수 신호…앤트로픽은 나스닥100 대기 - 자본시장뉴스",
-   "summary": "[미국증시] 하트넷 매수 신호…앤트로픽은 나스닥100 대기 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T10:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화 - 시사저널e",
-   "summary": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화 시사저널e",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T12:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "M7 & 보안주 '랠리' 속...미국증시 '또 급등', 나스닥 1.9% '껑충' - 초이스경제",
-   "summary": "M7 & 보안주 '랠리' 속...미국증시 '또 급등', 나스닥 1.9% '껑충' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미디어원 이코노미 7AM 모닝브리프｜2026.12.19(토) 미국 증시 반등, 성탄절 랠리 이어질까 - 미디어원",
-   "summary": "미디어원 이코노미 7AM 모닝브리프｜2026.12.19(토) 미국 증시 반등, 성탄절 랠리 이어질까 미디어원",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T12:19+09:00",
    "label": null,
    "tickers": []
   }
