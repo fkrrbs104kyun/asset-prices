@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T12:22:10+09:00",
+ "fetchedAt": "2026-12-19T19:16:32+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,10 +19,18 @@
    "tickers": []
   },
   {
-   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "summary": "",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T00:15+09:00",
+   "at": "2026-12-19T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T18:46+09:00",
    "label": null,
    "tickers": []
   },
@@ -30,7 +38,15 @@
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T08:35+09:00",
+   "at": "2026-12-19T13:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "summary": "",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T00:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -55,22 +71,6 @@
    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
    "source": "CNBC Top News",
    "at": "2026-12-19T02:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T04:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-   "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T04:25+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,74 +179,74 @@
    "tickers": []
   },
   {
-   "title": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' - 초이스경제",
-   "summary": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' 초이스경제",
+   "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ - 네이버페이 머니스토리",
+   "summary": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:50+09:00",
+   "at": "2026-12-19T11:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 매일경제 마켓",
-   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 매일경제 마켓",
+   "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목 - 제민일보",
+   "summary": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T13:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 - 에너지경제신문",
+   "summary": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 에너지경제신문",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T15:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 연합뉴스",
+   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 연합뉴스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-19T08:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 국채금리가 내렸는데 나스닥도 하락한 이유는 뭘까? - 네이버 프리미엄콘텐츠",
-   "summary": "미국 국채금리가 내렸는데 나스닥도 하락한 이유는 뭘까? 네이버 프리미엄콘텐츠",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 하트넷 매수 신호…S&P500 7377선 고비 - 자본시장뉴스",
-   "summary": "[미국증시] 하트넷 매수 신호…S&P500 7377선 고비 자본시장뉴스",
+   "title": "[미국증시] 하트넷 매수 신호…앤트로픽은 나스닥100 대기 - 자본시장뉴스",
+   "summary": "[미국증시] 하트넷 매수 신호…앤트로픽은 나스닥100 대기 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-19T10:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑ - 전남일보|진일보",
-   "summary": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑ 전남일보|진일보",
+   "title": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화 - 시사저널e",
+   "summary": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화 시사저널e",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T09:56+09:00",
+   "at": "2026-12-19T12:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 - 녹색경제신문",
-   "summary": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 녹색경제신문",
+   "title": "미디어원 이코노미 7AM 모닝브리프｜2026.12.19(토) 미국 증시 반등, 성탄절 랠리 이어질까 - 미디어원",
+   "summary": "미디어원 이코노미 7AM 모닝브리프｜2026.12.19(토) 미국 증시 반등, 성탄절 랠리 이어질까 미디어원",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T10:46+09:00",
+   "at": "2026-12-19T12:19+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승…나스닥 1.92%↑ - 산경투데이",
-   "summary": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승…나스닥 1.92%↑ 산경투데이",
+   "title": "M7 & 보안주 '랠리' 속...미국증시 '또 급등', 나스닥 1.9% '껑충' - 초이스경제",
+   "summary": "M7 & 보안주 '랠리' 속...미국증시 '또 급등', 나스닥 1.9% '껑충' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T09:03+09:00",
+   "at": "2026-12-19T07:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승 - 서울경제TV",
-   "summary": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승 서울경제TV",
+   "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인] - 한국경제",
+   "summary": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인] 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T11:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑] - 한국경제",
-   "summary": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑] 한국경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T08:05+09:00",
+   "at": "2026-12-19T15:00+09:00",
    "label": null,
    "tickers": []
   }
