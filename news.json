@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T08:50:09+09:00",
+ "fetchedAt": "2026-12-19T12:22:10+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -91,6 +91,14 @@
    "tickers": []
   },
   {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "source": "MarketWatch",
+   "at": "2026-12-19T09:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "summary": "“He’s promised to pay me back in full by the end of March.”",
    "source": "MarketWatch",
@@ -163,16 +171,24 @@
    "tickers": []
   },
   {
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-   "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-   "source": "MarketWatch",
-   "at": "2026-12-19T03:24+09:00",
+   "title": "AI 낙관론에 나스닥 주간 5.5% 상승… 앤스로픽 시총 2조달러 돌파 - 조선일보",
+   "summary": "AI 낙관론에 나스닥 주간 5.5% 상승… 앤스로픽 시총 2조달러 돌파 조선일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T10:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 연합뉴스",
-   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 연합뉴스",
+   "title": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' - 초이스경제",
+   "summary": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' 초이스경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-19T07:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 매일경제 마켓",
+   "summary": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-19T08:00+09:00",
    "label": null,
@@ -187,58 +203,42 @@
    "tickers": []
   },
   {
-   "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
-   "summary": "미국 증시 강세에도 하락 출발…5,100대서 등락 연합뉴스TV",
+   "title": "[미국증시] 하트넷 매수 신호…S&P500 7377선 고비 - 자본시장뉴스",
+   "summary": "[미국증시] 하트넷 매수 신호…S&P500 7377선 고비 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-18T13:03+09:00",
+   "at": "2026-12-19T10:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' - 초이스경제",
-   "summary": "미국증시 나스닥100 '또 급등'...빅테크주 '뛰고' vs 반도체주 '뚝' 초이스경제",
+   "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑ - 전남일보|진일보",
+   "summary": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑ 전남일보|진일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:50+09:00",
+   "at": "2026-12-19T09:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\" - KB Think",
-   "summary": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\" KB Think",
+   "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 - 녹색경제신문",
+   "summary": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 녹색경제신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:20+09:00",
+   "at": "2026-12-19T10:46+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온도차 - 톱스타뉴스",
-   "summary": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온도차 톱스타뉴스",
+   "title": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승…나스닥 1.92%↑ - 산경투데이",
+   "summary": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승…나스닥 1.92%↑ 산경투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:22+09:00",
+   "at": "2026-12-19T09:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑ - 뉴스핌",
-   "summary": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑ 뉴스핌",
+   "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승 - 서울경제TV",
+   "summary": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승 서울경제TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T06:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등 - 조세일보",
-   "summary": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등 조세일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T07:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, AI 불안 완화에 사흘째 상승 마감 - Chosunbiz",
-   "summary": "뉴욕증시, AI 불안 완화에 사흘째 상승 마감 Chosunbiz",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-19T08:10+09:00",
+   "at": "2026-12-19T11:04+09:00",
    "label": null,
    "tickers": []
   },
