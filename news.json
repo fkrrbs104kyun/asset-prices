@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T08:45:39+09:00",
+ "fetchedAt": "2026-12-20T12:21:08+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -7,7 +7,7 @@
  ],
  "errors": {
   "세이브티커": "HTTP Error 403: Forbidden",
-  "Google뉴스(미국 증시)": "HTTP Error 503: Service Unavailable"
+  "Google뉴스(미국 증시)": "HTTP Error 429: Too Many Requests"
  },
  "items": [
   {
