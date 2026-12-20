@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-20T12:21:08+09:00",
+ "fetchedAt": "2026-12-20T19:17:23+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
-  "MarketWatch"
+  "MarketWatch",
+  "Google뉴스(미국 증시)"
  ],
  "errors": {
-  "세이브티커": "HTTP Error 403: Forbidden",
-  "Google뉴스(미국 증시)": "HTTP Error 429: Too Many Requests"
+  "세이브티커": "HTTP Error 403: Forbidden"
  },
  "items": [
   {
@@ -43,26 +43,18 @@
    "tickers": []
   },
   {
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T06:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "source": "CNBC Top News",
    "at": "2026-12-19T07:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T15:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T13:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +75,18 @@
    "tickers": []
   },
   {
-   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "summary": "",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T00:15+09:00",
+   "at": "2026-12-19T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "source": "CNBC Top News",
+   "at": "2026-12-19T13:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -167,6 +167,86 @@
    "summary": "How to prepare your kids for those pervasive consumer installment loans.",
    "source": "MarketWatch",
    "at": "2026-12-20T00:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 ETF로 자금 몰려…올 2조달러 '밀물' - 매일경제 마켓",
+   "summary": "美 ETF로 자금 몰려…올 2조달러 '밀물' 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T16:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 - 네이버 프리미엄콘텐츠",
+   "summary": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T10:53+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까 - 한경매거진",
+   "summary": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까 한경매거진",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T15:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 연합뉴스",
+   "summary": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T06:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까 - 서울파이낸스",
+   "summary": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까 서울파이낸스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T16:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "외국인, 12월에만 12조 팔았다…韓 증시 컴백은 언제쯤? - 아주경제",
+   "summary": "외국인, 12월에만 12조 팔았다…韓 증시 컴백은 언제쯤? 아주경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T17:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
+   "summary": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] 디지털데일리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T09:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가 - https://www.theconnectmoney.com/",
+   "summary": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가 https://www.theconnectmoney.com/",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T14:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[이번주 증시] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈 - 뉴시안",
+   "summary": "[이번주 증시] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈 뉴시안",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T17:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'반도체 천수답 경제' 또 확인해 준 한미 증시 … 美 산타랠리에도 韓 주춤 - 뉴데일리 경제",
+   "summary": "'반도체 천수답 경제' 또 확인해 준 한미 증시 … 美 산타랠리에도 韓 주춤 뉴데일리 경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-20T10:05+09:00",
    "label": null,
    "tickers": []
   }
