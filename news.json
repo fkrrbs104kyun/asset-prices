@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T00:23:02+09:00",
+ "fetchedAt": "2026-12-21T08:57:12+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,42 @@
  },
  "items": [
   {
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "source": "CNBC Top News",
-   "at": "2026-12-19T06:26+09:00",
+   "at": "2026-12-21T05:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T04:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T07:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T03:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T08:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -23,14 +55,6 @@
    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
    "source": "CNBC Top News",
    "at": "2026-12-20T22:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T22:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,14 +83,6 @@
    "tickers": []
   },
   {
-   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-   "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T23:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
    "source": "CNBC Top News",
@@ -75,18 +91,18 @@
    "tickers": []
   },
   {
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-   "source": "CNBC Top News",
-   "at": "2026-12-19T23:59+09:00",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch",
+   "at": "2026-12-21T02:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T22:00+09:00",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "source": "MarketWatch",
+   "at": "2026-12-21T01:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -115,24 +131,8 @@
    "tickers": []
   },
   {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "source": "MarketWatch",
-   "at": "2026-12-20T22:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
    "summary": "Contrarian analysts continue to believe the market’s trend is down",
-   "source": "MarketWatch",
-   "at": "2026-12-20T22:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "source": "MarketWatch",
    "at": "2026-12-20T22:00+09:00",
    "label": null,
@@ -171,6 +171,46 @@
    "tickers": []
   },
   {
+   "title": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? - YTN",
+   "summary": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T06:48+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가 - 매일경제",
+   "summary": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가 매일경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T05:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "BofA \"美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착\" - KB Think",
+   "summary": "BofA \"美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착\" KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T08:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "모닝 숫자 12월 21일, 나스닥 1.9% 뛴 밤 마이크론은 6.2% 빠졌습니다 - 네이버 프리미엄콘텐츠",
+   "summary": "모닝 숫자 12월 21일, 나스닥 1.9% 뛴 밤 마이크론은 6.2% 빠졌습니다 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T06:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 - 뉴스핌",
+   "summary": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 뉴스핌",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T06:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
    "summary": "미국 증시, 4년 만에 산타랠리 올까? 데일리바이트",
    "source": "Google뉴스(미국 증시)",
@@ -179,74 +219,34 @@
    "tickers": []
   },
   {
-   "title": "美 ETF로 자금 몰려…올 2조달러 '밀물' - 매일경제 마켓",
-   "summary": "美 ETF로 자금 몰려…올 2조달러 '밀물' 매일경제 마켓",
+   "title": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com - Investing.com 한국어",
+   "summary": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T16:54+09:00",
+   "at": "2026-12-21T00:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 - 네이버 프리미엄콘텐츠",
-   "summary": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고 네이버 프리미엄콘텐츠",
+   "title": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 - 인포스탁데일리",
+   "summary": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 인포스탁데일리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T10:53+09:00",
+   "at": "2026-12-21T08:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까 - 한경매거진",
-   "summary": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까 한경매거진",
+   "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] - 머니투데이",
+   "summary": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] 머니투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T15:26+09:00",
+   "at": "2026-12-21T05:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 연합뉴스",
-   "summary": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 연합뉴스",
+   "title": "미국 증시를 보다가 장어를 샀다 - 브런치",
+   "summary": "미국 증시를 보다가 장어를 샀다 브런치",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 - JTBC",
-   "summary": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 JTBC",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T17:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美증시, 10월 고점 이후 시총 4.5조달러 증발⋯AI 강세장 지속 논란 - 이투데이",
-   "summary": "美증시, 10월 고점 이후 시총 4.5조달러 증발⋯AI 강세장 지속 논란 이투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T17:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까 - 서울파이낸스",
-   "summary": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까 서울파이낸스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T16:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "6000조원 증발한 美증시…AI株 저가매수 기회냐, 거품 붕괴 신호냐 - 이데일리",
-   "summary": "6000조원 증발한 美증시…AI株 저가매수 기회냐, 거품 붕괴 신호냐 이데일리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T21:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
-   "summary": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] 디지털데일리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-20T09:00+09:00",
+   "at": "2026-12-21T02:56+09:00",
    "label": null,
    "tickers": []
   }
