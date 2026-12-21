@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T12:38:19+09:00",
+ "fetchedAt": "2026-12-21T19:38:38+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,10 @@
  },
  "items": [
   {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+   "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
    "source": "CNBC Top News",
-   "at": "2026-12-21T05:06+09:00",
+   "at": "2026-12-21T19:29+09:00",
    "label": null,
    "tickers": []
   },
@@ -22,47 +22,23 @@
    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
    "source": "CNBC Top News",
-   "at": "2026-12-21T10:35+09:00",
+   "at": "2026-12-21T17:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
    "source": "CNBC Top News",
-   "at": "2026-12-21T12:38+09:00",
+   "at": "2026-12-21T14:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "title": "Annual defense bill fails for first time in over six decades",
+   "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
    "source": "CNBC Top News",
-   "at": "2026-12-21T04:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "source": "CNBC Top News",
-   "at": "2026-12-21T07:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-   "source": "CNBC Top News",
-   "at": "2026-12-21T03:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
-   "source": "CNBC Top News",
-   "at": "2026-12-21T08:45+09:00",
+   "at": "2026-12-21T05:07+09:00",
    "label": null,
    "tickers": []
   },
@@ -75,18 +51,90 @@
    "tickers": []
   },
   {
-   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-   "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
    "source": "CNBC Top News",
-   "at": "2026-12-19T22:00+09:00",
+   "at": "2026-12-21T04:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
    "source": "CNBC Top News",
-   "at": "2026-12-20T22:26+09:00",
+   "at": "2026-12-20T21:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T07:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T05:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T03:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+   "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley s",
+   "source": "MarketWatch",
+   "at": "2026-12-21T19:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "source": "MarketWatch",
+   "at": "2026-12-21T19:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+   "summary": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appear",
+   "source": "MarketWatch",
+   "at": "2026-12-21T19:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+   "summary": "From lower volatility to cash off the sidelines, a number of factors may assist the markets seasonal cheer",
+   "source": "MarketWatch",
+   "at": "2026-12-21T19:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
+   "summary": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo.",
+   "source": "MarketWatch",
+   "at": "2026-12-21T18:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+   "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+   "source": "MarketWatch",
+   "at": "2026-12-21T17:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -94,7 +142,7 @@
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "source": "MarketWatch",
-   "at": "2026-12-21T02:05+09:00",
+   "at": "2026-12-21T13:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -102,7 +150,7 @@
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "source": "MarketWatch",
-   "at": "2026-12-21T01:45+09:00",
+   "at": "2026-12-21T13:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -123,54 +171,6 @@
    "tickers": []
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "source": "MarketWatch",
-   "at": "2026-12-20T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "summary": "Contrarian analysts continue to believe the market’s trend is down",
-   "source": "MarketWatch",
-   "at": "2026-12-20T22:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "source": "MarketWatch",
-   "at": "2026-12-20T08:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "summary": "“He’s promised to pay me back in full by the end of March.”",
-   "source": "MarketWatch",
-   "at": "2026-12-20T07:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-   "source": "MarketWatch",
-   "at": "2026-12-20T05:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-   "source": "MarketWatch",
-   "at": "2026-12-20T04:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
    "summary": "코스피, 미국 증시 훈풍에 5200선 회복 뉴스토마토",
    "source": "Google뉴스(미국 증시)",
@@ -179,10 +179,42 @@
    "tickers": []
   },
   {
-   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - MBC 뉴스",
-   "summary": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" MBC 뉴스",
+   "title": "“나스닥100서 비기술주 덜어냈다”…우리자산운용, 기술주 집중 ETF 주목 - 매일경제 마켓",
+   "summary": "“나스닥100서 비기술주 덜어냈다”…우리자산운용, 기술주 집중 ETF 주목 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T09:54+09:00",
+   "at": "2026-12-21T15:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대 - 연합인포맥스",
+   "summary": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T19:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 연합뉴스",
+   "summary": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T09:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[경제쏙] 우리 증시 '산타랠리' 올까? 지난 20년 코스닥·코스피 봤더니‥ - MBC 뉴스",
+   "summary": "[경제쏙] 우리 증시 '산타랠리' 올까? 지난 20년 코스닥·코스피 봤더니‥ MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T15:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[일본 증시] 닛케이, 1.58% 상승...3일 연속 오르며 6만1000선 회복 - 뉴스핌",
+   "summary": "[일본 증시] 닛케이, 1.58% 상승...3일 연속 오르며 6만1000선 회복 뉴스핌",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T16:10+09:00",
    "label": null,
    "tickers": []
   },
@@ -198,55 +230,23 @@
    "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
    "summary": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T10:36+09:00",
+   "at": "2026-12-21T09:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 - 연합뉴스",
-   "summary": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 연합뉴스",
+   "title": "SC제일은행 “내년 글로벌 증시 상승 지속…미국·아시아 주식 비중확대” - 에너지경제신문",
+   "summary": "SC제일은행 “내년 글로벌 증시 상승 지속…미국·아시아 주식 비중확대” 에너지경제신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T08:16+09:00",
+   "at": "2026-12-21T14:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "아시아 증시 상승…AI 낙관론이 미국의 새 대중 반도체 수출 규제 우려 상쇄 - Investing.com 한국어",
-   "summary": "아시아 증시 상승…AI 낙관론이 미국의 새 대중 반도체 수출 규제 우려 상쇄 Investing.com 한국어",
+   "title": "아시아 증시 상승…대만·한국 강세, 인도는 하락 - Investing.com 한국어",
+   "summary": "아시아 증시 상승…대만·한국 강세, 인도는 하락 Investing.com 한국어",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-21T12:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 - 연합인포맥스",
-   "summary": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T11:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 매일경제 마켓",
-   "summary": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" 매일경제 마켓",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T09:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 월가 산타랠리 기대…PCE 앞두고 지역은행 경고등 - 자본시장뉴스",
-   "summary": "[미국증시] 월가 산타랠리 기대…PCE 앞두고 지역은행 경고등 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T10:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? - YTN",
-   "summary": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T06:48+09:00",
    "label": null,
    "tickers": []
   }
