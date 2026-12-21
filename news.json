@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T08:57:12+09:00",
+ "fetchedAt": "2026-12-21T12:38:19+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -15,6 +15,22 @@
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "source": "CNBC Top News",
    "at": "2026-12-21T05:06+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T10:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "source": "CNBC Top News",
+   "at": "2026-12-21T12:38+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,30 +67,6 @@
    "tickers": []
   },
   {
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T22:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T21:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "New Berkshire buys push its Delta stake above 10%",
-   "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-   "source": "CNBC Top News",
-   "at": "2026-12-20T21:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
    "source": "CNBC Top News",
@@ -87,6 +79,14 @@
    "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
    "source": "CNBC Top News",
    "at": "2026-12-19T22:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+   "source": "CNBC Top News",
+   "at": "2026-12-20T22:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,82 +171,82 @@
    "tickers": []
   },
   {
+   "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
+   "summary": "코스피, 미국 증시 훈풍에 5200선 회복 뉴스토마토",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T09:44+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - MBC 뉴스",
+   "summary": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T09:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미중 정상회담 마무리에 뉴욕증시 사흘 연속 상승 - 네이버페이 머니스토리",
+   "summary": "미중 정상회담 마무리에 뉴욕증시 사흘 연속 상승 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T09:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
+   "summary": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T10:36+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 - 연합뉴스",
+   "summary": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T08:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "아시아 증시 상승…AI 낙관론이 미국의 새 대중 반도체 수출 규제 우려 상쇄 - Investing.com 한국어",
+   "summary": "아시아 증시 상승…AI 낙관론이 미국의 새 대중 반도체 수출 규제 우려 상쇄 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T12:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 - 연합인포맥스",
+   "summary": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T11:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 매일경제 마켓",
+   "summary": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T09:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국증시] 월가 산타랠리 기대…PCE 앞두고 지역은행 경고등 - 자본시장뉴스",
+   "summary": "[미국증시] 월가 산타랠리 기대…PCE 앞두고 지역은행 경고등 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-21T10:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? - YTN",
    "summary": "산타랠리 ‘그린라이트’ 켜졌다? 연말 증시 마지막 변수.. 지금 살까, 팔까? YTN",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-21T06:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가 - 매일경제",
-   "summary": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가 매일경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T05:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "BofA \"美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착\" - KB Think",
-   "summary": "BofA \"美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착\" KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T08:37+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "모닝 숫자 12월 21일, 나스닥 1.9% 뛴 밤 마이크론은 6.2% 빠졌습니다 - 네이버 프리미엄콘텐츠",
-   "summary": "모닝 숫자 12월 21일, 나스닥 1.9% 뛴 밤 마이크론은 6.2% 빠졌습니다 네이버 프리미엄콘텐츠",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T06:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 - 뉴스핌",
-   "summary": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
-   "summary": "미국 증시, 4년 만에 산타랠리 올까? 데일리바이트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T00:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com - Investing.com 한국어",
-   "summary": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T00:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 - 인포스탁데일리",
-   "summary": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 인포스탁데일리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T08:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] - 머니투데이",
-   "summary": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] 머니투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T05:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 증시를 보다가 장어를 샀다 - 브런치",
-   "summary": "미국 증시를 보다가 장어를 샀다 브런치",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-21T02:56+09:00",
    "label": null,
    "tickers": []
   }
