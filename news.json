@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T19:32:14+09:00",
+ "fetchedAt": "2026-12-23T00:31:07+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,18 @@
  },
  "items": [
   {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
    "source": "CNBC Top News",
-   "at": "2026-12-22T18:50+09:00",
+   "at": "2026-12-22T22:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
    "source": "CNBC Top News",
-   "at": "2026-12-22T13:04+09:00",
+   "at": "2026-12-23T00:04+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,50 +35,34 @@
    "tickers": []
   },
   {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "source": "CNBC Top News",
+   "at": "2026-12-22T23:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T00:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+   "source": "CNBC Top News",
+   "at": "2026-12-22T21:54+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
    "source": "CNBC Top News",
-   "at": "2026-12-22T17:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-   "source": "CNBC Top News",
-   "at": "2026-12-22T11:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
-   "source": "CNBC Top News",
-   "at": "2026-12-22T08:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
-   "source": "CNBC Top News",
-   "at": "2026-12-22T17:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-   "source": "CNBC Top News",
-   "at": "2026-12-22T05:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "source": "CNBC Top News",
-   "at": "2026-12-22T14:53+09:00",
+   "at": "2026-12-23T00:29+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,58 +75,18 @@
    "tickers": []
   },
   {
-   "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
-   "summary": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve — with one notable miss.",
-   "source": "MarketWatch",
-   "at": "2026-12-22T19:18+09:00",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T00:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "source": "MarketWatch",
-   "at": "2026-12-22T19:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-   "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
-   "source": "MarketWatch",
-   "at": "2026-12-22T19:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
-   "summary": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six—and their newborn son will have no shortage of extraordinary places to call home.",
-   "source": "MarketWatch",
-   "at": "2026-12-22T19:05+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
-   "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side.",
-   "source": "MarketWatch",
-   "at": "2026-12-22T18:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "source": "MarketWatch",
-   "at": "2026-12-22T14:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "source": "MarketWatch",
-   "at": "2026-12-22T10:35+09:00",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "source": "CNBC Top News",
+   "at": "2026-12-22T06:05+09:00",
    "label": null,
    "tickers": []
   },
@@ -150,31 +94,79 @@
    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
    "source": "MarketWatch",
-   "at": "2026-12-22T08:45+09:00",
+   "at": "2026-12-23T00:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T00:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch",
+   "at": "2026-12-22T23:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "You could have over $400 in unused perks hiding in your subscriptions",
+   "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
+   "source": "MarketWatch",
+   "at": "2026-12-22T23:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "source": "MarketWatch",
+   "at": "2026-12-22T23:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+   "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+   "source": "MarketWatch",
+   "at": "2026-12-22T23:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "source": "MarketWatch",
+   "at": "2026-12-22T22:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "source": "MarketWatch",
+   "at": "2026-12-22T22:54+09:00",
    "label": null,
    "tickers": []
   },
   {
    "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+   "summary": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
    "source": "MarketWatch",
-   "at": "2026-12-22T08:25+09:00",
+   "at": "2026-12-22T22:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-   "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
+   "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
    "source": "MarketWatch",
-   "at": "2026-12-22T07:47+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 - 자본시장뉴스",
-   "summary": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T16:30+09:00",
+   "at": "2026-12-22T22:11+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +179,30 @@
    "tickers": []
   },
   {
+   "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 - 자본시장뉴스",
+   "summary": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-22T16:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 - www.newskorea.ne.kr",
+   "summary": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 www.newskorea.ne.kr",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T00:11+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘산타클로스 랠리’는 이듬해 미국 증시에 무엇을 시사하나? - Investing.com 한국어",
+   "summary": "‘산타클로스 랠리’는 이듬해 미국 증시에 무엇을 시사하나? Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-22T21:44+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "최저 보수 0.0055%…'PLUS 미국나스닥100' ETF 상장 - 머니투데이",
    "summary": "최저 보수 0.0055%…'PLUS 미국나스닥100' ETF 상장 머니투데이",
    "source": "Google뉴스(미국 증시)",
@@ -195,10 +211,26 @@
    "tickers": []
   },
   {
-   "title": "\"ETF 총보수 연 0.0055%? 이게 다가 아니네\" - 매일경제 마켓",
-   "summary": "\"ETF 총보수 연 0.0055%? 이게 다가 아니네\" 매일경제 마켓",
+   "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 - 매일경제 마켓",
+   "summary": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T17:44+09:00",
+   "at": "2026-12-23T00:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "나스닥100 ETF에 앤트로픽 입성··· 26조원 투자 판도 바뀐다 - 그린포스트코리아",
+   "summary": "나스닥100 ETF에 앤트로픽 입성··· 26조원 투자 판도 바뀐다 그린포스트코리아",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-22T16:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국증시, 반도체주 급락에 나스닥 하락…엔비디아·마이크론·SOXL 약세 - 톱스타뉴스",
+   "summary": "미국증시, 반도체주 급락에 나스닥 하락…엔비디아·마이크론·SOXL 약세 톱스타뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-22T23:49+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +243,10 @@
    "tickers": []
   },
   {
-   "title": "코스피, 장중 2%대 하락...코스닥도 1%대 약세 - YTN",
-   "summary": "코스피, 장중 2%대 하락...코스닥도 1%대 약세 YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T14:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 - 강릉뉴스",
    "summary": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 강릉뉴스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-22T14:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[일본 증시] 닛케이 0.69% 하락...반도체 매도세에 4일 만에 반락 - 뉴스핌",
-   "summary": "[일본 증시] 닛케이 0.69% 하락...반도체 매도세에 4일 만에 반락 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T16:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한화운용, 'PLUS 미국나스닥100' ETF 상장…총보수 연 0.0055% - 비즈월드",
-   "summary": "한화운용, 'PLUS 미국나스닥100' ETF 상장…총보수 연 0.0055% 비즈월드",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T14:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 상장…총보수 연 0.0055% - 매일일보",
-   "summary": "한화자산운용, 'PLUS 미국나스닥100' ETF 상장…총보수 연 0.0055% 매일일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-22T10:03+09:00",
    "label": null,
    "tickers": []
   }
