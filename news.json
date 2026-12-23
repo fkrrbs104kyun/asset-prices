@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T19:33:33+09:00",
+ "fetchedAt": "2026-12-24T00:30:42+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,66 +11,58 @@
  },
  "items": [
   {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T00:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T00:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T22:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T23:53+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T22:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T21:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
    "source": "CNBC Top News",
    "at": "2026-12-23T07:38+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T17:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T12:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-   "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T16:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T18:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
-   "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T19:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T06:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T09:08+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,66 +75,42 @@
    "tickers": []
   },
   {
-   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T03:18+09:00",
+   "at": "2026-12-23T09:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T19:15+09:00",
+   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "summary": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T23:34+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-   "summary": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
    "source": "MarketWatch",
-   "at": "2026-12-23T18:59+09:00",
+   "at": "2026-12-24T00:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-   "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, w",
+   "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+   "summary": "Moderna’s shares soared this year as the biotech company’s personalized cancer vaccine moves closer to reality.",
    "source": "MarketWatch",
-   "at": "2026-12-23T18:59+09:00",
+   "at": "2026-12-23T23:37+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflati",
    "source": "MarketWatch",
-   "at": "2026-12-23T10:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T09:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T09:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T09:10+09:00",
+   "at": "2026-12-23T23:25+09:00",
    "label": null,
    "tickers": []
   },
@@ -150,23 +118,63 @@
    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "summary": "“Her employer does not offer any retirement plan.”",
    "source": "MarketWatch",
-   "at": "2026-12-23T09:01+09:00",
+   "at": "2026-12-23T23:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-   "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+   "summary": "The cybersecurity trade is red hot — and prompting investors to consider whether old-school technologies may be able to offer protections.",
    "source": "MarketWatch",
-   "at": "2026-12-23T07:45+09:00",
+   "at": "2026-12-23T23:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
+   "summary": "These topics are tough to discuss but so important — both for you and for your loved ones after you’re gone.",
    "source": "MarketWatch",
-   "at": "2026-12-23T06:45+09:00",
+   "at": "2026-12-23T23:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+   "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+   "source": "MarketWatch",
+   "at": "2026-12-23T22:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T22:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+   "source": "MarketWatch",
+   "at": "2026-12-23T22:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T22:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "요즘 증시의 선택은 '안정형'일까, '성장형'일까? - 네이버페이 머니스토리",
+   "summary": "요즘 증시의 선택은 '안정형'일까, '성장형'일까? 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T20:43+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,18 +203,18 @@
    "tickers": []
   },
   {
-   "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
-   "summary": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 자본시장뉴스",
+   "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 - 뉴스핌",
+   "summary": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T08:30+09:00",
+   "at": "2026-12-23T22:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다 - 한국경제",
-   "summary": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다 한국경제",
+   "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
+   "summary": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T18:09+09:00",
+   "at": "2026-12-23T08:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,26 +235,18 @@
    "tickers": []
   },
   {
-   "title": "[중국증시-마감] 美 반도체 규제 우려에 약세 - KB Think",
-   "summary": "[중국증시-마감] 美 반도체 규제 우려에 약세 KB Think",
+   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다 - 한국경제",
+   "summary": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T16:16+09:00",
+   "at": "2026-12-23T17:06+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등 - 네이버페이 머니스토리",
-   "summary": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등 네이버페이 머니스토리",
+   "title": "[속보]미국 뉴욕증시, 다우 5만선 눈앞…나스닥·S&P500은 약세 - CBC뉴스",
+   "summary": "[속보]미국 뉴욕증시, 다우 5만선 눈앞…나스닥·S&P500은 약세 CBC뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T09:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "반도체주 '휘청'...미국증시 '하락', 나스닥 1.1% '뚝' - 초이스경제",
-   "summary": "반도체주 '휘청'...미국증시 '하락', 나스닥 1.1% '뚝' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T08:07+09:00",
+   "at": "2026-12-24T00:00+09:00",
    "label": null,
    "tickers": []
   }
