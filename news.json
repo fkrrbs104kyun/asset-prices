@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T08:52:59+09:00",
+ "fetchedAt": "2026-12-23T12:32:41+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,10 @@
  },
  "items": [
   {
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T07:38+09:00",
+   "at": "2026-12-23T12:11+09:00",
    "label": null,
    "tickers": []
   },
@@ -23,6 +23,14 @@
    "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
    "source": "CNBC Top News",
    "at": "2026-12-23T06:20+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T07:38+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,34 +51,18 @@
    "tickers": []
   },
   {
-   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-   "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T02:03+09:00",
+   "at": "2026-12-23T08:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T03:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T08:24+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T05:17+09:00",
+   "at": "2026-12-23T02:22+09:00",
    "label": null,
    "tickers": []
   },
@@ -91,6 +83,54 @@
    "tickers": []
   },
   {
+   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+   "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T02:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T10:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T09:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T09:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T09:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "source": "MarketWatch",
+   "at": "2026-12-23T09:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
    "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
    "source": "MarketWatch",
@@ -103,14 +143,6 @@
    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "source": "MarketWatch",
    "at": "2026-12-23T06:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T06:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -131,14 +163,6 @@
    "tickers": []
   },
   {
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
    "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
    "source": "MarketWatch",
@@ -147,34 +171,10 @@
    "tickers": []
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "source": "MarketWatch",
-   "at": "2026-12-23T05:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-   "source": "MarketWatch",
-   "at": "2026-12-23T05:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "source": "MarketWatch",
-   "at": "2026-12-23T04:32+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 - 글로벌뉴스통신GNA",
-   "summary": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 글로벌뉴스통신GNA",
+   "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+   "summary": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 뉴스토마토",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T08:35+09:00",
+   "at": "2026-12-23T09:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +187,46 @@
    "tickers": []
   },
   {
+   "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 - 글로벌뉴스통신GNA",
+   "summary": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장 글로벌뉴스통신GNA",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T08:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "日 증시, 美 반도체주 급락에 하락 개장 - 연합인포맥스",
+   "summary": "日 증시, 美 반도체주 급락에 하락 개장 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T11:23+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합) - 연합뉴스",
+   "summary": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합) 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T07:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등 - 네이버페이 머니스토리",
+   "summary": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T09:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "반도체주 '휘청'...미국증시 '하락', 나스닥 1.1% '뚝' - 초이스경제",
+   "summary": "반도체주 '휘청'...미국증시 '하락', 나스닥 1.1% '뚝' 초이스경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-23T08:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "‘국내 최저 보수’ 믿고 골랐더니…ETF투자비용, 실제론 60배 넘었다 - 매일경제 마켓",
    "summary": "‘국내 최저 보수’ 믿고 골랐더니…ETF투자비용, 실제론 60배 넘었다 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
@@ -195,10 +235,10 @@
    "tickers": []
   },
   {
-   "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락' - 초이스경제",
-   "summary": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락' 초이스경제",
+   "title": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스] - YTN",
+   "summary": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스] YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T05:35+09:00",
+   "at": "2026-12-23T07:58+09:00",
    "label": null,
    "tickers": []
   },
@@ -207,46 +247,6 @@
    "summary": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-23T08:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스 한민족센터",
-   "summary": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 연합뉴스 한민족센터",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T07:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 - 연합뉴스",
-   "summary": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T00:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국증시, 엔비디아 4.6% 급락…반도체 매도에 나스닥 1.08% 하락 - 톱스타뉴스",
-   "summary": "미국증시, 엔비디아 4.6% 급락…반도체 매도에 나스닥 1.08% 하락 톱스타뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T06:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
-   "summary": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T06:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[뉴욕증시] 미·중 반도체 갈등 재점화에 하락...나스닥 1.08%↓ - 매일일보",
-   "summary": "[뉴욕증시] 미·중 반도체 갈등 재점화에 하락...나스닥 1.08%↓ 매일일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-23T08:26+09:00",
    "label": null,
    "tickers": []
   }
