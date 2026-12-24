@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T19:38:43+09:00",
+ "fetchedAt": "2026-12-25T00:29:50+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,34 @@
  },
  "items": [
   {
-   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "title": "Business is booming in the year-round Christmas town",
+   "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T07:19+09:00",
+   "at": "2026-12-24T23:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T07:12+09:00",
+   "at": "2026-12-24T23:18+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T22:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T07:19+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,26 +51,18 @@
    "tickers": []
   },
   {
-   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T15:00+09:00",
+   "at": "2026-12-23T22:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T09:27+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T06:37+09:00",
+   "at": "2026-12-24T22:43+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,50 +75,82 @@
    "tickers": []
   },
   {
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T09:40+09:00",
+   "at": "2026-12-24T15:07+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T22:15+09:00",
+   "at": "2026-12-24T01:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T06:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-   "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
+   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
    "source": "MarketWatch",
-   "at": "2026-12-24T19:01+09:00",
+   "at": "2026-12-25T00:22+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-   "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
+   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
    "source": "MarketWatch",
-   "at": "2026-12-24T18:59+09:00",
+   "at": "2026-12-25T00:19+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
    "source": "MarketWatch",
-   "at": "2026-12-24T17:03+09:00",
+   "at": "2026-12-25T00:16+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+   "source": "MarketWatch",
+   "at": "2026-12-25T00:08+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "source": "MarketWatch",
+   "at": "2026-12-25T00:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+   "source": "MarketWatch",
+   "at": "2026-12-25T00:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "source": "MarketWatch",
+   "at": "2026-12-24T22:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "source": "MarketWatch",
+   "at": "2026-12-24T22:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -118,63 +158,23 @@
    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
    "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
    "source": "MarketWatch",
-   "at": "2026-12-24T11:52+09:00",
+   "at": "2026-12-24T22:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
+   "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+   "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
    "source": "MarketWatch",
-   "at": "2026-12-24T09:45+09:00",
+   "at": "2026-12-24T21:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "source": "MarketWatch",
-   "at": "2026-12-24T09:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-   "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance ",
-   "source": "MarketWatch",
-   "at": "2026-12-24T07:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "summary": "“He’s promised to pay me back in full by the end of March.”",
-   "source": "MarketWatch",
-   "at": "2026-12-24T07:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
-   "source": "MarketWatch",
-   "at": "2026-12-24T06:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "source": "MarketWatch",
-   "at": "2026-12-24T06:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 - 매일경제 마켓",
-   "summary": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 매일경제 마켓",
+   "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발 - 연합뉴스",
+   "summary": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T12:28+09:00",
+   "at": "2026-12-24T23:44+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +187,14 @@
    "tickers": []
   },
   {
+   "title": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 - 매일경제 마켓",
+   "summary": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T12:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
    "summary": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' 베이비타임즈",
    "source": "Google뉴스(미국 증시)",
@@ -195,10 +203,18 @@
    "tickers": []
   },
   {
-   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
-   "summary": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 자본시장뉴스",
+   "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" - 연합뉴스 한민족센터",
+   "summary": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" 연합뉴스 한민족센터",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T10:15+09:00",
+   "at": "2026-12-24T21:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 - 뉴스핌",
+   "summary": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 뉴스핌",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T23:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +227,26 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) - 연합뉴스",
-   "summary": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) 연합뉴스",
+   "title": "미국증시 선물 상승…미중 무역휴전 연장에도 반도체 수출규제·금리 변수 - 톱스타뉴스",
+   "summary": "미국증시 선물 상승…미중 무역휴전 연장에도 반도체 수출규제·금리 변수 톱스타뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T07:25+09:00",
+   "at": "2026-12-24T22:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[출연] 2027년 증시, 미국 금리 변수…'방산·전력기기‘ 부상 - 팍스경제TV",
-   "summary": "[출연] 2027년 증시, 미국 금리 변수…'방산·전력기기‘ 부상 팍스경제TV",
+   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
+   "summary": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T15:22+09:00",
+   "at": "2026-12-24T10:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승 - 제민일보",
-   "summary": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승 제민일보",
+   "title": "뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 - Chosunbiz",
+   "summary": "뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 Chosunbiz",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T10:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[亞증시-종합] 산타랠리 살아있네…미·중 무역갈등 완화에 ↑ - KB Think",
-   "summary": "[亞증시-종합] 산타랠리 살아있네…미·중 무역갈등 완화에 ↑ KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T17:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "반도체주 반등에 뉴욕증시 상승, 다우 5만 선 되찾아 - 네이버페이 머니스토리",
-   "summary": "반도체주 반등에 뉴욕증시 상승, 다우 5만 선 되찾아 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T09:55+09:00",
+   "at": "2026-12-24T23:59+09:00",
    "label": null,
    "tickers": []
   }
