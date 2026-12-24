@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T00:29:50+09:00",
+ "fetchedAt": "2026-12-25T08:53:34+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,18 @@
  },
  "items": [
   {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "source": "CNBC Top News",
+   "at": "2026-12-25T08:09+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Business is booming in the year-round Christmas town",
    "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T23:45+09:00",
+   "at": "2026-12-25T07:35+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,26 +35,18 @@
    "tickers": []
   },
   {
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "source": "CNBC Top News",
+   "at": "2026-12-25T01:34+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
    "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
    "source": "CNBC Top News",
    "at": "2026-12-24T22:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T07:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T06:55+09:00",
    "label": null,
    "tickers": []
   },
@@ -67,6 +67,22 @@
    "tickers": []
   },
   {
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T07:19+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T06:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Republicans are losing faith in the economy under Trump, surveys show",
    "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
    "source": "CNBC Top News",
@@ -75,178 +91,162 @@
    "tickers": []
   },
   {
-   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T15:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T01:40+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-   "source": "MarketWatch",
-   "at": "2026-12-25T00:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-   "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
-   "source": "MarketWatch",
-   "at": "2026-12-25T00:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
    "source": "MarketWatch",
-   "at": "2026-12-25T00:16+09:00",
+   "at": "2026-12-25T07:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
    "source": "MarketWatch",
-   "at": "2026-12-25T00:08+09:00",
+   "at": "2026-12-25T06:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
    "source": "MarketWatch",
-   "at": "2026-12-25T00:01+09:00",
+   "at": "2026-12-25T06:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+   "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
    "source": "MarketWatch",
-   "at": "2026-12-25T00:01+09:00",
+   "at": "2026-12-25T06:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
    "source": "MarketWatch",
-   "at": "2026-12-24T22:15+09:00",
+   "at": "2026-12-25T05:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "source": "MarketWatch",
-   "at": "2026-12-24T22:15+09:00",
+   "at": "2026-12-25T05:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "source": "MarketWatch",
-   "at": "2026-12-24T22:05+09:00",
+   "at": "2026-12-25T04:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-   "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+   "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
    "source": "MarketWatch",
-   "at": "2026-12-24T21:55+09:00",
+   "at": "2026-12-25T04:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발 - 연합뉴스",
-   "summary": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발 연합뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T23:44+09:00",
+   "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+   "source": "MarketWatch",
+   "at": "2026-12-25T03:33+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[중국증시-마감] 美·中 무역 휴전 연장에 반등 - 연합인포맥스",
-   "summary": "[중국증시-마감] 美·中 무역 휴전 연장에 반등 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T18:09+09:00",
+   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "source": "MarketWatch",
+   "at": "2026-12-25T03:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 - 매일경제 마켓",
-   "summary": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 매일경제 마켓",
+   "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
+   "summary": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T12:28+09:00",
+   "at": "2026-12-25T07:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
-   "summary": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' 베이비타임즈",
+   "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째 - 연합뉴스",
+   "summary": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T09:13+09:00",
+   "at": "2026-12-25T08:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" - 연합뉴스 한민족센터",
-   "summary": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" 연합뉴스 한민족센터",
+   "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장 - 인포스탁데일리",
+   "summary": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장 인포스탁데일리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T21:33+09:00",
+   "at": "2026-12-25T06:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 - 뉴스핌",
-   "summary": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 뉴스핌",
+   "title": "[데일리 머니마켓] 미국 증시 일제히 상승 - 빅터뉴스",
+   "summary": "[데일리 머니마켓] 미국 증시 일제히 상승 빅터뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T23:12+09:00",
+   "at": "2026-12-25T06:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "'월가의 아인슈타인'이 본 연말 증시...미국 근원 물가 3년 만에 최고 - YTN",
-   "summary": "'월가의 아인슈타인'이 본 연말 증시...미국 근원 물가 3년 만에 최고 YTN",
+   "title": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수 - 서울경제TV",
+   "summary": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수 서울경제TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T08:56+09:00",
+   "at": "2026-12-25T08:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시 선물 상승…미중 무역휴전 연장에도 반도체 수출규제·금리 변수 - 톱스타뉴스",
-   "summary": "미국증시 선물 상승…미중 무역휴전 연장에도 반도체 수출규제·금리 변수 톱스타뉴스",
+   "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+   "summary": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T22:41+09:00",
+   "at": "2026-12-25T06:17+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
-   "summary": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 자본시장뉴스",
+   "title": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감 - YTN",
+   "summary": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감 YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T10:15+09:00",
+   "at": "2026-12-25T01:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 - Chosunbiz",
-   "summary": "뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 Chosunbiz",
+   "title": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑ - 포커스온경제",
+   "summary": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑ 포커스온경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T23:59+09:00",
+   "at": "2026-12-25T05:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑] - 한국경제",
+   "summary": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑] 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T07:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세 - Chosunbiz",
+   "summary": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세 Chosunbiz",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T07:28+09:00",
    "label": null,
    "tickers": []
   }
