@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T08:53:00+09:00",
+ "fetchedAt": "2026-12-24T12:34:15+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -19,6 +19,22 @@
    "tickers": []
   },
   {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "source": "CNBC Top News",
+   "at": "2026-12-23T21:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T09:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "source": "CNBC Top News",
@@ -27,10 +43,10 @@
    "tickers": []
   },
   {
-   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T08:02+09:00",
+   "at": "2026-12-24T09:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,34 +59,10 @@
    "tickers": []
   },
   {
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
    "source": "CNBC Top News",
-   "at": "2026-12-24T06:02+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T06:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T22:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T01:40+09:00",
+   "at": "2026-12-24T08:58+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +75,42 @@
    "tickers": []
   },
   {
-   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
    "source": "CNBC Top News",
-   "at": "2026-12-23T21:00+09:00",
+   "at": "2026-12-23T13:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T06:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+   "source": "MarketWatch",
+   "at": "2026-12-24T11:52+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "source": "MarketWatch",
+   "at": "2026-12-24T09:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "source": "MarketWatch",
+   "at": "2026-12-24T09:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -147,26 +171,10 @@
    "tickers": []
   },
   {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "source": "MarketWatch",
-   "at": "2026-12-24T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-   "source": "MarketWatch",
-   "at": "2026-12-24T05:54+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-   "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-   "source": "MarketWatch",
-   "at": "2026-12-24T05:21+09:00",
+   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
+   "summary": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T10:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,10 +187,42 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑ - 연합뉴스",
-   "summary": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑ 연합뉴스",
+   "title": "'월가의 아인슈타인'이 본 연말 증시...미국 근원 물가 3년 만에 최고 - YTN",
+   "summary": "'월가의 아인슈타인'이 본 연말 증시...미국 근원 물가 3년 만에 최고 YTN",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T06:14+09:00",
+   "at": "2026-12-24T08:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) - 연합뉴스",
+   "summary": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T07:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승 - 제민일보",
+   "summary": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T10:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
+   "summary": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' 베이비타임즈",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T09:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "반도체주 반등에 뉴욕증시 상승, 다우 5만 선 되찾아 - 네이버페이 머니스토리",
+   "summary": "반도체주 반등에 뉴욕증시 상승, 다우 5만 선 되찾아 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-24T09:55+09:00",
    "label": null,
    "tickers": []
   },
@@ -203,50 +243,10 @@
    "tickers": []
   },
   {
-   "title": "미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시사 - 아시아투데이",
-   "summary": "미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시사 아시아투데이",
+   "title": "[US STOCK BRIEF]산타랠리 재개…나스닥 1.14% 상승, 엔비디아 4% 급등 - 초이스스탁US",
+   "summary": "[US STOCK BRIEF]산타랠리 재개…나스닥 1.14% 상승, 엔비디아 4% 급등 초이스스탁US",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T05:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승 - 전남일보|진일보",
-   "summary": "뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승 전남일보|진일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T08:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 반등…유가 하락에 다우 5만선 회복 - 경북매일",
-   "summary": "뉴욕증시 반등…유가 하락에 다우 5만선 회복 경북매일",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T07:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, AI·반도체주 반등에 상승…다우 5만선 회복 - 산경투데이",
-   "summary": "뉴욕증시, AI·반도체주 반등에 상승…다우 5만선 회복 산경투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T07:48+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각 - 포커스온경제",
-   "summary": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각 포커스온경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T06:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕 증시, 기술주 강세에 반등… 나스닥 1.14%↑ - Chosunbiz",
-   "summary": "뉴욕 증시, 기술주 강세에 반등… 나스닥 1.14%↑ Chosunbiz",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-24T07:31+09:00",
+   "at": "2026-12-24T09:10+09:00",
    "label": null,
    "tickers": []
   }
