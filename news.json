@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T08:53:34+09:00",
+ "fetchedAt": "2026-12-25T12:33:21+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -14,7 +14,7 @@
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "source": "CNBC Top News",
-   "at": "2026-12-25T08:09+09:00",
+   "at": "2026-12-25T09:22+09:00",
    "label": null,
    "tickers": []
   },
@@ -39,6 +39,14 @@
    "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
    "source": "CNBC Top News",
    "at": "2026-12-25T01:34+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+   "source": "CNBC Top News",
+   "at": "2026-12-25T11:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -79,14 +87,6 @@
    "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
    "source": "CNBC Top News",
    "at": "2026-12-24T06:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T00:03+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,10 +171,26 @@
    "tickers": []
   },
   {
+   "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
+   "summary": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 KBS 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T08:31+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
    "summary": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-25T07:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 - 자본시장뉴스",
+   "summary": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 자본시장뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T11:10+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,10 +211,26 @@
    "tickers": []
   },
   {
-   "title": "[데일리 머니마켓] 미국 증시 일제히 상승 - 빅터뉴스",
-   "summary": "[데일리 머니마켓] 미국 증시 일제히 상승 빅터뉴스",
+   "title": "“AI株 하락장 정말 끝?”…美증시 반등에도 월가가 불안한 이유 [머니+] - 에너지경제신문",
+   "summary": "“AI株 하락장 정말 끝?”…美증시 반등에도 월가가 불안한 이유 [머니+] 에너지경제신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T06:59+09:00",
+   "at": "2026-12-25T12:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 - 산경투데이",
+   "summary": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 산경투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T11:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
+   "summary": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-25T11:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,42 +243,10 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
-   "summary": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일",
+   "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락 - 제민일보",
+   "summary": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락 제민일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T06:17+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감 - YTN",
-   "summary": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감 YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T01:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑ - 포커스온경제",
-   "summary": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑ 포커스온경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T05:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑] - 한국경제",
-   "summary": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑] 한국경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T07:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세 - Chosunbiz",
-   "summary": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세 Chosunbiz",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-25T07:28+09:00",
+   "at": "2026-12-25T08:39+09:00",
    "label": null,
    "tickers": []
   }
