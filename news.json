@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T19:19:46+09:00",
+ "fetchedAt": "2026-12-27T00:15:22+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,10 @@
  },
  "items": [
   {
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
    "source": "CNBC Top News",
-   "at": "2026-12-25T21:00+09:00",
+   "at": "2026-12-26T15:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,18 +27,18 @@
    "tickers": []
   },
   {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "title": "Buffett's children remain in control at Berkshire... for now",
+   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
    "source": "CNBC Top News",
-   "at": "2026-12-26T15:00+09:00",
+   "at": "2026-12-26T22:52+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
    "source": "CNBC Top News",
-   "at": "2026-12-25T01:34+09:00",
+   "at": "2026-12-24T23:18+09:00",
    "label": null,
    "tickers": []
   },
@@ -55,14 +55,6 @@
    "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "source": "CNBC Top News",
    "at": "2026-12-25T11:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T23:18+09:00",
    "label": null,
    "tickers": []
   },
@@ -87,6 +79,46 @@
    "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
    "source": "CNBC Top News",
    "at": "2026-12-25T07:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+   "source": "CNBC Top News",
+   "at": "2026-12-24T22:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "source": "MarketWatch",
+   "at": "2026-12-27T00:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+   "source": "MarketWatch",
+   "at": "2026-12-26T23:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+   "source": "MarketWatch",
+   "at": "2026-12-26T22:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+   "source": "MarketWatch",
+   "at": "2026-12-26T21:35+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,50 +171,10 @@
    "tickers": []
   },
   {
-   "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-   "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-   "source": "MarketWatch",
-   "at": "2026-12-25T19:05+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-   "source": "MarketWatch",
-   "at": "2026-12-25T06:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-   "source": "MarketWatch",
-   "at": "2026-12-25T06:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "source": "MarketWatch",
-   "at": "2026-12-25T05:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "[미국증시] AST 고른 통신 3사…7년 전 합작은 무산 - 자본시장뉴스",
    "summary": "[미국증시] AST 고른 통신 3사…7년 전 합작은 무산 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-26T15:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 - 네이버페이 머니스토리",
-   "summary": "미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-26T12:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,10 +187,10 @@
    "tickers": []
   },
   {
-   "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 - 매일경제 마켓",
-   "summary": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 매일경제 마켓",
+   "title": "미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 - 네이버페이 머니스토리",
+   "summary": "미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-26T08:00+09:00",
+   "at": "2026-12-26T12:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,10 +219,18 @@
    "tickers": []
   },
   {
-   "title": "외국인 12월에만 11조원 팔았다…새해 증시 반등 변수는? - ER 이코노믹리뷰",
-   "summary": "외국인 12월에만 11조원 팔았다…새해 증시 반등 변수는? ER 이코노믹리뷰",
+   "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 - 매일경제 마켓",
+   "summary": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-26T18:14+09:00",
+   "at": "2026-12-26T08:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 - 서울신문",
+   "summary": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 서울신문",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-26T06:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -243,10 +243,10 @@
    "tickers": []
   },
   {
-   "title": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시 - 뉴시안",
-   "summary": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시 뉴시안",
+   "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대 - 브레이크뉴스",
+   "summary": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대 브레이크뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-26T12:13+09:00",
+   "at": "2026-12-26T19:42+09:00",
    "label": null,
    "tickers": []
   }
