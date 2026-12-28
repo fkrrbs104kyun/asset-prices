@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T08:50:22+09:00",
+ "fetchedAt": "2026-12-28T12:38:37+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,10 @@
  },
  "items": [
   {
-   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
    "source": "CNBC Top News",
-   "at": "2026-12-28T07:45+09:00",
+   "at": "2026-12-28T11:29+09:00",
    "label": null,
    "tickers": []
   },
@@ -23,6 +23,14 @@
    "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
    "source": "CNBC Top News",
    "at": "2026-12-28T07:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T07:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -38,7 +46,7 @@
    "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
    "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
    "source": "CNBC Top News",
-   "at": "2026-12-28T08:48+09:00",
+   "at": "2026-12-28T10:54+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,18 +59,18 @@
    "tickers": []
   },
   {
-   "title": "Buffett's children remain in control at Berkshire... for now",
-   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "source": "CNBC Top News",
-   "at": "2026-12-26T22:52+09:00",
+   "at": "2026-12-27T06:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "title": "Buffett's children remain in control at Berkshire... for now",
+   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
    "source": "CNBC Top News",
-   "at": "2026-12-26T15:00+09:00",
+   "at": "2026-12-26T22:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,10 +91,26 @@
    "tickers": []
   },
   {
-   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T22:15+09:00",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "source": "MarketWatch",
+   "at": "2026-12-28T10:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch",
+   "at": "2026-12-28T09:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "source": "MarketWatch",
+   "at": "2026-12-28T09:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,14 +163,6 @@
    "tickers": []
   },
   {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "source": "MarketWatch",
-   "at": "2026-12-28T00:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
    "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
    "source": "MarketWatch",
@@ -155,98 +171,82 @@
    "tickers": []
   },
   {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "source": "MarketWatch",
-   "at": "2026-12-27T23:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-   "source": "MarketWatch",
-   "at": "2026-12-27T23:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까 - 데일리25",
-   "summary": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까 데일리25",
+   "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 - 투데이신문",
+   "summary": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 투데이신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T03:40+09:00",
+   "at": "2026-12-28T09:19+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕｜산타랠리 남은 6거래일…연준의 금리와 트럼프의 펜에 달렸다 - OBC 뉴스",
-   "summary": "뉴욕｜산타랠리 남은 6거래일…연준의 금리와 트럼프의 펜에 달렸다 OBC 뉴스",
+   "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
+   "summary": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T08:07+09:00",
+   "at": "2026-12-28T08:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 - 매일경제",
-   "summary": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 매일경제",
+   "title": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 - 지디넷코리아",
+   "summary": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 지디넷코리아",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T04:30+09:00",
+   "at": "2026-12-28T11:04+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[주간증시전망] 코스피 사흘 남았다…배당락·반도체법 고비 - 자본시장뉴스",
-   "summary": "[주간증시전망] 코스피 사흘 남았다…배당락·반도체법 고비 자본시장뉴스",
+   "title": "미 증시 가치주, 성장주 이겼다‥닷컴버블 이후 연간 최대폭 역전 - MBC 뉴스",
+   "summary": "미 증시 가치주, 성장주 이겼다‥닷컴버블 이후 연간 최대폭 역전 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T07:35+09:00",
+   "at": "2026-12-28T09:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망] - 서울경제",
-   "summary": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망] 서울경제",
+   "title": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\" - 연합인포맥스",
+   "summary": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\" 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T06:15+09:00",
+   "at": "2026-12-28T11:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "모더나 8배 폭등… BYD·LVMH는 반토막 - 조선일보",
-   "summary": "모더나 8배 폭등… BYD·LVMH는 반토막 조선일보",
+   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
+   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T00:32+09:00",
+   "at": "2026-12-28T11:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "투자자들, 변동성 컸던 미국 증시 한 해 마무리 앞두고 연준 회의록 주목 - TradingView",
-   "summary": "투자자들, 변동성 컸던 미국 증시 한 해 마무리 앞두고 연준 회의록 주목 TradingView",
+   "title": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담 - 제민일보",
+   "summary": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담 제민일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-27T23:00+09:00",
+   "at": "2026-12-28T10:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇갈린 미·중 관계 - 뉴스퀘스트",
-   "summary": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇갈린 미·중 관계 뉴스퀘스트",
+   "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
+   "summary": "12월 28일(월) 오전 브리핑(미국 증시) 데일리바이트",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T08:15+09:00",
+   "at": "2026-12-28T09:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "\"주가 회복 예상하나…뚜렷한 방향성은 어려울 듯\" - 이데일리",
-   "summary": "\"주가 회복 예상하나…뚜렷한 방향성은 어려울 듯\" 이데일리",
+   "title": "산타랠리 기대감 속 미 증시↑ - KB Think",
+   "summary": "산타랠리 기대감 속 미 증시↑ KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T07:42+09:00",
+   "at": "2026-12-28T07:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[중국증시 주간 포인트] ①美 1월 금리인상 여부, 美 반도체 수출통제법, 中 제조업 PMI, 글로벌 반도체 가격인상 러시, 아마존 등 AI 하드웨어 경쟁 본격화 등 - 네이버 프리미엄콘텐츠",
-   "summary": "[중국증시 주간 포인트] ①美 1월 금리인상 여부, 美 반도체 수출통제법, 中 제조업 PMI, 글로벌 반도체 가격인상 러시, 아마존 등 AI 하드웨어 경쟁 본격화 등 네이버 프리미엄콘텐츠",
+   "title": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 - 뉴스투데이",
+   "summary": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 뉴스투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-27T23:04+09:00",
+   "at": "2026-12-28T09:05+09:00",
    "label": null,
    "tickers": []
   }
