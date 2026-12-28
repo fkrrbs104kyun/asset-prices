@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T00:31:32+09:00",
+ "fetchedAt": "2026-12-29T08:56:50+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -12,17 +12,17 @@
  "items": [
   {
    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "summary": "",
+   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T00:25+09:00",
+   "at": "2026-12-29T07:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
-   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "title": "The housing market is still struggling, but prices keep rising. Here's why",
+   "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T00:08+09:00",
+   "at": "2026-12-29T04:56+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,34 +35,26 @@
    "tickers": []
   },
   {
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T07:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T04:49+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
    "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
    "source": "CNBC Top News",
    "at": "2026-12-28T22:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump says he will let export control bill become law without his signature",
-   "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T23:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
-   "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T22:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Here's when it may make sense to reduce your 401(k) contributions",
-   "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-   "source": "CNBC Top News",
-   "at": "2026-12-29T00:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -83,50 +75,50 @@
    "tickers": []
   },
   {
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+   "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
    "source": "CNBC Top News",
-   "at": "2026-12-27T22:42+09:00",
+   "at": "2026-12-29T01:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-   "source": "MarketWatch",
-   "at": "2026-12-29T00:23+09:00",
+   "title": "Trump says he will let export control bill become law without his signature",
+   "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T23:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "summary": "Go West? Maybe. Go to a military town? Think about it.",
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Tru",
    "source": "MarketWatch",
-   "at": "2026-12-29T00:15+09:00",
+   "at": "2026-12-29T05:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-   "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
    "source": "MarketWatch",
-   "at": "2026-12-29T00:01+09:00",
+   "at": "2026-12-29T05:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "summary": "When picking dividend stocks, look beyond simply the yield",
    "source": "MarketWatch",
-   "at": "2026-12-29T00:00+09:00",
+   "at": "2026-12-29T04:31+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
-   "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
    "source": "MarketWatch",
-   "at": "2026-12-29T00:00+09:00",
+   "at": "2026-12-29T04:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -134,119 +126,127 @@
    "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
    "summary": "“He has given them until March 2027 to move out.”",
    "source": "MarketWatch",
-   "at": "2026-12-28T23:45+09:00",
+   "at": "2026-12-29T04:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
    "source": "MarketWatch",
-   "at": "2026-12-28T23:32+09:00",
+   "at": "2026-12-29T03:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
    "source": "MarketWatch",
-   "at": "2026-12-28T23:15+09:00",
+   "at": "2026-12-29T02:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
    "source": "MarketWatch",
-   "at": "2026-12-28T22:45+09:00",
+   "at": "2026-12-29T02:06+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "What student loan borrowers should be watching in 2027",
-   "summary": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say.",
+   "title": "The retirement cost families aren’t talking about",
+   "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
    "source": "MarketWatch",
-   "at": "2026-12-28T22:30+09:00",
+   "at": "2026-12-29T01:55+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 - 뉴스핌",
-   "summary": "[미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T22:23+09:00",
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "source": "MarketWatch",
+   "at": "2026-12-29T00:58+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스",
-   "summary": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 연합인포맥스",
+   "title": "뉴욕증시, 미국 쿠바 공습 여파에 하락 마감 - KBS 뉴스",
+   "summary": "뉴욕증시, 미국 쿠바 공습 여파에 하락 마감 KBS 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T19:37+09:00",
+   "at": "2026-12-29T06:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 - 연합뉴스",
-   "summary": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 연합뉴스",
+   "title": "뉴욕증시, 기술주 약세·미국 쿠바 공습 여파에 하락 - MBC 뉴스",
+   "summary": "뉴욕증시, 기술주 약세·미국 쿠바 공습 여파에 하락 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T23:55+09:00",
+   "at": "2026-12-29T06:54+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI 투자 회의론에…서학개미, 美 주식 보관액 증가율 4년 만에 최저 - 아시아투데이",
-   "summary": "AI 투자 회의론에…서학개미, 美 주식 보관액 증가율 4년 만에 최저 아시아투데이",
+   "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향 - 연합뉴스TV",
+   "summary": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향 연합뉴스TV",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T18:02+09:00",
+   "at": "2026-12-29T06:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락[월가 업&다운] - 한국경제",
-   "summary": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락[월가 업&다운] 한국경제",
+   "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
+   "summary": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T00:01+09:00",
+   "at": "2026-12-29T07:14+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 - 투데이신문",
-   "summary": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 투데이신문",
+   "title": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 - 한스경제",
+   "summary": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 한스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T09:19+09:00",
+   "at": "2026-12-29T00:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "트럼프 \"연준은 가장 위험한 적\"…1조달러 이자에 금리 인하 압박 - OBC 뉴스",
-   "summary": "트럼프 \"연준은 가장 위험한 적\"…1조달러 이자에 금리 인하 압박 OBC 뉴스",
+   "title": "[미국증시] 오픈AI 부진에도 코어위브 반등…탄핵론 부상 - 자본시장뉴스",
+   "summary": "[미국증시] 오픈AI 부진에도 코어위브 반등…탄핵론 부상 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T23:56+09:00",
+   "at": "2026-12-29T08:35+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 - 베이비타임즈",
-   "summary": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 베이비타임즈",
+   "title": "[1229개장체크] 美 증시, 미국의 쿠바 군사시설 전격 공습에 따른 지정학적 불확실성 재부각 - 인포스탁데일리",
+   "summary": "[1229개장체크] 美 증시, 미국의 쿠바 군사시설 전격 공습에 따른 지정학적 불확실성 재부각 인포스탁데일리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T13:30+09:00",
+   "at": "2026-12-29T07:56+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
-   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
+   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 - 서울신문",
+   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 서울신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T14:59+09:00",
+   "at": "2026-12-29T06:19+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은 - 톱스타뉴스",
-   "summary": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은 톱스타뉴스",
+   "title": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\" - 연합인포맥스",
+   "summary": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\" 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T22:12+09:00",
+   "at": "2026-12-29T08:34+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[US STOCK BRIEF]반도체·빅테크 약세…나스닥 하락 - 초이스스탁US",
+   "summary": "[US STOCK BRIEF]반도체·빅테크 약세…나스닥 하락 초이스스탁US",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-29T07:55+09:00",
    "label": null,
    "tickers": []
   }
