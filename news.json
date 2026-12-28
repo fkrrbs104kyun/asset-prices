@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T19:39:11+09:00",
+ "fetchedAt": "2026-12-29T00:31:32+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,18 @@
  },
  "items": [
   {
-   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "summary": "",
    "source": "CNBC Top News",
-   "at": "2026-12-28T19:33+09:00",
+   "at": "2026-12-29T00:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+   "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
    "source": "CNBC Top News",
-   "at": "2026-12-28T13:04+09:00",
+   "at": "2026-12-29T00:08+09:00",
    "label": null,
    "tickers": []
   },
@@ -30,7 +30,39 @@
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
    "source": "CNBC Top News",
-   "at": "2026-12-28T11:29+09:00",
+   "at": "2026-12-28T23:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T22:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature",
+   "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T23:21+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T22:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Here's when it may make sense to reduce your 401(k) contributions",
+   "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T00:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,10 +75,10 @@
    "tickers": []
   },
   {
-   "title": "Trump says he will let export-control bill become law without his signature",
-   "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
    "source": "CNBC Top News",
-   "at": "2026-12-28T07:58+09:00",
+   "at": "2026-12-27T15:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,66 +91,26 @@
    "tickers": []
   },
   {
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-   "source": "CNBC Top News",
-   "at": "2026-12-27T15:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-   "source": "CNBC Top News",
-   "at": "2026-12-25T11:26+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Business is booming in the year-round Christmas town",
-   "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "source": "CNBC Top News",
-   "at": "2026-12-25T07:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-   "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-   "source": "CNBC Top News",
-   "at": "2026-12-24T22:15+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
+   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
    "source": "MarketWatch",
-   "at": "2026-12-28T19:30+09:00",
+   "at": "2026-12-29T00:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-   "summary": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
+   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "summary": "Go West? Maybe. Go to a military town? Think about it.",
    "source": "MarketWatch",
-   "at": "2026-12-28T19:02+09:00",
+   "at": "2026-12-29T00:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-   "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
+   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+   "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
    "source": "MarketWatch",
-   "at": "2026-12-28T18:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "source": "MarketWatch",
-   "at": "2026-12-28T10:02+09:00",
+   "at": "2026-12-29T00:01+09:00",
    "label": null,
    "tickers": []
   },
@@ -126,55 +118,79 @@
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "source": "MarketWatch",
-   "at": "2026-12-28T09:30+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
+   "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
    "source": "MarketWatch",
-   "at": "2026-12-28T09:15+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
    "source": "MarketWatch",
-   "at": "2026-12-28T07:56+09:00",
+   "at": "2026-12-28T23:45+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "source": "MarketWatch",
-   "at": "2026-12-28T06:54+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-   "source": "MarketWatch",
-   "at": "2026-12-28T03:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "source": "MarketWatch",
-   "at": "2026-12-28T02:00+09:00",
+   "at": "2026-12-28T23:32+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 쿠바 공습에 증시 긴장…\"미국판 호르무즈격…쿠바 대응이 관건\" - 연합인포맥스",
-   "summary": "미국 쿠바 공습에 증시 긴장…\"미국판 호르무즈격…쿠바 대응이 관건\" 연합인포맥스",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "source": "MarketWatch",
+   "at": "2026-12-28T23:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "source": "MarketWatch",
+   "at": "2026-12-28T22:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "What student loan borrowers should be watching in 2027",
+   "summary": "Borrowers and students using loans for their studies saw major changes in 2026 and they’ll keep feeling the impacts next year, experts say.",
+   "source": "MarketWatch",
+   "at": "2026-12-28T22:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 - 뉴스핌",
+   "summary": "[미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T17:53+09:00",
+   "at": "2026-12-28T22:23+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스",
+   "summary": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T19:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 - 연합뉴스",
+   "summary": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T23:55+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,18 +203,10 @@
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - KB Think",
-   "summary": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 KB Think",
+   "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락[월가 업&다운] - 한국경제",
+   "summary": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락[월가 업&다운] 한국경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T17:37+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
-   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T14:59+09:00",
+   "at": "2026-12-29T00:01+09:00",
    "label": null,
    "tickers": []
   },
@@ -211,6 +219,14 @@
    "tickers": []
   },
   {
+   "title": "트럼프 \"연준은 가장 위험한 적\"…1조달러 이자에 금리 인하 압박 - OBC 뉴스",
+   "summary": "트럼프 \"연준은 가장 위험한 적\"…1조달러 이자에 금리 인하 압박 OBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T23:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 - 베이비타임즈",
    "summary": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 베이비타임즈",
    "source": "Google뉴스(미국 증시)",
@@ -219,34 +235,18 @@
    "tickers": []
   },
   {
-   "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
-   "summary": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 연합뉴스",
+   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
+   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T08:48+09:00",
+   "at": "2026-12-28T14:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[경제쏙] 하반기 국장 ETF 탈출 러시인데‥내년 증시 상단 9천 선 가능? - MBC 뉴스",
-   "summary": "[경제쏙] 하반기 국장 ETF 탈출 러시인데‥내년 증시 상단 9천 선 가능? MBC 뉴스",
+   "title": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은 - 톱스타뉴스",
+   "summary": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은 톱스타뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T15:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다” - 중앙일보",
-   "summary": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다” 중앙일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T17:50+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 - 지디넷코리아",
-   "summary": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 지디넷코리아",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T11:04+09:00",
+   "at": "2026-12-28T22:12+09:00",
    "label": null,
    "tickers": []
   }
