@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T12:38:37+09:00",
+ "fetchedAt": "2026-12-28T19:39:11+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,34 @@
  },
  "items": [
   {
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T19:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T13:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
    "source": "CNBC Top News",
    "at": "2026-12-28T11:29+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+   "source": "CNBC Top News",
+   "at": "2026-12-28T15:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,26 +51,10 @@
    "tickers": []
   },
   {
-   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T07:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "source": "CNBC Top News",
    "at": "2026-12-27T22:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T10:54+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,26 +67,18 @@
    "tickers": []
   },
   {
-   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "source": "CNBC Top News",
-   "at": "2026-12-27T06:04+09:00",
+   "at": "2026-12-25T11:26+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Buffett's children remain in control at Berkshire... for now",
-   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+   "title": "Business is booming in the year-round Christmas town",
+   "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
    "source": "CNBC Top News",
-   "at": "2026-12-26T22:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-   "source": "CNBC Top News",
-   "at": "2026-12-23T08:45+09:00",
+   "at": "2026-12-25T07:35+09:00",
    "label": null,
    "tickers": []
   },
@@ -87,6 +87,30 @@
    "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
    "source": "CNBC Top News",
    "at": "2026-12-24T22:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "source": "MarketWatch",
+   "at": "2026-12-28T19:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+   "summary": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
+   "source": "MarketWatch",
+   "at": "2026-12-28T19:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
+   "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
+   "source": "MarketWatch",
+   "at": "2026-12-28T18:58+09:00",
    "label": null,
    "tickers": []
   },
@@ -147,26 +171,34 @@
    "tickers": []
   },
   {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-28T01:45+09:00",
+   "title": "미국 쿠바 공습에 증시 긴장…\"미국판 호르무즈격…쿠바 대응이 관건\" - 연합인포맥스",
+   "summary": "미국 쿠바 공습에 증시 긴장…\"미국판 호르무즈격…쿠바 대응이 관건\" 연합인포맥스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T17:53+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
-   "source": "MarketWatch",
-   "at": "2026-12-28T01:25+09:00",
+   "title": "AI 투자 회의론에…서학개미, 美 주식 보관액 증가율 4년 만에 최저 - 아시아투데이",
+   "summary": "AI 투자 회의론에…서학개미, 美 주식 보관액 증가율 4년 만에 최저 아시아투데이",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T18:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-   "source": "MarketWatch",
-   "at": "2026-12-28T00:25+09:00",
+   "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - KB Think",
+   "summary": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 KB Think",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T17:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
+   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T14:59+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,6 +211,14 @@
    "tickers": []
   },
   {
+   "title": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 - 베이비타임즈",
+   "summary": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 베이비타임즈",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T13:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
    "summary": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 연합뉴스",
    "source": "Google뉴스(미국 증시)",
@@ -187,66 +227,26 @@
    "tickers": []
   },
   {
+   "title": "[경제쏙] 하반기 국장 ETF 탈출 러시인데‥내년 증시 상단 9천 선 가능? - MBC 뉴스",
+   "summary": "[경제쏙] 하반기 국장 ETF 탈출 러시인데‥내년 증시 상단 9천 선 가능? MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T15:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다” - 중앙일보",
+   "summary": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다” 중앙일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-28T17:50+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 - 지디넷코리아",
    "summary": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건 지디넷코리아",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-28T11:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미 증시 가치주, 성장주 이겼다‥닷컴버블 이후 연간 최대폭 역전 - MBC 뉴스",
-   "summary": "미 증시 가치주, 성장주 이겼다‥닷컴버블 이후 연간 최대폭 역전 MBC 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T09:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\" - 연합인포맥스",
-   "summary": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\" 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T11:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
-   "summary": "미중 무역 휴전 연장에 뉴욕증시 상승세 네이버페이 머니스토리",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T11:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담 - 제민일보",
-   "summary": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담 제민일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T10:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
-   "summary": "12월 28일(월) 오전 브리핑(미국 증시) 데일리바이트",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T09:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "산타랠리 기대감 속 미 증시↑ - KB Think",
-   "summary": "산타랠리 기대감 속 미 증시↑ KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T07:44+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 - 뉴스투데이",
-   "summary": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 뉴스투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-28T09:05+09:00",
    "label": null,
    "tickers": []
   }
