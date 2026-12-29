@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T08:56:50+09:00",
+ "fetchedAt": "2026-12-29T13:51:46+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -14,7 +14,31 @@
    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T07:49+09:00",
+   "at": "2026-12-29T11:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T12:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T13:42+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T12:44+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,22 +67,6 @@
    "tickers": []
   },
   {
-   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-   "source": "CNBC Top News",
-   "at": "2026-12-29T04:49+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T22:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
    "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
    "source": "CNBC Top News",
@@ -75,18 +83,50 @@
    "tickers": []
   },
   {
-   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-   "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
+   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T01:59+09:00",
+   "at": "2026-12-29T04:49+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump says he will let export control bill become law without his signature",
-   "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-   "source": "CNBC Top News",
-   "at": "2026-12-28T23:21+09:00",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch",
+   "at": "2026-12-29T13:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "source": "MarketWatch",
+   "at": "2026-12-29T11:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "source": "MarketWatch",
+   "at": "2026-12-29T10:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "source": "MarketWatch",
+   "at": "2026-12-29T10:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "source": "MarketWatch",
+   "at": "2026-12-29T09:50+09:00",
    "label": null,
    "tickers": []
   },
@@ -123,14 +163,6 @@
    "tickers": []
   },
   {
-   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
-   "source": "MarketWatch",
-   "at": "2026-12-29T04:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
    "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
    "source": "MarketWatch",
@@ -139,34 +171,10 @@
    "tickers": []
   },
   {
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-   "source": "MarketWatch",
-   "at": "2026-12-29T02:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-   "source": "MarketWatch",
-   "at": "2026-12-29T02:06+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The retirement cost families aren’t talking about",
-   "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-   "source": "MarketWatch",
-   "at": "2026-12-29T01:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "source": "MarketWatch",
-   "at": "2026-12-29T00:58+09:00",
+   "title": "트럼프 \"중·러 아닌 연준이 가장 크고 위험한 적\" - MBC 뉴스",
+   "summary": "트럼프 \"중·러 아닌 연준이 가장 크고 위험한 적\" MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-29T09:14+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,10 +187,10 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 기술주 약세·미국 쿠바 공습 여파에 하락 - MBC 뉴스",
-   "summary": "뉴욕증시, 기술주 약세·미국 쿠바 공습 여파에 하락 MBC 뉴스",
+   "title": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\" - 연합뉴스",
+   "summary": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\" 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T06:54+09:00",
+   "at": "2026-12-29T08:30+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,18 +203,18 @@
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
-   "summary": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) 연합뉴스",
+   "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 - 네이버페이 머니스토리",
+   "summary": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T07:14+09:00",
+   "at": "2026-12-29T09:10+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 - 한스경제",
-   "summary": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 한스경제",
+   "title": "亞 증시 상승·달러 강세 주춤…美 쿠바 공습 금융시장 영향 제한적 - 연합인포맥스",
+   "summary": "亞 증시 상승·달러 강세 주춤…美 쿠바 공습 금융시장 영향 제한적 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T00:50+09:00",
+   "at": "2026-12-29T10:47+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,6 +227,14 @@
    "tickers": []
   },
   {
+   "title": "[미국 쿠바 공습] 뉴욕증시 3대 지수 일제히 하락…쿠바 공습에도 국제유가 내려 - KBC광주방송",
+   "summary": "[미국 쿠바 공습] 뉴욕증시 3대 지수 일제히 하락…쿠바 공습에도 국제유가 내려 KBC광주방송",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-29T07:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[1229개장체크] 美 증시, 미국의 쿠바 군사시설 전격 공습에 따른 지정학적 불확실성 재부각 - 인포스탁데일리",
    "summary": "[1229개장체크] 美 증시, 미국의 쿠바 군사시설 전격 공습에 따른 지정학적 불확실성 재부각 인포스탁데일리",
    "source": "Google뉴스(미국 증시)",
@@ -227,26 +243,10 @@
    "tickers": []
   },
   {
-   "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 - 서울신문",
-   "summary": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 서울신문",
+   "title": "12월 29일(화) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
+   "summary": "12월 29일(화) 오전 브리핑(미국 증시) 데일리바이트(DAILY BYTE)",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T06:19+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\" - 연합인포맥스",
-   "summary": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\" 연합인포맥스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T08:34+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[US STOCK BRIEF]반도체·빅테크 약세…나스닥 하락 - 초이스스탁US",
-   "summary": "[US STOCK BRIEF]반도체·빅테크 약세…나스닥 하락 초이스스탁US",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-29T07:55+09:00",
+   "at": "2026-12-29T09:29+09:00",
    "label": null,
    "tickers": []
   }
