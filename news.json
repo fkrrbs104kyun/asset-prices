@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T08:53:16+09:00",
+ "fetchedAt": "2026-12-30T12:36:58+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,26 @@
  },
  "items": [
   {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T06:31+09:00",
+   "at": "2026-12-30T12:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T12:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T10:46+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,34 +43,18 @@
    "tickers": []
   },
   {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T08:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
    "source": "CNBC Top News",
    "at": "2026-12-30T06:53+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-   "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-   "source": "CNBC Top News",
-   "at": "2026-12-29T23:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Amazon shares are doing something unusual",
-   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T01:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-   "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
-   "source": "CNBC Top News",
-   "at": "2026-12-29T23:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -75,18 +75,42 @@
    "tickers": []
   },
   {
-   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T03:28+09:00",
+   "at": "2026-12-29T23:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "title": "Amazon shares are doing something unusual",
+   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T22:00+09:00",
+   "at": "2026-12-30T01:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+   "source": "MarketWatch",
+   "at": "2026-12-30T10:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "source": "MarketWatch",
+   "at": "2026-12-30T10:33+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "source": "MarketWatch",
+   "at": "2026-12-30T09:00+09:00",
    "label": null,
    "tickers": []
   },
@@ -99,26 +123,10 @@
    "tickers": []
   },
   {
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-   "source": "MarketWatch",
-   "at": "2026-12-30T08:40+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
    "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
    "source": "MarketWatch",
    "at": "2026-12-30T08:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "source": "MarketWatch",
-   "at": "2026-12-30T06:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -163,18 +171,42 @@
    "tickers": []
   },
   {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "source": "MarketWatch",
-   "at": "2026-12-30T02:04+09:00",
+   "title": "반등 기대감 흔들…미국 증시 덮친 '데드크로스' [지금이뉴스] - YTN",
+   "summary": "반등 기대감 흔들…미국 증시 덮친 '데드크로스' [지금이뉴스] YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T09:20+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓ - 연합뉴스",
-   "summary": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓ 연합뉴스",
+   "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
+   "summary": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T06:18+09:00",
+   "at": "2026-12-30T06:38+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 - 연합뉴스TV",
+   "summary": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T07:55+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 - 네이버페이 머니스토리",
+   "summary": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 네이버페이 머니스토리",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T09:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 - 연합뉴스",
+   "summary": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T08:17+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,58 +227,26 @@
    "tickers": []
   },
   {
-   "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 - 매일경제 마켓",
-   "summary": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 매일경제 마켓",
+   "title": "美 증시 약세에…코스피, 1% 하락 출발 - 전자신문",
+   "summary": "美 증시 약세에…코스피, 1% 하락 출발 전자신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T08:17+09:00",
+   "at": "2026-12-30T09:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시, 나스닥 0.62% 하락…마이크론·SK하이닉스 ADR 약세 - 톱스타뉴스",
-   "summary": "미국증시, 나스닥 0.62% 하락…마이크론·SK하이닉스 ADR 약세 톱스타뉴스",
+   "title": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\" - KB Think",
+   "summary": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\" KB Think",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:18+09:00",
+   "at": "2026-12-30T09:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 - 연합뉴스 한민족센터",
-   "summary": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 연합뉴스 한민족센터",
+   "title": "[데일리 머니마켓] 미국 증시 일제히 하락 - 빅터뉴스",
+   "summary": "[데일리 머니마켓] 미국 증시 일제히 하락 빅터뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:55+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 이틀째 하락…미 국채 5%대에 기술주 약세 - 경북매일",
-   "summary": "뉴욕증시 이틀째 하락…미 국채 5%대에 기술주 약세 경북매일",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T06:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국증시 다우지수 '약보합'...CSCO '활짝', 빅테크주 '하락' - 초이스경제",
-   "summary": "미국증시 다우지수 '약보합'...CSCO '활짝', 빅테크주 '하락' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "구글 해킹에 메모리 둔화 우려까지...나스닥 0.61%↓ [뉴욕증시] - 매일일보",
-   "summary": "구글 해킹에 메모리 둔화 우려까지...나스닥 0.61%↓ [뉴욕증시] 매일일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T08:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 S&P500·다우 '데드크로스'…산타랠리 기대감 약화 - 산경투데이",
-   "summary": "뉴욕증시 S&P500·다우 '데드크로스'…산타랠리 기대감 약화 산경투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:59+09:00",
+   "at": "2026-12-30T07:26+09:00",
    "label": null,
    "tickers": []
   }
