@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T00:32:35+09:00",
+ "fetchedAt": "2026-12-31T08:53:18+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,42 @@
  },
  "items": [
   {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T22:48+09:00",
+   "at": "2026-12-31T08:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T02:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T03:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T04:47+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T01:35+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,18 +59,26 @@
    "tickers": []
   },
   {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T23:42+09:00",
+   "at": "2026-12-31T07:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Where investors see opportunity in commercial real estate in 2027",
-   "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T00:15+09:00",
+   "at": "2026-12-31T01:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T22:48+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,202 +91,162 @@
    "tickers": []
   },
   {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T22:33+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T19:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T03:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T19:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T06:31+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Learn how to moneymaxx in the new year",
-   "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
    "source": "MarketWatch",
-   "at": "2026-12-31T00:30+09:00",
+   "at": "2026-12-31T07:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
    "source": "MarketWatch",
-   "at": "2026-12-30T23:30+09:00",
+   "at": "2026-12-31T05:21+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-   "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+   "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "summary": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
    "source": "MarketWatch",
-   "at": "2026-12-30T23:00+09:00",
+   "at": "2026-12-31T05:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
    "source": "MarketWatch",
-   "at": "2026-12-30T22:15+09:00",
+   "at": "2026-12-31T05:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
    "source": "MarketWatch",
-   "at": "2026-12-30T21:30+09:00",
+   "at": "2026-12-31T05:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
    "source": "MarketWatch",
-   "at": "2026-12-30T21:15+09:00",
+   "at": "2026-12-31T05:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-   "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to ",
    "source": "MarketWatch",
-   "at": "2026-12-30T21:01+09:00",
+   "at": "2026-12-31T04:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-   "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
    "source": "MarketWatch",
-   "at": "2026-12-30T21:00+09:00",
+   "at": "2026-12-31T04:41+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "source": "MarketWatch",
-   "at": "2026-12-30T20:47+09:00",
+   "at": "2026-12-31T04:30+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
    "source": "MarketWatch",
-   "at": "2026-12-30T20:27+09:00",
+   "at": "2026-12-31T04:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 - 연합뉴스",
-   "summary": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 연합뉴스",
+   "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
+   "summary": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" 연합뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T17:48+09:00",
+   "at": "2026-12-31T07:02+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "반등 기대감 흔들…미국 증시 덮친 '데드크로스' [지금이뉴스] - YTN",
-   "summary": "반등 기대감 흔들…미국 증시 덮친 '데드크로스' [지금이뉴스] YTN",
+   "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 - 자본시장뉴스",
+   "summary": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T09:20+09:00",
+   "at": "2026-12-31T08:40+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조 - 연합인포맥스",
-   "summary": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조 연합인포맥스",
+   "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
+   "summary": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 전남일보|진일보",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T19:17+09:00",
+   "at": "2026-12-31T07:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시 프리뷰, 반도체주 반등에 나스닥 선물 0.5%↑…연준 의사록에 쏠린 눈 - 뉴스핌",
-   "summary": "뉴욕증시 프리뷰, 반도체주 반등에 나스닥 선물 0.5%↑…연준 의사록에 쏠린 눈 뉴스핌",
+   "title": "미국증시 마감 1시간 前...4대지수 & 반도체주 '뚝', 보안주 '활짝' - 초이스경제",
+   "summary": "미국증시 마감 1시간 前...4대지수 & 반도체주 '뚝', 보안주 '활짝' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T22:47+09:00",
+   "at": "2026-12-31T05:42+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국증시, 나스닥 선물 반등…FOMC 의사록·국채금리 5%가 변수 - 톱스타뉴스",
-   "summary": "미국증시, 나스닥 선물 반등…FOMC 의사록·국채금리 5%가 변수 톱스타뉴스",
+   "title": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ - 서울신문",
+   "summary": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ 서울신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T22:09+09:00",
+   "at": "2026-12-31T06:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운] - 한국경제",
-   "summary": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운] 한국경제",
+   "title": "[초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전 - 글로벌이코노믹",
+   "summary": "[초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전 글로벌이코노믹",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T00:02+09:00",
+   "at": "2026-12-31T03:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 - 연합뉴스TV",
-   "summary": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 연합뉴스TV",
+   "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감 - Chosunbiz",
+   "summary": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감 Chosunbiz",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:55+09:00",
+   "at": "2026-12-31T06:59+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[2027 전망] AI 투자에 미국 내년 2.4% 성장 전망…연준 관리 17명, 2~3차례 금리 인상 예상 - 아시아투데이",
-   "summary": "[2027 전망] AI 투자에 미국 내년 2.4% 성장 전망…연준 관리 17명, 2~3차례 금리 인상 예상 아시아투데이",
+   "title": "[브라질증시] 연준 추가 금리 인상 우려에 약보합…연간 4.33%↑ - 뉴스핌",
+   "summary": "[브라질증시] 연준 추가 금리 인상 우려에 약보합…연간 4.33%↑ 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T15:15+09:00",
+   "at": "2026-12-31T07:18+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 - 네이버페이 머니스토리",
-   "summary": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 네이버페이 머니스토리",
+   "title": "뉴욕증시, 긴축·AI 수익성 우려에 사흘째 하락…다우 5만선 붕괴 - 산경투데이",
+   "summary": "뉴욕증시, 긴축·AI 수익성 우려에 사흘째 하락…다우 5만선 붕괴 산경투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T09:24+09:00",
+   "at": "2026-12-31T08:05+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[ETF 줌인] 3년 수익률 73%…나스닥100 지수 추종 상품중 성과 1위 - 서울경제",
-   "summary": "[ETF 줌인] 3년 수익률 73%…나스닥100 지수 추종 상품중 성과 1위 서울경제",
+   "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
+   "summary": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] 매일경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T17:53+09:00",
+   "at": "2026-12-31T04:30+09:00",
    "label": null,
    "tickers": []
   }
