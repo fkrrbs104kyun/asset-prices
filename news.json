@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T12:36:58+09:00",
+ "fetchedAt": "2026-12-30T19:30:59+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,42 +11,26 @@
  },
  "items": [
   {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T12:07+09:00",
+   "at": "2026-12-30T18:57+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T12:26+09:00",
+   "at": "2026-12-30T15:44+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T10:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T06:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T08:59+09:00",
+   "at": "2026-12-30T19:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -59,34 +43,66 @@
    "tickers": []
   },
   {
-   "title": "The housing market is still struggling, but prices keep rising. Here's why",
-   "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T04:56+09:00",
+   "at": "2026-12-30T06:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Here's when it may make sense to reduce your 401(k) contributions",
-   "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T00:15+09:00",
+   "at": "2026-12-30T07:24+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-   "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
    "source": "CNBC Top News",
-   "at": "2026-12-29T23:03+09:00",
+   "at": "2026-12-30T16:50+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Amazon shares are doing something unusual",
-   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T01:55+09:00",
+   "at": "2026-12-30T19:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T03:28+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+   "source": "CNBC Top News",
+   "at": "2026-12-29T23:12+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "source": "MarketWatch",
+   "at": "2026-12-30T19:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly cons",
+   "source": "MarketWatch",
+   "at": "2026-12-30T19:03+09:00",
    "label": null,
    "tickers": []
   },
@@ -155,18 +171,10 @@
    "tickers": []
   },
   {
-   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-   "source": "MarketWatch",
-   "at": "2026-12-30T02:52+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-   "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-   "source": "MarketWatch",
-   "at": "2026-12-30T02:26+09:00",
+   "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 - 연합뉴스",
+   "summary": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T17:48+09:00",
    "label": null,
    "tickers": []
   },
@@ -179,10 +187,10 @@
    "tickers": []
   },
   {
-   "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
-   "summary": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 연합인포맥스",
+   "title": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조 - 연합인포맥스",
+   "summary": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조 연합인포맥스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T06:38+09:00",
+   "at": "2026-12-30T19:17+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,6 +203,14 @@
    "tickers": []
   },
   {
+   "title": "미국 주가지수 선물 소폭 상승…연준 의사록 공개 앞두고 관망 - Investing.com 한국어",
+   "summary": "미국 주가지수 선물 소폭 상승…연준 의사록 공개 앞두고 관망 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-30T09:05+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 - 네이버페이 머니스토리",
    "summary": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
@@ -203,10 +219,10 @@
    "tickers": []
   },
   {
-   "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 - 연합뉴스",
-   "summary": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 연합뉴스",
+   "title": "[ETF 줌인] 3년 수익률 73%…나스닥100 지수 추종 상품중 성과 1위 - 서울경제",
+   "summary": "[ETF 줌인] 3년 수익률 73%…나스닥100 지수 추종 상품중 성과 1위 서울경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T08:17+09:00",
+   "at": "2026-12-30T17:53+09:00",
    "label": null,
    "tickers": []
   },
@@ -219,34 +235,18 @@
    "tickers": []
   },
   {
-   "title": "[서울데이터랩] 미국 증시, 기술주·반도체 약세에 일제 하락 마감 - 서울신문",
-   "summary": "[서울데이터랩] 미국 증시, 기술주·반도체 약세에 일제 하락 마감 서울신문",
+   "title": "[2027 전망] AI 투자에 미국 내년 2.4% 성장 전망…연준 관리 17명, 2~3차례 금리 인상 예상 - 아시아투데이",
+   "summary": "[2027 전망] AI 투자에 미국 내년 2.4% 성장 전망…연준 관리 17명, 2~3차례 금리 인상 예상 아시아투데이",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T06:13+09:00",
+   "at": "2026-12-30T15:15+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "美 증시 약세에…코스피, 1% 하락 출발 - 전자신문",
-   "summary": "美 증시 약세에…코스피, 1% 하락 출발 전자신문",
+   "title": "[미국 특징주] 오픈AI, 2027년 뉴욕증시 IPO 대어 물결 주도한다 - 뉴스핌",
+   "summary": "[미국 특징주] 오픈AI, 2027년 뉴욕증시 IPO 대어 물결 주도한다 뉴스핌",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T09:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\" - KB Think",
-   "summary": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\" KB Think",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T09:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[데일리 머니마켓] 미국 증시 일제히 하락 - 빅터뉴스",
-   "summary": "[데일리 머니마켓] 미국 증시 일제히 하락 빅터뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-30T07:26+09:00",
+   "at": "2026-12-30T14:12+09:00",
    "label": null,
    "tickers": []
   }
