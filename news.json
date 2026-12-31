@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T12:34:59+09:00",
+ "fetchedAt": "2026-12-31T19:35:41+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,34 +11,34 @@
  },
  "items": [
   {
-   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T12:26+09:00",
+   "at": "2026-12-31T19:34+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "China's factory activity contracts for a third straight month",
-   "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T11:42+09:00",
+   "at": "2026-12-31T15:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T02:39+09:00",
+   "at": "2026-12-31T14:39+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T08:13+09:00",
+   "at": "2026-12-31T04:43+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,18 +51,18 @@
    "tickers": []
   },
   {
-   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-   "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T09:24+09:00",
+   "at": "2026-12-30T22:25+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T04:47+09:00",
+   "at": "2026-12-31T12:26+09:00",
    "label": null,
    "tickers": []
   },
@@ -75,18 +75,42 @@
    "tickers": []
   },
   {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T22:48+09:00",
+   "at": "2026-12-31T04:47+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T22:25+09:00",
+   "at": "2026-12-31T02:39+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "7 celebrities who celebrated their success by buying homes for their parents",
+   "summary": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they",
+   "source": "MarketWatch",
+   "at": "2026-12-31T19:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+   "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T18:59+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T14:01+09:00",
    "label": null,
    "tickers": []
   },
@@ -147,30 +171,6 @@
    "tickers": []
   },
   {
-   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-   "source": "MarketWatch",
-   "at": "2026-12-31T05:11+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "source": "MarketWatch",
-   "at": "2026-12-31T05:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to ",
-   "source": "MarketWatch",
-   "at": "2026-12-31T04:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
    "summary": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? 네이버 프리미엄콘텐츠",
    "source": "Google뉴스(미국 증시)",
@@ -183,6 +183,14 @@
    "summary": "미국 연준, 내년에도 공격적으로 금리 인상 가능성 '한은 대응 주목' 베이비타임즈",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-31T10:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와 - YTN",
+   "summary": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와 YTN",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T12:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -203,6 +211,14 @@
    "tickers": []
   },
   {
+   "title": "매파적 연준·이란 긴장·구리 관세…시장 움직이는 5가지 변수 - Investing.com 한국어",
+   "summary": "매파적 연준·이란 긴장·구리 관세…시장 움직이는 5가지 변수 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T18:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 - 자본시장뉴스",
    "summary": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
@@ -211,42 +227,26 @@
    "tickers": []
   },
   {
+   "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
+   "summary": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" 연합뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T07:02+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략 - 한국경제",
+   "summary": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T14:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
    "summary": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 전남일보|진일보",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-31T07:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\" - 매일경제 마켓",
-   "summary": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\" 매일경제 마켓",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T11:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[데일리 머니마켓] 미국 증시 3거래일 약세 - 빅터뉴스",
-   "summary": "[데일리 머니마켓] 미국 증시 3거래일 약세 빅터뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T08:08+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시 사흘 연속 하락…다우존스 5만선 밑으로 - 여성신문",
-   "summary": "뉴욕증시 사흘 연속 하락…다우존스 5만선 밑으로 여성신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T07:12+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "미국증시 기술주는?..AI반도체주 '뚝' vs 사이버보안주 '급등' - 초이스경제",
-   "summary": "미국증시 기술주는?..AI반도체주 '뚝' vs 사이버보안주 '급등' 초이스경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T06:37+09:00",
    "label": null,
    "tickers": []
   }
