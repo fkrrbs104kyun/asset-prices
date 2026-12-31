@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T19:35:41+09:00",
+ "fetchedAt": "2027-01-01T00:31:55+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,18 @@
  },
  "items": [
   {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T19:34+09:00",
+   "at": "2026-12-31T22:11+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T15:00+09:00",
+   "at": "2027-01-01T00:12+09:00",
    "label": null,
    "tickers": []
   },
@@ -30,15 +30,23 @@
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T14:39+09:00",
+   "at": "2026-12-31T23:38+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T04:43+09:00",
+   "at": "2027-01-01T00:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Nike: Just buy it — for less, says Mike Khouw",
+   "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T22:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,58 +59,74 @@
    "tickers": []
   },
   {
-   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T22:25+09:00",
+   "at": "2026-12-31T08:13+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T12:26+09:00",
+   "at": "2027-01-01T00:23+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-   "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T01:35+09:00",
+   "at": "2026-12-31T15:00+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T04:47+09:00",
+   "at": "2026-12-31T04:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-   "source": "CNBC Top News",
-   "at": "2026-12-31T02:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "7 celebrities who celebrated their success by buying homes for their parents",
-   "summary": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they",
+   "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+   "summary": "Critics are raising concerns about denials of care and lack of information about appeals.",
    "source": "MarketWatch",
-   "at": "2026-12-31T19:02+09:00",
+   "at": "2027-01-01T00:03+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-   "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
    "source": "MarketWatch",
-   "at": "2026-12-31T18:59+09:00",
+   "at": "2026-12-31T23:46+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T23:43+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T23:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T23:28+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,63 +134,39 @@
    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
    "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
    "source": "MarketWatch",
-   "at": "2026-12-31T14:01+09:00",
+   "at": "2026-12-31T23:27+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+   "title": "Learn how to moneymaxx in the new year",
+   "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
    "source": "MarketWatch",
-   "at": "2026-12-31T11:15+09:00",
+   "at": "2026-12-31T23:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
    "source": "MarketWatch",
-   "at": "2026-12-31T11:00+09:00",
+   "at": "2026-12-31T23:14+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
-   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
+   "summary": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
    "source": "MarketWatch",
-   "at": "2026-12-31T10:45+09:00",
+   "at": "2026-12-31T23:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "summary": "Go West? Maybe. Go to a military town? Think about it.",
    "source": "MarketWatch",
-   "at": "2026-12-31T09:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-   "source": "MarketWatch",
-   "at": "2026-12-31T07:42+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
-   "source": "MarketWatch",
-   "at": "2026-12-31T05:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-   "summary": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
-   "source": "MarketWatch",
-   "at": "2026-12-31T05:15+09:00",
+   "at": "2026-12-31T23:10+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,34 +195,34 @@
    "tickers": []
   },
   {
+   "title": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 - Investing.com 한국어",
+   "summary": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞 Investing.com 한국어",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T23:07+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운] - 한국경제",
+   "summary": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운] 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T00:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시 프리마켓 동반 약세…국제유가 급등에 연말 투자심리 냉각 - 제민일보",
+   "summary": "뉴욕증시 프리마켓 동반 약세…국제유가 급등에 연말 투자심리 냉각 제민일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T20:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회 - 아시아경제",
    "summary": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회 아시아경제",
    "source": "Google뉴스(미국 증시)",
    "at": "2026-12-31T10:56+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 - MBC 뉴스",
-   "summary": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 MBC 뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T07:43+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "매파적 연준·이란 긴장·구리 관세…시장 움직이는 5가지 변수 - Investing.com 한국어",
-   "summary": "매파적 연준·이란 긴장·구리 관세…시장 움직이는 5가지 변수 Investing.com 한국어",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T18:01+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 - 자본시장뉴스",
-   "summary": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 자본시장뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T08:40+09:00",
    "label": null,
    "tickers": []
   },
@@ -235,18 +235,18 @@
    "tickers": []
   },
   {
-   "title": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략 - 한국경제",
-   "summary": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략 한국경제",
+   "title": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 - MBC 뉴스",
+   "summary": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 MBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T14:03+09:00",
+   "at": "2026-12-31T07:43+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
-   "summary": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 전남일보|진일보",
+   "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 - 자본시장뉴스",
+   "summary": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T07:08+09:00",
+   "at": "2026-12-31T08:40+09:00",
    "label": null,
    "tickers": []
   }
