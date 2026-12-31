@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T08:53:18+09:00",
+ "fetchedAt": "2026-12-31T12:34:59+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,18 @@
  },
  "items": [
   {
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
    "source": "CNBC Top News",
-   "at": "2026-12-31T08:13+09:00",
+   "at": "2026-12-31T12:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T11:42+09:00",
    "label": null,
    "tickers": []
   },
@@ -27,10 +35,26 @@
    "tickers": []
   },
   {
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T08:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
    "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
    "source": "CNBC Top News",
    "at": "2026-12-31T03:24+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T09:24+09:00",
    "label": null,
    "tickers": []
   },
@@ -51,30 +75,6 @@
    "tickers": []
   },
   {
-   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-   "source": "CNBC Top News",
-   "at": "2026-12-30T22:25+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-   "source": "CNBC Top News",
-   "at": "2026-12-31T07:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "source": "CNBC Top News",
-   "at": "2026-12-31T01:39+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
    "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
    "source": "CNBC Top News",
@@ -83,10 +83,42 @@
    "tickers": []
   },
   {
-   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
    "source": "CNBC Top News",
-   "at": "2026-12-30T15:44+09:00",
+   "at": "2026-12-30T22:25+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+   "source": "MarketWatch",
+   "at": "2026-12-31T11:15+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "source": "MarketWatch",
+   "at": "2026-12-31T11:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "source": "MarketWatch",
+   "at": "2026-12-31T10:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T09:22+09:00",
    "label": null,
    "tickers": []
   },
@@ -131,14 +163,6 @@
    "tickers": []
   },
   {
-   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
-   "source": "MarketWatch",
-   "at": "2026-12-31T05:00+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
    "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to ",
    "source": "MarketWatch",
@@ -147,34 +171,34 @@
    "tickers": []
   },
   {
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-   "source": "MarketWatch",
-   "at": "2026-12-31T04:41+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "source": "MarketWatch",
-   "at": "2026-12-31T04:30+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-   "source": "MarketWatch",
-   "at": "2026-12-31T04:28+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
-   "summary": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" 연합뉴스",
+   "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
+   "summary": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? 네이버 프리미엄콘텐츠",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T07:02+09:00",
+   "at": "2026-12-31T10:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 연준, 내년에도 공격적으로 금리 인상 가능성 '한은 대응 주목' - 베이비타임즈",
+   "summary": "미국 연준, 내년에도 공격적으로 금리 인상 가능성 '한은 대응 주목' 베이비타임즈",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T10:27+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회 - 아시아경제",
+   "summary": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회 아시아경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T10:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 - MBC 뉴스",
+   "summary": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 MBC 뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2026-12-31T07:43+09:00",
    "label": null,
    "tickers": []
   },
@@ -195,58 +219,34 @@
    "tickers": []
   },
   {
-   "title": "미국증시 마감 1시간 前...4대지수 & 반도체주 '뚝', 보안주 '활짝' - 초이스경제",
-   "summary": "미국증시 마감 1시간 前...4대지수 & 반도체주 '뚝', 보안주 '활짝' 초이스경제",
+   "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\" - 매일경제 마켓",
+   "summary": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\" 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T05:42+09:00",
+   "at": "2026-12-31T11:28+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ - 서울신문",
-   "summary": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ 서울신문",
+   "title": "[데일리 머니마켓] 미국 증시 3거래일 약세 - 빅터뉴스",
+   "summary": "[데일리 머니마켓] 미국 증시 3거래일 약세 빅터뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T06:16+09:00",
+   "at": "2026-12-31T08:08+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "[초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전 - 글로벌이코노믹",
-   "summary": "[초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전 글로벌이코노믹",
+   "title": "뉴욕증시 사흘 연속 하락…다우존스 5만선 밑으로 - 여성신문",
+   "summary": "뉴욕증시 사흘 연속 하락…다우존스 5만선 밑으로 여성신문",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T03:00+09:00",
+   "at": "2026-12-31T07:12+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감 - Chosunbiz",
-   "summary": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감 Chosunbiz",
+   "title": "미국증시 기술주는?..AI반도체주 '뚝' vs 사이버보안주 '급등' - 초이스경제",
+   "summary": "미국증시 기술주는?..AI반도체주 '뚝' vs 사이버보안주 '급등' 초이스경제",
    "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T06:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[브라질증시] 연준 추가 금리 인상 우려에 약보합…연간 4.33%↑ - 뉴스핌",
-   "summary": "[브라질증시] 연준 추가 금리 인상 우려에 약보합…연간 4.33%↑ 뉴스핌",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T07:18+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 긴축·AI 수익성 우려에 사흘째 하락…다우 5만선 붕괴 - 산경투데이",
-   "summary": "뉴욕증시, 긴축·AI 수익성 우려에 사흘째 하락…다우 5만선 붕괴 산경투데이",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T08:05+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] - 매일경제",
-   "summary": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측] 매일경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2026-12-31T04:30+09:00",
+   "at": "2026-12-31T06:37+09:00",
    "label": null,
    "tickers": []
   }
