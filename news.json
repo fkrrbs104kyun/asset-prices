@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T02:46:50+09:00",
+ "fetchedAt": "2027-01-02T06:29:19+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,18 +11,26 @@
  },
  "items": [
   {
-   "title": "Trump hikes Canada auto tariffs to 35%",
-   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T08:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "source": "CNBC Top News",
    "at": "2027-01-02T02:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "source": "CNBC Top News",
+   "at": "2027-01-02T06:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "source": "CNBC Top News",
+   "at": "2027-01-01T08:22+09:00",
    "label": null,
    "tickers": []
   },
@@ -47,14 +55,6 @@
    "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
    "source": "CNBC Top News",
    "at": "2027-01-01T02:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T06:18+09:00",
    "label": null,
    "tickers": []
   },
@@ -87,6 +87,38 @@
    "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
    "source": "CNBC Top News",
    "at": "2027-01-01T02:45+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "summary": "“After we married, we both started saving for retirement.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T05:30+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "source": "MarketWatch",
+   "at": "2027-01-02T03:04+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T03:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "source": "MarketWatch",
+   "at": "2027-01-02T02:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -139,34 +171,10 @@
    "tickers": []
   },
   {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "source": "MarketWatch",
-   "at": "2027-01-02T00:35+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-   "summary": "“He has given them until March 2027 to move out.”",
-   "source": "MarketWatch",
-   "at": "2027-01-02T00:32+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-   "source": "MarketWatch",
-   "at": "2027-01-01T23:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-   "source": "MarketWatch",
-   "at": "2027-01-01T23:48+09:00",
+   "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 - 미디어원",
+   "summary": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 미디어원",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T05:53+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,6 +195,14 @@
    "tickers": []
   },
   {
+   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 - 매일경제 마켓",
+   "summary": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 매일경제 마켓",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T17:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시 - 자본시장뉴스",
    "summary": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시 자본시장뉴스",
    "source": "Google뉴스(미국 증시)",
@@ -203,10 +219,10 @@
    "tickers": []
   },
   {
-   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 - 매일경제 마켓",
-   "summary": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 매일경제 마켓",
+   "title": "뉴욕｜강달러가 지킨 미국 예외주의…올해도 미 증시 우위 - OBC 뉴스",
+   "summary": "뉴욕｜강달러가 지킨 미국 예외주의…올해도 미 증시 우위 OBC 뉴스",
    "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T17:10+09:00",
+   "at": "2027-01-01T10:41+09:00",
    "label": null,
    "tickers": []
   },
@@ -227,26 +243,10 @@
    "tickers": []
   },
   {
-   "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
-   "summary": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 강릉뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T21:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 - 한국경제",
    "summary": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 한국경제",
    "source": "Google뉴스(미국 증시)",
    "at": "2027-01-01T15:51+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감 - YTN",
-   "summary": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감 YTN",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T09:07+09:00",
    "label": null,
    "tickers": []
   }
