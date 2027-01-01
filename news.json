@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T12:38:30+09:00",
+ "fetchedAt": "2027-01-02T02:46:50+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -15,6 +15,30 @@
    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "source": "CNBC Top News",
    "at": "2027-01-01T08:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "source": "CNBC Top News",
+   "at": "2027-01-02T02:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "source": "CNBC Top News",
+   "at": "2027-01-01T14:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "source": "CNBC Top News",
+   "at": "2027-01-01T17:05+09:00",
    "label": null,
    "tickers": []
   },
@@ -35,6 +59,22 @@
    "tickers": []
   },
   {
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+   "source": "CNBC Top News",
+   "at": "2026-12-31T15:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "source": "CNBC Top News",
+   "at": "2026-12-30T13:51+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Energy investing outlook for 2027: Four themes to watch",
    "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
    "source": "CNBC Top News",
@@ -51,50 +91,18 @@
    "tickers": []
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T05:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T04:21+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-   "source": "CNBC Top News",
-   "at": "2026-12-31T08:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T00:23+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T01:20+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "summary": "“This is a luxury problem, I know.”",
    "source": "MarketWatch",
-   "at": "2027-01-01T08:45+09:00",
+   "at": "2027-01-02T02:22+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "source": "MarketWatch",
+   "at": "2027-01-02T02:15+09:00",
    "label": null,
    "tickers": []
   },
@@ -102,7 +110,31 @@
    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "source": "MarketWatch",
-   "at": "2027-01-01T08:31+09:00",
+   "at": "2027-01-02T02:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T01:01+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T01:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T00:45+09:00",
    "label": null,
    "tickers": []
   },
@@ -110,7 +142,15 @@
    "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
    "source": "MarketWatch",
-   "at": "2027-01-01T08:15+09:00",
+   "at": "2027-01-02T00:35+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "source": "MarketWatch",
+   "at": "2027-01-02T00:32+09:00",
    "label": null,
    "tickers": []
   },
@@ -118,23 +158,7 @@
    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
    "source": "MarketWatch",
-   "at": "2027-01-01T08:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-   "source": "MarketWatch",
-   "at": "2027-01-01T05:59+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-   "source": "MarketWatch",
-   "at": "2027-01-01T05:35+09:00",
+   "at": "2027-01-01T23:51+09:00",
    "label": null,
    "tickers": []
   },
@@ -142,31 +166,23 @@
    "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
    "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
    "source": "MarketWatch",
-   "at": "2027-01-01T04:21+09:00",
+   "at": "2027-01-01T23:48+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-   "source": "MarketWatch",
-   "at": "2027-01-01T03:43+09:00",
+   "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 - 중앙일보",
+   "summary": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 중앙일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T17:16+09:00",
    "label": null,
    "tickers": []
   },
   {
-   "title": "How the stock market has been transformed heading into 2027",
-   "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-   "source": "MarketWatch",
-   "at": "2027-01-01T03:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are c",
-   "source": "MarketWatch",
-   "at": "2027-01-01T03:01+09:00",
+   "title": "뉴욕증시, 나흘 연속 하락…’산타’ 없이 마무리 - 연합뉴스TV",
+   "summary": "뉴욕증시, 나흘 연속 하락…’산타’ 없이 마무리 연합뉴스TV",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T10:46+09:00",
    "label": null,
    "tickers": []
   },
@@ -187,10 +203,42 @@
    "tickers": []
   },
   {
-   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아” - KBS 뉴스",
-   "summary": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아” KBS 뉴스",
+   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 - 매일경제 마켓",
+   "summary": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 매일경제 마켓",
    "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T11:14+09:00",
+   "at": "2027-01-01T17:10+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
+   "summary": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 전남일보|진일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T10:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국장 개장 브리핑(12/30): 연준 의사록 공개를 앞두고 미국 3대 지수가 혼조세로 출발한 뒤 보합권에서 움직였습니다 - 네이버 프리미엄콘텐츠",
+   "summary": "미국장 개장 브리핑(12/30): 연준 의사록 공개를 앞두고 미국 3대 지수가 혼조세로 출발한 뒤 보합권에서 움직였습니다 네이버 프리미엄콘텐츠",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T11:26+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스",
+   "summary": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 강릉뉴스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T21:58+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 - 한국경제",
+   "summary": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-01T15:51+09:00",
    "label": null,
    "tickers": []
   },
@@ -199,54 +247,6 @@
    "summary": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감 YTN",
    "source": "Google뉴스(미국 증시)",
    "at": "2027-01-01T09:07+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대 - 경북매일",
-   "summary": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대 경북매일",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T07:09+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 나흘 연속 하락…'산타' 없이 마무리 - 연합뉴스 한민족센터",
-   "summary": "뉴욕증시, 나흘 연속 하락…'산타' 없이 마무리 연합뉴스 한민족센터",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T10:46+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루 - 시사저널e",
-   "summary": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루 시사저널e",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T06:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "“막판에 트럼프가 망쳤네”…美 증시, 85년 만에 이런 일이 [머니+] - 에너지경제신문",
-   "summary": "“막판에 트럼프가 망쳤네”…美 증시, 85년 만에 이런 일이 [머니+] 에너지경제신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T12:10+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감 - 전자신문",
-   "summary": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감 전자신문",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T10:29+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측 - 매일경제",
-   "summary": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측 매일경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T07:44+09:00",
    "label": null,
    "tickers": []
   }
