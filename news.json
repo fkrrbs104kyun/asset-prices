@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T12:32:53+09:00",
+ "fetchedAt": "2027-01-02T18:38:30+09:00",
  "primary": "세이브티커",
  "used": [
   "CNBC Top News",
@@ -11,10 +11,18 @@
  },
  "items": [
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "source": "CNBC Top News",
-   "at": "2027-01-02T10:47+09:00",
+   "at": "2027-01-02T18:37+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "source": "CNBC Top News",
+   "at": "2027-01-02T17:56+09:00",
    "label": null,
    "tickers": []
   },
@@ -43,14 +51,6 @@
    "tickers": []
   },
   {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T02:03+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
    "source": "CNBC Top News",
@@ -67,6 +67,14 @@
    "tickers": []
   },
   {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "source": "CNBC Top News",
+   "at": "2027-01-01T02:03+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
    "title": "Energy investing outlook for 2027: Four themes to watch",
    "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
    "source": "CNBC Top News",
@@ -79,14 +87,6 @@
    "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
    "source": "CNBC Top News",
    "at": "2027-01-01T02:45+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "source": "CNBC Top News",
-   "at": "2027-01-01T05:07+09:00",
    "label": null,
    "tickers": []
   },
@@ -171,10 +171,18 @@
    "tickers": []
   },
   {
-   "title": "트럼프가 서명 거부한 반도체 수출 규제 법안, 그래도 법이 된다고? - 네이버페이 머니스토리",
-   "summary": "트럼프가 서명 거부한 반도체 수출 규제 법안, 그래도 법이 된다고? 네이버페이 머니스토리",
+   "title": "긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란 - 네이버페이 머니스토리",
+   "summary": "긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란 네이버페이 머니스토리",
    "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-02T10:22+09:00",
+   "at": "2027-01-02T14:56+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
+   "summary": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 전남일보|진일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T12:52+09:00",
    "label": null,
    "tickers": []
   },
@@ -183,6 +191,46 @@
    "summary": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” 조선일보",
    "source": "Google뉴스(미국 증시)",
    "at": "2027-01-02T09:40+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "美 이란 공습에 새해 증시 불확실성 확대…하나證 \"유가 상승 지속 기간 중요\" - 매일일보",
+   "summary": "美 이란 공습에 새해 증시 불확실성 확대…하나證 \"유가 상승 지속 기간 중요\" 매일일보",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T15:13+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인] - 한국경제",
+   "summary": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인] 한국경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T14:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "미국 증시 휴장 사이 비트코인 급락…중동 전쟁 공포 확산 - 코인리더스",
+   "summary": "미국 증시 휴장 사이 비트코인 급락…중동 전쟁 공포 확산 코인리더스",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T14:44+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[ETF워치]86조 베팅한 개인 '최애'는 S&P500…레버리지는 엇박자 - 비즈워치",
+   "summary": "[ETF워치]86조 베팅한 개인 '최애'는 S&P500…레버리지는 엇박자 비즈워치",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T09:00+09:00",
+   "label": null,
+   "tickers": []
+  },
+  {
+   "title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지표 주목 - 굿모닝경제",
+   "summary": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지표 주목 굿모닝경제",
+   "source": "Google뉴스(미국 증시)",
+   "at": "2027-01-02T12:13+09:00",
    "label": null,
    "tickers": []
   },
@@ -199,54 +247,6 @@
    "summary": "이란전 재점화 세계 경제 초긴장 … 증시 또 블랙먼데이 오나 뉴데일리 경제",
    "source": "Google뉴스(미국 증시)",
    "at": "2027-01-02T10:37+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지표 주목 - 굿모닝경제",
-   "summary": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지표 주목 굿모닝경제",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-02T12:13+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다 - 핀포인트뉴스",
-   "summary": "머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다 핀포인트뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-02T08:04+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대 - 톱뉴스",
-   "summary": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대 톱뉴스",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-02T08:58+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "뉴욕증시, 중동 군사 긴장·금리 압박에 일제 하락 - 기독일보",
-   "summary": "뉴욕증시, 중동 군사 긴장·금리 압박에 일제 하락 기독일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-02T10:22+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 - 중앙일보",
-   "summary": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 중앙일보",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T17:16+09:00",
-   "label": null,
-   "tickers": []
-  },
-  {
-   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 - 매일경제 마켓",
-   "summary": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목 매일경제 마켓",
-   "source": "Google뉴스(미국 증시)",
-   "at": "2027-01-01T17:10+09:00",
    "label": null,
    "tickers": []
   }
